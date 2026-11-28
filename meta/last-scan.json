@@ -1,12 +1,12 @@
 {
   "timezone": "Asia/Shanghai",
-  "last_scan_at": "2026-11-28T19:57:00+08:00",
-  "last_since_id": "2126644941954617772",
+  "last_scan_at": "2026-11-29T07:47:00+08:00",
+  "last_since_id": "2126825134778462503",
   "machine_mirror": "/Users/apple/code/agent-skills-wiki",
   "queries": [
     "(\"SKILL.md\" OR \"agent skill\" OR \"agent skills\" OR \"claude skill\" OR \"cursor skill\") -is:retweet lang:en",
     "(\"SKILL.md\" OR \"agent skill\" OR 智能体技能 OR agent技能) -is:retweet lang:zh",
     "(\"awesome skills\" OR \"skills library\" OR \"reusable skill\") (agent OR cursor OR claude) -is:retweet"
   ],
-  "last_result": "Window after 2126553974904103388 (11-28 13:57, ~6h). EN/ZH/library, 210 unique ids (all new), no supplemental search. 8 accepted: nvidia-auto-ontology, opengame, research-sources, posts-design-skills (off watch), reel-animated-explainer, anti-slop, best-in-class-ios-skill, web-deck. Skipped catalog repeats, Oxylabs/AWS/Skillry funnels, animation-library and trending listicles, Convex skill audit news, Seedance screenshot with no repo. Watch: soxamz/tute (new); anatomy-reveal-skill, agentic-os (skills matured, still no intro post), SkillBrain, Million-Dollar-SaaS-Scout; posts.design now listed."
+  "last_result": "Window after 2126644941954617772 (11-28 19:57, ~6h). EN needed extra pages (hit 25x8 twice), ZH/library paged to end; 454 unique ids (all new), no supplemental search. 6 accepted: educlopez-diorama, reference-to-game, blueprint (off watch), bookify, lofibot-design, ai-visibility-audit. Skipped catalog repeats, Oxylabs funnels, Google/viral listicles, traderai MCP funnel, agora-agents framework, AgentDream (not a loadable skill). Watch: soxamz/tute, anatomy-reveal-skill, agentic-os, SkillBrain, Million-Dollar-SaaS-Scout; add Ratchet (launching soon), move-37 (screenshot only), 月光音乐盒 paper MV (author forgot the repo link)."
 }

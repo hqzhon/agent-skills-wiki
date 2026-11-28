@@ -4,6 +4,12 @@ High-signal agent skills mined from X. Sorted by added date (newest first), then
 
 | Skill | Tags | Source | Added |
 | --- | --- | --- | --- |
+| [AI Visibility Audit（本地服务商在 AI 回答里好不好找）](entries/ai-visibility-audit.md) | aeo, geo, seo, local-business, audit, skill | [@JordanVossAI](https://x.com/JordanVossAI/status/2126818135185465745) | 2026-11-29 |
+| [Blueprint（把平面图/草图建成会自己长出来的 Blender 房子）](entries/blueprint.md) | architecture, blender, 3d, floorplan, film, skill | [@Nyxera0x](https://x.com/Nyxera0x/status/2126703273755484551) | 2026-11-29 |
+| [Bookify（把课件做成可校验的排版级 PDF 书）](entries/bookify.md) | typography, typst, pdf, education, textbooks, skill | [@TrisNwyn](https://x.com/TrisNwyn/status/2126708103869567154) | 2026-11-29 |
+| [Diorama（educlopez：一个离线 HTML 里的等距动画插画）](entries/educlopez-diorama.md) | illustration, isometric, animation, svg, threejs, pixel-art, skill-pack | [@dextune](https://x.com/dextune/status/2126707694241517595) | 2026-11-29 |
+| [LofiBot Design（Q 版反应 GIF / 像素头像 / 品牌横幅）](entries/lofibot-design.md) | gif, pixel-art, avatar, banner, brand, skill-pack | [@su_lofi](https://x.com/su_lofi/status/2126725918475665881) | 2026-11-29 |
+| [Reference to Game（保住参考图风格做成可玩游戏）](entries/reference-to-game.md) | gamedev, threejs, art-direction, reference, skill | [@fngly343149](https://x.com/fngly343149/status/2126647651567538437) | 2026-11-29 |
 | [Anti-Slop（带确定性检查器的去 AI 味写作）](entries/anti-slop.md) | writing, editing, anti-slop, linter, skill | [@double_burger_2](https://x.com/double_burger_2/status/2126621918472331517) | 2026-11-28 |
 | [Animation Principles（迪士尼 12 原则动效技能包）](entries/animation-principles.md) | animation, motion, frontend, css, react, gsap, skill-pack | [@lxfater](https://x.com/lxfater/status/2126311051536867595) | 2026-11-28 |
 | [AutoClip（本地优先的长视频切片出片技能）](entries/autoclip.md) | video, clipping, short-form, mcp, local-first, chinese, skill-pack | [@lengqie](https://x.com/lengqie/status/2126444455729246368) | 2026-11-28 |

@@ -4,12 +4,18 @@ High-signal agent skills mined from X. Sorted by added date (newest first), then
 
 | Skill | Tags | Source | Added |
 | --- | --- | --- | --- |
+| [100x Engineer Skill（形式化验证再交差审的交付技能包）](entries/100x-engineer-skill.md) | workflow, formal-verification, review, testing, skill-pack | [@BonoDJblack](https://x.com/BonoDJblack/status/2126871864756904047) | 2026-11-29 |
 | [AI Visibility Audit（本地服务商在 AI 回答里好不好找）](entries/ai-visibility-audit.md) | aeo, geo, seo, local-business, audit, skill | [@JordanVossAI](https://x.com/JordanVossAI/status/2126818135185465745) | 2026-11-29 |
+| [portfolio-monitoring（Anthropic 官方组合公司财务监测）](entries/anthropic-portfolio-monitoring.md) | finance, private-equity, portfolio, variance-analysis, official, skill | [@huangcheng943](https://x.com/huangcheng943/status/2126851692495090170) | 2026-11-29 |
+| [Binance Skills Hub（官方：给 agent 查行情 / 钱包 / 链上信号）](entries/binance-skills-hub.md) | official, binance, crypto, trading, defi, skill-pack | [@JM866866](https://x.com/JM866866/status/2126888128925643143) | 2026-11-29 |
 | [Blueprint（把平面图/草图建成会自己长出来的 Blender 房子）](entries/blueprint.md) | architecture, blender, 3d, floorplan, film, skill | [@Nyxera0x](https://x.com/Nyxera0x/status/2126703273755484551) | 2026-11-29 |
 | [Bookify（把课件做成可校验的排版级 PDF 书）](entries/bookify.md) | typography, typst, pdf, education, textbooks, skill | [@TrisNwyn](https://x.com/TrisNwyn/status/2126708103869567154) | 2026-11-29 |
+| [Demo Studio（把真实产品录成完整演示视频）](entries/demo-studio.md) | video, product-demo, playwright, ffmpeg, skill-pack | [@jllkm11197](https://x.com/jllkm11197/status/2126853780163494269) | 2026-11-29 |
 | [Diorama（educlopez：一个离线 HTML 里的等距动画插画）](entries/educlopez-diorama.md) | illustration, isometric, animation, svg, threejs, pixel-art, skill-pack | [@dextune](https://x.com/dextune/status/2126707694241517595) | 2026-11-29 |
 | [LofiBot Design（Q 版反应 GIF / 像素头像 / 品牌横幅）](entries/lofibot-design.md) | gif, pixel-art, avatar, banner, brand, skill-pack | [@su_lofi](https://x.com/su_lofi/status/2126725918475665881) | 2026-11-29 |
+| [migrate-to-rust（Google 官方：把祖传代码迁到 Safe Rust）](entries/migrate-to-rust.md) | official, google, rust, migration, performance, skill | [@don_tech1](https://x.com/don_tech1/status/2126828489386897817) | 2026-11-29 |
 | [Reference to Game（保住参考图风格做成可玩游戏）](entries/reference-to-game.md) | gamedev, threejs, art-direction, reference, skill | [@fngly343149](https://x.com/fngly343149/status/2126647651567538437) | 2026-11-29 |
+| [riffsheet（逐帧拆解短视频，写出可复刻的镜头表）](entries/riffsheet.md) | video, short-form, ffmpeg, analysis, skill | [@jllkm11197](https://x.com/jllkm11197/status/2126914874563277184) | 2026-11-29 |
 | [Anti-Slop（带确定性检查器的去 AI 味写作）](entries/anti-slop.md) | writing, editing, anti-slop, linter, skill | [@double_burger_2](https://x.com/double_burger_2/status/2126621918472331517) | 2026-11-28 |
 | [Animation Principles（迪士尼 12 原则动效技能包）](entries/animation-principles.md) | animation, motion, frontend, css, react, gsap, skill-pack | [@lxfater](https://x.com/lxfater/status/2126311051536867595) | 2026-11-28 |
 | [AutoClip（本地优先的长视频切片出片技能）](entries/autoclip.md) | video, clipping, short-form, mcp, local-first, chinese, skill-pack | [@lengqie](https://x.com/lengqie/status/2126444455729246368) | 2026-11-28 |

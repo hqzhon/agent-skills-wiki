@@ -1,12 +1,12 @@
 {
   "timezone": "Asia/Shanghai",
-  "last_scan_at": "2026-11-30T07:49:00+08:00",
-  "last_since_id": "2127188275647729984",
+  "last_scan_at": "2026-11-30T13:58:00+08:00",
+  "last_since_id": "2127277818438631910",
   "machine_mirror": "/Users/apple/code/agent-skills-wiki",
   "queries": [
     "(\"SKILL.md\" OR \"agent skill\" OR \"agent skills\" OR \"claude skill\" OR \"cursor skill\") -is:retweet lang:en",
     "(\"SKILL.md\" OR \"agent skill\" OR 智能体技能 OR agent技能) -is:retweet lang:zh",
     "(\"awesome skills\" OR \"skills library\" OR \"reusable skill\") (agent OR cursor OR claude) -is:retweet"
   ],
-  "last_result": "Window after 2127006953771581822 (11-29 19:49, ~12h). EN 300 / ZH 55 / library 10, all paged to end; 363 unique ids (all new), no supplemental search. 9 accepted: paper-vinyl, sentry-skills, restaurant-ai-skills, ref-to-pptx-skill, android2linux, lumina-sfx, human-writing, cyber-xiaowan, auto-empirical-research-skills. Skipped catalog repeats, paid funnels, BofAI/x402socks ads, listicle dumps, and 0–1★ launches (PromoCraft, kradas, remarkable, tex-mining). Watch: be-delusional (still no public repo), Google Ads official skills (no repo this window), kradas/PromoCraft/kuroko/tex-mining, phone-connector-for-claude, MoneyPrinterTurbo official skill, Angehandai Tripo kits, skillproof, move-37, Ratchet, 月光音乐盒, tute, anatomy-reveal-skill, agentic-os, SkillBrain, Million-Dollar-SaaS-Scout."
+  "last_result": "Window after 2127188275647729984 (11-30 07:49, ~6h). EN 135 / ZH 72 / library 2, all paged to end; 208 unique ids (all new), no supplemental search. 4 accepted: stripe-ai, dzhng-skills, godogen, swiftui-microinteractions. Skipped catalog repeats (incl. google/skills rediscovery), TermiX/Oxylabs/Format Finder/Scenario/TubeLab/narrator funnels, listicle dumps, and watermark-stripper wiltodelta/remove-ai-watermarks. Watch: ay128 denpa MG MV (no public repo), kuroko (11★), designskills (21★), Cinetic 2, ROS 2 skill, Xcode 27 built-in export."
 }

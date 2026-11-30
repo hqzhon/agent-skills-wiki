@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-520-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-529-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（520 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（529 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -123,6 +123,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 > 以下为 Catalog 中近期高信号 / 官方包摘录。完整列表 → **[Catalog](wiki/Catalog.md)**
 
 ### 官方 / 厂商包
+- [Sentry Skills（Sentry 官方工程技能包）](wiki/entries/sentry-skills.md) — 约 40 个代码审查 / 提交 / PR / 安全审查技能，不是接入 Sentry 排障包（1,212★，Apache-2.0）
 - [Meta VR Agentic Tools（官方）](wiki/entries/meta-vr-agentic-tools.md) — Quest / Horizon OS 开发技能 + metavr CLI / MCP（255★，Apache-2.0；仓最近推送停在 2026-09-24）
 - [Safe Agent Skills（Safe 官方）](wiki/entries/safe-agent-skills.md) — 只读 Safe 状态、解码 calldata 并提出交易，不能代签（1★，MIT）
 - [gemini-frontend-design（Google 官方）](wiki/entries/gemini-frontend-design.md) — 按主题定制视觉方向、渲染后自检的前端设计 skill
@@ -203,6 +204,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [郑希观点库（zhengxi-views）](wiki/entries/zhengxi-views.md) — 可溯源检索易方达基金经理郑希的公开观点、方法与持仓，并可按该框架对比基金（1,778★；代码 MIT，仅供研究学习，非投资建议）
 
 ### 设计 / UI / 品味
+- [paper-vinyl（唱片折纸）](wiki/entries/paper-vinyl.md) — 按一首歌的音色和节奏做会展开的黑胶纸剧场，Blender 渲染（70★，MIT）
+- [Ref-to-PPTX](wiki/entries/ref-to-pptx-skill.md) — 先上传视觉参考，再做成 HTML 预览和可编辑 PPTX（328★，MIT）
 - [Animation Principles](wiki/entries/animation-principles.md) — 迪士尼 12 原则拆成约 144 个可按技术栈挑选的动效技能（642★，MIT；不要一次全装）
 - [generate-icons](wiki/entries/generate-icons.md) — 先按设计系统出 6–8 个样例，确认后再画完整图标库（173★，MIT）
 - [sepia（去 AI 味写作）](wiki/entries/sepia.md) — 叙事架构层去 AI 味
@@ -336,6 +339,9 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Grim Prompter](wiki/entries/grim-prompter.md) — 对着仓库做可追溯威胁建模：36 套架构工作流 + 证据报告（538★，MIT）
 
 ### 营销 / 增长
+- [Restaurant AI Skills](wiki/entries/restaurant-ai-skills.md) — 菜单贡献、预订、评价回复、no-show 等 13 个餐厅技能，MIT 且不绑订阅（286★）
+- [活人感写作（human-writing）](wiki/entries/human-writing.md) — 中文长文先过材料关再去模型腔，与 khazix-skills 不是同一仓（4,805★，MIT）
+- [赛博小晚 3.0](wiki/entries/cyber-xiaowan.md) — Personal Agent 的思考与决策主脑，不自带发帖脚本（391★；根目录未见 LICENSE）
 - [Social Media Research Skills](wiki/entries/social-media-research-skills.md) — 爆款/评论/广告库/趋势调研（7,979★，MIT；需 ScrapeCreators API，以 README 平台列表为准）
 - [last30days-cn](wiki/entries/last30days-skill-cn.md) — 微博/小红书/B 站/知乎等中文平台近 30 天讨论与全网热榜（2,245★，MIT；last30days 的中文本土化 fork）
 - [Seed Skill](wiki/entries/seed-skill.md) — 11 个种子轮技能：竞品、投资人、计划/路演、条款与跟进（261★，MIT；外联需批准）
@@ -349,6 +355,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [AI Visibility Audit](wiki/entries/ai-visibility-audit.md) — 查本地服务商在 ChatGPT 等回答里好不好找，并给出五条带证据的下一步（1★，MIT；回答测试是近似）
 
 ### 视频 / 成片
+- [Lumina SFX](wiki/entries/lumina-sfx.md) — 本地 2,882 个可编辑音效与双耳定位，代码 MIT、音效库不可再包装成竞争性 skill（294★）
+- [paper-vinyl（唱片折纸）](wiki/entries/paper-vinyl.md) — 唱针落下后纸世界按节拍展开，渲染整机镜头 MP4（70★，MIT）
 - [Papermorph](wiki/entries/papermorph.md) — 教材 / 故事 / 书做成有旁白的静态网页课、剪纸片或纪录片（2,267★，MIT）
 - [motlab](wiki/entries/motlab.md) — 镜头写成 Canvas 代码，审片器里批注再导出，不走视频生成模型（527★，MIT OR Apache-2.0）
 - [Moodreel](wiki/entries/moodreel.md) — 先测量参考片的节奏和镜头，再蒸馏成风格包并写成新片（128★，MIT；从观察名单升级）
@@ -426,6 +434,10 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [h3-fight](wiki/entries/h3-fight.md) — MiniMax H3 打戏/运动提示词库 + 提交前检查（133★；工具 MIT，提示词库 CC BY-NC 4.0）
 
 ### 知识库 / 科学 / 其他高信号
+- [Auto-Empirical Research Skills](wiki/entries/auto-empirical-research-skills.md) — 社科实证研究技能库，README 检索页写 1,151 个技能；介绍帖的「20 分钟顶刊 / 两万三千技能」未核实（5,199★，CC BY-SA 4.0）
+- [android2linux](wiki/entries/android2linux.md) — 按机型把安卓手机刷成 postmarketOS / Ubuntu Touch；⚠ 可能变砖（266★，MIT）
+- [活人感写作（human-writing）](wiki/entries/human-writing.md) — 卡兹克单独开源的中文活人感写作 skill（4,805★，MIT）
+- [赛博小晚 3.0](wiki/entries/cyber-xiaowan.md) — 把需求澄清和判断做成可跨宿主加载的思考技能（391★）
 - [OpenMAIC](wiki/entries/openmaic.md) — 清华多 Agent 互动课堂的安装 / 生成 / 二开技能（44,605★，MIT）
 - [Visual Learning Skill](wiki/entries/visual-learning-skill.md) — 把有步骤或部件关系的知识点做成可交互讲解页（24★，MIT）
 - [Bookify](wiki/entries/bookify.md) — 讲义/幻灯片做成带 18 项校验的排版级 PDF 书或练习本，离线 Typst 编译（2★，MIT）

@@ -4,14 +4,17 @@ High-signal agent skills mined from X. Sorted by added date (newest first), then
 
 | Skill | Tags | Source | Added |
 | --- | --- | --- | --- |
+| [Agent Sprite Forge（一张原画做成游戏精灵与地图）](entries/agent-sprite-forge.md) | gamedev, sprites, pixel-art, animation, maps, skill-pack | [@Xingeai](https://x.com/Xingeai/status/2127289759655440631) | 2026-11-30 |
 | [android2linux（把安卓手机刷成 Linux 口袋电脑）](entries/android2linux.md) | linux, android, postmarketos, ubuntu-touch, hardware, skill | [@ainotesus](https://x.com/ainotesus/status/2127145417749995877) | 2026-11-30 |
 | [Auto-Empirical Research Skills（实证研究技能库）](entries/auto-empirical-research-skills.md) | academic, research, econometrics, social-science, skill-pack | [@0xGky](https://x.com/0xGky/status/2127184582474957296) | 2026-11-30 |
 | [赛博小晚 3.0（cyber-xiaowan）](entries/cyber-xiaowan.md) | thinking, decision-making, writing, personal-agent, chinese, skill | [@meow2149](https://x.com/meow2149/status/2127017046126780419) | 2026-11-30 |
 | [dzhng/skills（软件农场：播种、看护、策展）](entries/dzhng-skills.md) | workflow, specs, review, unattended, skill-pack | [@THEROARINGSIGGY](https://x.com/THEROARINGSIGGY/status/2127236178218721762) | 2026-11-30 |
 | [Godogen（游戏引擎与资产生成技能）](entries/godogen.md) | gamedev, godot, bevy, threejs, assets, skill-pack | [@fgchiu](https://x.com/fgchiu/status/2127258822540710152) | 2026-11-30 |
 | [活人感写作（human-writing）](entries/human-writing.md) | writing, chinese, humanizer, style, skill | [@Mileson07](https://x.com/Mileson07/status/2127067469160530386) | 2026-11-30 |
+| [humanizer-lint（本地去 AI 腔文案检查器）](entries/humanizer-lint.md) | writing, linter, anti-slop, multilingual, skill | [@achromaticqod6](https://x.com/achromaticqod6/status/2127366655777116439) | 2026-11-30 |
 | [Lumina SFX（离线音效工作室）](entries/lumina-sfx.md) | audio, sound-design, game-audio, offline, skill | [@cutetoxicguy](https://x.com/cutetoxicguy/status/2127070085663883436) | 2026-11-30 |
 | [paper-vinyl（唱片折纸）](entries/paper-vinyl.md) | animation, blender, papercraft, music-video, skill | [@dextune](https://x.com/dextune/status/2127145583349829660) | 2026-11-30 |
+| [Ratchet（把技能规则编译成确定性钩子）](entries/ratchet.md) | cli, hooks, skill-hygiene, linter, tool | [@bhaskarmelkani](https://x.com/bhaskarmelkani/status/2127360451121934465) | 2026-11-30 |
 | [Ref-to-PPTX（按视觉参考做可编辑 PPTX）](entries/ref-to-pptx-skill.md) | slides, typography, pptx, design, skill | [@AIchanyi](https://x.com/AIchanyi/status/2127062529377452190) | 2026-11-30 |
 | [Restaurant AI Skills（餐厅经营的 13 个实用技能）](entries/restaurant-ai-skills.md) | restaurant, marketing, operations, hospitality, skill-pack | [@ainotesus](https://x.com/ainotesus/status/2127024642070127037) | 2026-11-30 |
 | [Sentry Skills（Sentry 官方工程技能包）](entries/sentry-skills.md) | official, sentry, code-review, engineering, skill-pack | [@tezzarc](https://x.com/tezzarc/status/2127025381135847672) | 2026-11-30 |

@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-536-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-544-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（536 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（544 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -175,6 +175,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [You.com Agent Skills（官方）](wiki/entries/youdotcom-agent-skills.md) — 实时网页搜索 / 抽取 / 带引用调研与财经技能（108★，MIT；基础搜索可用免费 MCP profile）
 - [Weaviate Agent Skills（官方）](wiki/entries/weaviate-agent-skills.md) — 查询/管理 Weaviate 向量库与导入数据（104★，BSD-3-Clause）
 - [Oxylabs Web API Skills（官方）](wiki/entries/oxylabs-web-api-skills.md) — 实时网页搜索与读页，需 Oxylabs Web API key（14★，MIT；商业 API）
+- [ADE Document Processing Skills（LandingAI 官方）](wiki/entries/ade-document-processing-skills.md) — 把复杂文档抽成可追溯结构化数据，需 VISION_AGENT_API_KEY（71★，MIT；有免费试用）
 - [agent-browser（Vercel Labs）](wiki/entries/agent-browser.md) — 给 agent 用的浏览器自动化 CLI + 配套 skills（53,798★，Apache-2.0）
 - [HyperFrames（HeyGen 官方）](wiki/entries/hyperframes.md) — 把 HTML 渲染成片的官方技能/工具（89,560★，Apache-2.0）
 - [CF Daml Skill（Canton Foundation DevRel）](wiki/entries/cf-daml-skill.md) — Canton Network 上编写/审阅 Daml 合约，v2.0.0 覆盖 3.5–3.7（4★，Apache-2.0）
@@ -208,6 +209,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [swiftui-microinteractions](wiki/entries/swiftui-microinteractions.md) — 按一句话生成带弹簧物理和触觉反馈的 SwiftUI 微交互（141★，MIT；与 SwiftUI Pro 互补，开源技能不含付费 Pro）
 - [paper-vinyl（唱片折纸）](wiki/entries/paper-vinyl.md) — 按一首歌的音色和节奏做会展开的黑胶纸剧场，Blender 渲染（70★，MIT）
 - [Ref-to-PPTX](wiki/entries/ref-to-pptx-skill.md) — 先上传视觉参考，再做成 HTML 预览和可编辑 PPTX（328★，MIT）
+- [jinba-consulting-pptx-skill](wiki/entries/jinba-consulting-pptx-skill.md) — 咨询规约 + 机械检查 + 65 型 HTML 零件；现为 PolyForm Noncommercial，商用需授权（1,681★）
 - [Animation Principles](wiki/entries/animation-principles.md) — 迪士尼 12 原则拆成约 144 个可按技术栈挑选的动效技能（642★，MIT；不要一次全装）
 - [generate-icons](wiki/entries/generate-icons.md) — 先按设计系统出 6–8 个样例，确认后再画完整图标库（173★，MIT）
 - [sepia（去 AI 味写作）](wiki/entries/sepia.md) — 叙事架构层去 AI 味
@@ -233,6 +235,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [open-diagram](wiki/entries/open-diagram.md) — 会测量标签并自检布局的架构图 / 系统图，输出 SVG/PNG（373★，MIT）
 - [UI UX Pro Max](wiki/entries/ui-ux-pro-max.md) — 设计系统智能技能 + CLI
 - [oil-ui](wiki/entries/oil-ui.md) — UI 方向探索与并排对比
+- [Oil Slide](wiki/entries/oil-slide.md) — 先画出整套设计稿，确认后再做成可改字的 HTML 幻灯片或 PPTX，也支持 3:4 小红书图文（149★，MIT）
 - [Emil Kowalski Skills](wiki/entries/emilkowalski-skills.md) — UI / 动效 taste
 - [jakubkrehel/skills（Interface Skills）](wiki/entries/jakubkrehel-skills.md) — a11y / 字体 / 布局
 - [Apple Human Interface Skills](wiki/entries/apple-human-interface-skills.md) — Apple HIG
@@ -301,6 +304,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [CLI-Anything](wiki/entries/cli-anything.md) — 把 GIMP / Blender / Obsidian 等软件变成 Agent 可调用的 CLI，并可用 skill 生成新 harness（约 60.0k★，Apache-2.0；港大 HKUDS）
 - [i-have-adhd](wiki/entries/i-have-adhd.md) — 先给答案和编号步骤，别把结论埋进客套（61,966★，MIT）
 - [finetune-inkling-2-small](wiki/entries/finetune-inkling-2-small.md) — 在 Tinker 上微调 Inkling 2 Small 的完整配方，付费步骤前会停（18★，MIT）
+- [finetune-inkling-2-mini](wiki/entries/finetune-inkling-2-mini.md) — 同一作者的 Inkling 2 Mini（26B-A3B）微调与导出配方（13★，MIT；Tinker 训练需付费）
+- [gh-smart-clone](wiki/entries/gh-smart-clone.md) — GitHub CLI 扩展 + 技能：按第一方 / 上游 / 贡献克隆整理 agent 的本地仓库（13★，MIT）
 - [roblox-dev-skill](wiki/entries/roblox-dev-skill.md) — 按已核对的 Studio / Luau 版本写 Roblox，附 14 篇参考（101★，MIT）
 - [mcu-skills](wiki/entries/mcu-skills.md) — STM32 / ESP32 / RP2040 等开发板固件技能：引脚、时钟、烧录，一块板一个 SKILL.md（29★，MIT）
 - [open-robotics-plugin](wiki/entries/open-robotics-plugin.md) — 把 DeepMind 机器人技能装进 10 种编码代理；社区改编，真机技能带 ⚠（144★，Apache-2.0）
@@ -357,11 +362,14 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [SEO Skills（Illyism）](wiki/entries/seo-skills.md) — 30 个可落地 SEO 工作流，产出是可合并的 PR / 仓库改动（1,912★，README 标 MIT）
 - [Instagram Agent Skill](wiki/entries/instagram-agent-skill.md) — 13 个 Instagram 运营技能：钩子打分、对标、文案与去 AI 腔，默认不代发（7,116★，MIT；与 YouTube Agent Skill 为同一作者姊妹包）
 - [AI Visibility Audit](wiki/entries/ai-visibility-audit.md) — 查本地服务商在 ChatGPT 等回答里好不好找，并给出五条带证据的下一步（1★，MIT；回答测试是近似）
+- [OpenAEO](wiki/entries/openaeo.md) — 查产品在 ChatGPT 等回答里会不会被推荐，并给出带证据的修复清单（151★，MIT；技能免密钥，正文会为 Jam 导流）
 
 ### 视频 / 成片
 - [Lumina SFX](wiki/entries/lumina-sfx.md) — 本地 2,882 个可编辑音效与双耳定位，代码 MIT、音效库不可再包装成竞争性 skill（294★）
 - [paper-vinyl（唱片折纸）](wiki/entries/paper-vinyl.md) — 唱针落下后纸世界按节拍展开，渲染整机镜头 MP4（70★，MIT）
 - [Papermorph](wiki/entries/papermorph.md) — 教材 / 故事 / 书做成有旁白的静态网页课、剪纸片或纪录片（2,267★，MIT）
+- [Create Paper-World Videos](wiki/entries/create-paper-world-videos.md) — 真人实拍质感与复古欧洲剪纸互动短片：多轮打磨剧本和分镜后再交给视频模型（29★；README 拟采用 MIT，尚未加 LICENSE 文件）
+- [Nyxera Anatomy](wiki/entries/nyxera-anatomy.md) — 把一个动作做成从画面里测量的解剖影片和可互动页面（3★，MIT；与讲技术概念的 Anatomy 不是同一条）
 - [motlab](wiki/entries/motlab.md) — 镜头写成 Canvas 代码，审片器里批注再导出，不走视频生成模型（527★，MIT OR Apache-2.0）
 - [Moodreel](wiki/entries/moodreel.md) — 先测量参考片的节奏和镜头，再蒸馏成风格包并写成新片（128★，MIT；从观察名单升级）
 - [Content Skills](wiki/entries/contentskills.md) — 脚本、竖屏成片、发布和私信跟进技能包（213★，AGPL-3.0；Blotato 开源包）

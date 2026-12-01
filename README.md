@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-544-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-549-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（544 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（549 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -93,6 +93,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 | [video-use](wiki/entries/video-use.md) | [browser-use/video-use](https://github.com/browser-use/video-use) | 31k | Edit talking-head footage by chatting |
 | [PM Skills](wiki/entries/pm-skills.md) | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) | 28.3k | 72 PM decision skills / 9 plugins, companion to product-engineering |
 | [planning-with-files](wiki/entries/planning-with-files.md) | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | 28.2k | Crash-proof markdown plans that survive /clear |
+| [/brag](wiki/entries/brag.md) | [latent-spaces/brag](https://github.com/latent-spaces/brag) | 23.0k | Turn a finished project into a short launch video |
+| [img2threejs](wiki/entries/img2threejs.md) | [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs) | 22.2k | Rebuild a reference image as a procedural, animation-ready Three.js model |
 | [飞书 / Lark 官方 CLI Skills](wiki/entries/lark-cli-skills.md) | [larksuite/cli](https://github.com/larksuite/cli) | 18k | Official Feishu/Lark CLI + 26 agent skills |
 | [AutoClip](wiki/entries/autoclip.md) | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 17.6k | Local-first long-video clipping into short-form packages |
 | [NVIDIA Auto Ontology](wiki/entries/nvidia-auto-ontology.md) | [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) | 16.2k | Official: build an ontology from metadata and expose it to agents |
@@ -107,6 +109,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 | [Social Media Research Skills](wiki/entries/social-media-research-skills.md) | [ScrapeCreators/social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills) | 8.0k | Social research: outliers, comments, ads, trends (ScrapeCreators API) |
 | [ljg-skills（李继刚）](wiki/entries/ljg-skills.md) | [lijigang/ljg-skills](https://github.com/lijigang/ljg-skills) | 7.7k | 26 atomic thinking / writing skills (中文) |
 | [MengTo Skills](wiki/entries/mengto-skills.md) | [MengTo/Skills](https://github.com/MengTo/Skills) | 7.7k | Design+Code skill pack: HTML demos, 3D, illustration |
+| [earshot](wiki/entries/earshot.md) | [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) | 6.2k | Code-rendered sound effects plus listening tools for coding agents |
 | [.NET Agent Skills](wiki/entries/dotnet-skills.md) | [dotnet/skills](https://github.com/dotnet/skills) | 5.9k | Official C# / MSBuild / NuGet skills with public evals |
 | [Blender Skills（arjun988）](wiki/entries/blender-skills-arjun.md) | [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | 5.0k | 94 Blender MCP skills from blockout to engine export |
 | [Seedance 2.0 Prompt Skill](wiki/entries/seedance2-skill.md) | [dexhunter/seedance2-skill](https://github.com/dexhunter/seedance2-skill) | 4.6k | Prompt writing for Jimeng Seedance 2.0, EN/ZH SKILL.md |
@@ -236,6 +239,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [UI UX Pro Max](wiki/entries/ui-ux-pro-max.md) — 设计系统智能技能 + CLI
 - [oil-ui](wiki/entries/oil-ui.md) — UI 方向探索与并排对比
 - [Oil Slide](wiki/entries/oil-slide.md) — 先画出整套设计稿，确认后再做成可改字的 HTML 幻灯片或 PPTX，也支持 3:4 小红书图文（149★，MIT）
+- [Glisse](wiki/entries/glisse.md) — 把 Apple Liquid Glass 做成 React 组件，并教 agent 选对控件和主题（877★，MIT）
 - [Emil Kowalski Skills](wiki/entries/emilkowalski-skills.md) — UI / 动效 taste
 - [jakubkrehel/skills（Interface Skills）](wiki/entries/jakubkrehel-skills.md) — a11y / 字体 / 布局
 - [Apple Human Interface Skills](wiki/entries/apple-human-interface-skills.md) — Apple HIG
@@ -319,6 +323,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [SkillNet](wiki/entries/skillnet.md) — 技能发现 / 安装 / 评估 / 路由基础设施，附 Python SDK 与论文（1,460★，MIT；与 VoltAgent 精选目录互补，装来的上游 skill 仍需审阅）
 - [skill-distill](wiki/entries/skill-distill.md) — 把一次成功的编码会话蒸馏成开源权重模型可复现的技能，循环对照验收（714★，MIT）
 - [skill-guard](wiki/entries/skill-guard.md) · [SkillSpector](wiki/entries/skillspector.md) · [aig-skill-scan](wiki/entries/aig-skill-scan.md) · [agnix](wiki/entries/agnix.md) · [Skill Lens](wiki/entries/skill-lens.md) · [Ratchet](wiki/entries/ratchet.md) — 安装卫生 / 信任门；agnix 做 SKILL.md / CLAUDE.md 等配置 lint + autofix（~484★）；Skill Lens 查本机哪一份 SKILL.md 真正生效（2★，MIT）；Ratchet 把能检查的规则编成工具调用前钩子（147★，MIT）
+- [Skills Hub](wiki/entries/skills-hub.md) — 一次安装技能，再同步到多家编码助手的桌面管理器，带可加载的 manage-skills-hub（1,900★，MIT；不是领域配方）
 - [vibe-shield](wiki/entries/vibe-shield.md) — AI 生成应用的静态安全扫描（含 MCP/Skill 投毒）
 - [ghost-qa](wiki/entries/ghost-qa.md) — 前端交稿前的无头浏览器闭环 QA
 - [Jam Skills](wiki/entries/jam-skills.md) — 把 jam.dev 录屏（含控制台/网络/操作）交给 agent 修 bug、写 e2e 或录回证（13★，MIT；多数技能需免费 Jam 账号）
@@ -366,6 +371,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 
 ### 视频 / 成片
 - [Lumina SFX](wiki/entries/lumina-sfx.md) — 本地 2,882 个可编辑音效与双耳定位，代码 MIT、音效库不可再包装成竞争性 skill（294★）
+- [earshot](wiki/entries/earshot.md) — 用代码渲染 922 个音效设计，也可代 agent 听和补全缺失声音（6,168★，MIT；与 Lumina SFX / sfx-skill 互补）
+- [/brag](wiki/entries/brag.md) — 把刚做完的项目做成带配乐和分享文案的发布短片；经典流程走 HyperFrames，也有不绑的 slim 版（23,035★，MIT）
 - [paper-vinyl（唱片折纸）](wiki/entries/paper-vinyl.md) — 唱针落下后纸世界按节拍展开，渲染整机镜头 MP4（70★，MIT）
 - [Papermorph](wiki/entries/papermorph.md) — 教材 / 故事 / 书做成有旁白的静态网页课、剪纸片或纪录片（2,267★，MIT）
 - [Create Paper-World Videos](wiki/entries/create-paper-world-videos.md) — 真人实拍质感与复古欧洲剪纸互动短片：多轮打磨剧本和分镜后再交给视频模型（29★；README 拟采用 MIT，尚未加 LICENSE 文件）
@@ -431,6 +438,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Zazzy Skills（animate-my-work）](wiki/entries/zazzy-skills.md) — Figma 画板分镜后用 Remotion 成片并踩点混音（新建仓，2★，MIT；音效/配乐文件另行保留）
 - [3dviz-pro-max](wiki/entries/3dviz-pro-max.md) — 一句话做成可逛的 Three.js / Blender 场景，带案例与验收（1,410★，MIT；仓最近推送停在 2026-09-11）
 - [Three.js Awesome Graphics Agent Skills](wiki/entries/threejs-awesome-graphics-agent-skills.md) — 约 28 个高质量 Three.js 画面技能 + router + 示例库（1,033★；v0.14.0，MIT AND GPL-3.0-only）
+- [img2threejs](wiki/entries/img2threejs.md) — 把参考图重建成纯代码、可过质量门的过程式 Three.js 模型（22,198★，Apache-2.0）
 - [Godogen](wiki/entries/godogen.md) — 在 Godot / Bevy / Babylon / three.js / HTML 里选型，并按预算生成精灵、三维和音效（7,455★，MIT；付费 API 先问再调）
 - [Three.js Game Skills](wiki/entries/threejs-game-skills.md) — 10 个技能做可玩的 Three.js 浏览器游戏：导演路由 + 玩法 / AAA 画面与特效 / UI / 资源 / 验收（2,913★，MIT；本窗作者第一方更新）
 - [papercraft](wiki/entries/papercraft.md) — 弹出式剪纸风 Three.js 游戏/场景/短片，带结构类型和出片脚本（262★，MIT；本窗介绍帖 190 赞）

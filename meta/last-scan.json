@@ -1,12 +1,12 @@
 {
   "timezone": "Asia/Shanghai",
-  "last_scan_at": "2026-12-01T07:51:00+08:00",
-  "last_since_id": "2127548592856674413",
+  "last_scan_at": "2026-12-01T13:48:00+08:00",
+  "last_since_id": "2127641122402972017",
   "machine_mirror": "/Users/apple/code/agent-skills-wiki",
   "queries": [
     "(\"SKILL.md\" OR \"agent skill\" OR \"agent skills\" OR \"claude skill\" OR \"cursor skill\") -is:retweet lang:en",
     "(\"SKILL.md\" OR \"agent skill\" OR 智能体技能 OR agent技能) -is:retweet lang:zh",
     "(\"awesome skills\" OR \"skills library\" OR \"reusable skill\") (agent OR cursor OR claude) -is:retweet"
   ],
-  "last_result": "Window after 2127369348654543282 (11-30 19:55, ~12h). EN 373 / ZH 59 / library 8, all paged to end; 438 unique ids (all new), no supplemental search. 8 accepted: openaeo, create-paper-world-videos, finetune-inkling-2-mini, ade-document-processing-skills, oil-slide, jinba-consulting-pptx-skill, nyxera-anatomy, gh-smart-clone. Skipped catalog repeats, TermiX/Scenario/Framer funnels, Antigravity listicles, and thin same-day repos. Watch: haltakov/rsa-audit, citrolabs/ego-lite, RobbinW/DemoFoundry."
+  "last_result": "Window after 2127548592856674413 (12-01 07:51, ~6h). EN 118 / ZH 77 / library 4, all paged to end; 199 unique ids (all new), no supplemental search. 5 accepted: earshot, glisse, img2threejs, brag, skills-hub. Skipped catalog repeats, TermiX, ban-evasion skill, awesome-list hubs, and thin forks. Watch: uilianks/kiln, sadekxD/cardstock-diorama-myth, academa-labs/manimgx."
 }

@@ -5,13 +5,18 @@ High-signal agent skills mined from X. Sorted by added date (newest first), then
 | Skill | Tags | Source | Added |
 | --- | --- | --- | --- |
 | [ADE Document Processing Skills（LandingAI 官方：把复杂文档抽成可追溯结构化数据）](entries/ade-document-processing-skills.md) | official, landingai, documents, extraction, ocr, skill | [@adnan_hashmi](https://x.com/adnan_hashmi/status/2127417201019810209) | 2026-12-01 |
+| [/brag（把刚做完的项目做成发布短片）](entries/brag.md) | video, launch, product-demo, hyperframes, skill | [@toolkaer](https://x.com/toolkaer/status/2127624961120403925) | 2026-12-01 |
 | [Create Paper-World Videos（真人实拍 × 复古剪纸互动短片）](entries/create-paper-world-videos.md) | video, animation, papercraft, live-action, short-form, chinese, skill | [@HaileyAILabs](https://x.com/HaileyAILabs/status/2127377432504418690) | 2026-12-01 |
+| [earshot（用代码给 agent 渲音效，还能替你听）](entries/earshot.md) | audio, sfx, sound-design, mcp, offline, skill | [@shaojiu1212](https://x.com/shaojiu1212/status/2127582961511850379) | 2026-12-01 |
 | [finetune-inkling-2-mini（在 Tinker 上微调 Inkling 2 Mini）](entries/finetune-inkling-2-mini.md) | finetune, llm, tinker, serving, skill | [@migtissera](https://x.com/migtissera/status/2127486213879947518) | 2026-12-01 |
 | [gh-smart-clone（按身份整理 agent 的本地仓库）](entries/gh-smart-clone.md) | cli, github, workspace, git, skill | [@trevin](https://x.com/trevin/status/2127466187890319669) | 2026-12-01 |
+| [Glisse（把 Apple Liquid Glass 带进 React）](entries/glisse.md) | ui, react, design, liquid-glass, frontend, skill | [@isoftsorg](https://x.com/isoftsorg/status/2127579781793550758) | 2026-12-01 |
+| [img2threejs（把参考图重建成可动画的过程式 Three.js 模型）](entries/img2threejs.md) | threejs, 3d, image-to-3d, procedural, animation, skill | [@toolkaer](https://x.com/toolkaer/status/2127624961120403925) | 2026-12-01 |
 | [jinba-consulting-pptx-skill（咨询质量幻灯片：规约 + 机械检查 + 65 型）](entries/jinba-consulting-pptx-skill.md) | slides, typography, consulting, linter, pdf, japanese, skill | [@fngly343149](https://x.com/fngly343149/status/2127388926918979637) | 2026-12-01 |
 | [Nyxera Anatomy（把一个动作做成可测量的解剖影片和互动页）](entries/nyxera-anatomy.md) | anatomy, education, video, visualization, animation, skill | [@Nyxera0x](https://x.com/Nyxera0x/status/2127469515252588785) | 2026-12-01 |
 | [Oil Slide（先出整套设计稿，再做成可改字的幻灯片）](entries/oil-slide.md) | slides, pptx, typography, xiaohongshu, design, skill | [@techhunterf](https://x.com/techhunterf/status/2127387737997164633) | 2026-12-01 |
 | [OpenAEO（查产品在 AI 回答里好不好被推荐）](entries/openaeo.md) | aeo, geo, seo, audit, marketing, skill | [@spreadjam](https://x.com/spreadjam/status/2127504549909078019) | 2026-12-01 |
+| [Skills Hub（一次安装，同步到多家编码助手）](entries/skills-hub.md) | tool, skill-manager, desktop, workflow, skill | [@bkdgiffug](https://x.com/bkdgiffug/status/2127570122793533636) | 2026-12-01 |
 | [Agent Sprite Forge（一张原画做成游戏精灵与地图）](entries/agent-sprite-forge.md) | gamedev, sprites, pixel-art, animation, maps, skill-pack | [@Xingeai](https://x.com/Xingeai/status/2127289759655440631) | 2026-11-30 |
 | [android2linux（把安卓手机刷成 Linux 口袋电脑）](entries/android2linux.md) | linux, android, postmarketos, ubuntu-touch, hardware, skill | [@ainotesus](https://x.com/ainotesus/status/2127145417749995877) | 2026-11-30 |
 | [Auto-Empirical Research Skills（实证研究技能库）](entries/auto-empirical-research-skills.md) | academic, research, econometrics, social-science, skill-pack | [@0xGky](https://x.com/0xGky/status/2127184582474957296) | 2026-11-30 |

@@ -4,6 +4,10 @@ High-signal agent skills mined from X. Sorted by added date (newest first), then
 
 | Skill | Tags | Source | Added |
 | --- | --- | --- | --- |
+| [Jason Zhu GEO/SEO Skills（知识图谱、AEO 与 AI 搜索流量）](entries/jasonzhu-geo-seo-skills.md) | seo, geo, aeo, schema, marketing, skill-pack | [@GoSailGlobal](https://x.com/GoSailGlobal/status/2127813527343903028) | 2026-12-02 |
+| [Laravel Rust Skills（官方：7 个技能随新应用提供）](entries/laravel-rust-skills.md) | official, laravel, rust, backend, skill-pack | [@taylorotwell](https://x.com/taylorotwell/status/2127837916684800372) | 2026-12-02 |
+| [Skillland Skills（给 SKILL.md 打分、修好、再建新的）](entries/skillland-skills.md) | lint, validator, skill-authoring, quality, skill-pack | [@Ryrenz](https://x.com/Ryrenz/status/2127766930484310508) | 2026-12-02 |
+| [Storybook Skills（官方：组件文档、写/测 stories、UI 审阅）](entries/storybook-skills.md) | official, storybook, frontend, ui, testing, skill-pack | [@storybookjs](https://x.com/storybookjs/status/2127823947135959460) | 2026-12-02 |
 | [ADE Document Processing Skills（LandingAI 官方：把复杂文档抽成可追溯结构化数据）](entries/ade-document-processing-skills.md) | official, landingai, documents, extraction, ocr, skill | [@adnan_hashmi](https://x.com/adnan_hashmi/status/2127417201019810209) | 2026-12-01 |
 | [/brag（把刚做完的项目做成发布短片）](entries/brag.md) | video, launch, product-demo, hyperframes, skill | [@toolkaer](https://x.com/toolkaer/status/2127624961120403925) | 2026-12-01 |
 | [CodeFilm Studio（纯代码 1080p60 商业宣传片）](entries/codefilm-studio.md) | video, launch, webgl, canvas, commercial, skill | [@Leviwoyun](https://x.com/Leviwoyun/status/2127717446014660631) | 2026-12-01 |

@@ -1,12 +1,12 @@
 {
   "timezone": "Asia/Shanghai",
-  "last_scan_at": "2026-12-01T20:00:00+08:00",
-  "last_since_id": "2127732563045146917",
+  "last_scan_at": "2026-12-02T07:49:00+08:00",
+  "last_since_id": "2127912837641294118",
   "machine_mirror": "/Users/apple/code/agent-skills-wiki",
   "queries": [
     "(\"SKILL.md\" OR \"agent skill\" OR \"agent skills\" OR \"claude skill\" OR \"cursor skill\") -is:retweet lang:en",
     "(\"SKILL.md\" OR \"agent skill\" OR 智能体技能 OR agent技能) -is:retweet lang:zh",
     "(\"awesome skills\" OR \"skills library\" OR \"reusable skill\") (agent OR cursor OR claude) -is:retweet"
   ],
-  "last_result": "Window after 2127641122402972017 (12-01 13:48, ~6h). EN 151 / ZH 68 / library 4, all paged to end; 222 unique ids (all new), no supplemental search. 1 accepted: codefilm-studio. Skipped catalog repeats, TermiX, awesome-list hubs, orca, FastMCP, Skilvella, and thin new repos. Watch: motionmaxxing, skilldiet, wshobson/agents, memory-curator, kinetic-product-commercial."
+  "last_result": "Window after 2127732563045146917 (12-01 20:00, ~12h; no 02:00 digest). EN 402 / ZH 64 / library 13, all paged to end; 475 unique ids (all new), no supplemental search. 4 accepted: storybook-skills, laravel-rust-skills, skillland-skills, jasonzhu-geo-seo-skills. Skipped catalog repeats, product funnels, listicles, hardware-lab, and thin in-post skills. Watch: terramike/xahau-agent-skill."
 }

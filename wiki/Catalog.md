@@ -6,6 +6,7 @@ High-signal agent skills mined from X. Sorted by added date (newest first), then
 | --- | --- | --- | --- |
 | [ADE Document Processing Skills（LandingAI 官方：把复杂文档抽成可追溯结构化数据）](entries/ade-document-processing-skills.md) | official, landingai, documents, extraction, ocr, skill | [@adnan_hashmi](https://x.com/adnan_hashmi/status/2127417201019810209) | 2026-12-01 |
 | [/brag（把刚做完的项目做成发布短片）](entries/brag.md) | video, launch, product-demo, hyperframes, skill | [@toolkaer](https://x.com/toolkaer/status/2127624961120403925) | 2026-12-01 |
+| [CodeFilm Studio（纯代码 1080p60 商业宣传片）](entries/codefilm-studio.md) | video, launch, webgl, canvas, commercial, skill | [@Leviwoyun](https://x.com/Leviwoyun/status/2127717446014660631) | 2026-12-01 |
 | [Create Paper-World Videos（真人实拍 × 复古剪纸互动短片）](entries/create-paper-world-videos.md) | video, animation, papercraft, live-action, short-form, chinese, skill | [@HaileyAILabs](https://x.com/HaileyAILabs/status/2127377432504418690) | 2026-12-01 |
 | [earshot（用代码给 agent 渲音效，还能替你听）](entries/earshot.md) | audio, sfx, sound-design, mcp, offline, skill | [@shaojiu1212](https://x.com/shaojiu1212/status/2127582961511850379) | 2026-12-01 |
 | [finetune-inkling-2-mini（在 Tinker 上微调 Inkling 2 Mini）](entries/finetune-inkling-2-mini.md) | finetune, llm, tinker, serving, skill | [@migtissera](https://x.com/migtissera/status/2127486213879947518) | 2026-12-01 |

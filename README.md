@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-554-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-563-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（554 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（563 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -126,6 +126,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 > 以下为 Catalog 中近期高信号 / 官方包摘录。完整列表 → **[Catalog](wiki/Catalog.md)**
 
 ### 官方 / 厂商包
+- [Agent Toolkit for AWS（官方）](wiki/entries/aws-agent-toolkit.md) — AWS 官方 MCP / 技能 / 插件，覆盖选服务、IaC、serverless、Bedrock AgentCore 等（3,715★，Apache-2.0；本窗来自早报盘点，不是官方发帖）
 - [Storybook Skills（官方）](wiki/entries/storybook-skills.md) — Storybook 11 自带：查组件文档、写/测 stories、UI 审阅；建议 `npx storybook automigrate skills` 与项目版本对齐（storybookjs/skills，5★，仓内未声明许可证）
 - [Laravel Rust Skills（官方）](wiki/entries/laravel-rust-skills.md) — 新应用自带 7 个技能，按本机安装版本的框架文档写惯用 Laravel Rust（laravel/rust，545★，MIT）
 - [Stripe AI（官方支付与接入技能包）](wiki/entries/stripe-ai.md) — 支付 / 计费 / Connect / Stripe Apps 等 11 个官方技能，旧 toolkit 已弃用（2,101★，MIT）
@@ -273,6 +274,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [LofiBot Design](wiki/entries/lofibot-design.md) — Q 版反应 GIF、像素头像和品牌横幅三件套（1★，MIT；示例角色图不可当商用素材）
 
 ### 工程 / 交付 / Meta
+- [Abaqus AI Skills](wiki/entries/abaqus-ai-skills.md) — 用 Abaqus Python 接口建模、提交、抽结果，引用数字前要过手算/平衡检查（16★，MIT；需本机授权的 Abaqus）
 - [dzhng/skills](wiki/entries/dzhng-skills.md) — 探索、写规格、无人值守实现再策展的约 38 个跨项目技能（1,523★，MIT）
 - [oh-my-agent](wiki/entries/oh-my-agent.md) — 按任务装 QA / 设计 / 调试技能，或拉起规划-开发-审查团队（1,481★，MIT；本窗来自盘点帖）
 - [SivaLabs Agent Skills](wiki/entries/sivalabs-agent-skills.md) — Spring Boot / Modulith / jSpecify / Java 审查等技能包（196★，MIT；与 Modern Java Guidance 互补）
@@ -374,6 +376,9 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Jason Zhu GEO/SEO Skills](wiki/entries/jasonzhu-geo-seo-skills.md) — 知识图谱实体缺口、多引擎 AEO 月榜、GSC/GA4 AI 流量与图片剪枝等 10 套 MIT 配方（介绍帖点名 4 套；与 OpenAEO 互补）
 
 ### 视频 / 成片
+- [make-the-film](wiki/entries/make-the-film.md) — 一两句话让编码 agent 自写渲染器、在同一时钟上配乐做成短片，不走视频生成模型（247★，Apache-2.0）
+- [hd-gif](wiki/entries/hd-gif.md) — 用 gifski 把录屏/片段做成适合发 X 的高清循环 GIF，自动压进 15 MB/5 MB（2★，MIT）
+- [mp4-to-html-video](wiki/entries/mp4-to-html-video.md) — 把参考动效视频反编译成可逐帧渲染、可改文案的 HTML/Canvas（1★；仓内未见 LICENSE）
 - [Lumina SFX](wiki/entries/lumina-sfx.md) — 本地 2,882 个可编辑音效与双耳定位，代码 MIT、音效库不可再包装成竞争性 skill（294★）
 - [earshot](wiki/entries/earshot.md) — 用代码渲染 922 个音效设计，也可代 agent 听和补全缺失声音（6,168★，MIT；与 Lumina SFX / sfx-skill 互补）
 - [/brag](wiki/entries/brag.md) — 把刚做完的项目做成带配乐和分享文案的发布短片；经典流程走 HyperFrames，也有不绑的 slim 版（23,035★，MIT）
@@ -461,6 +466,10 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [h3-fight](wiki/entries/h3-fight.md) — MiniMax H3 打戏/运动提示词库 + 提交前检查（133★；工具 MIT，提示词库 CC BY-NC 4.0）
 
 ### 知识库 / 科学 / 其他高信号
+- [Asking the Right Questions Skill](wiki/entries/asking-right-questions-skill.md) — 把《学会提问》蒸馏成 12 项审查方法，默认先提问、不擅自改写（0★，MIT；方法蒸馏，不能替代原书）
+- [Optics Agent Skills](wiki/entries/optics-agent-skills.md) — 用 Optiland / RayOptics 分析镜头处方并交叉验证（3★，MIT）
+- [DFT Skills](wiki/entries/dft-skills.md) — 文献锚定的 DFT / AIMD / MLIP 工作流编排（17★，MIT；VASP 等求解器需自备许可；仓最近推送停在 2026-08-16）
+- [SPSS Academic Workflow](wiki/entries/spss-academic-workflow.md) — 本机 SPSS 做中文实证，并导出表格与 LaTeX/PDF（33★，MIT；需 Windows 与 SPSS 许可）
 - [Auto-Empirical Research Skills](wiki/entries/auto-empirical-research-skills.md) — 社科实证研究技能库，README 检索页写 1,151 个技能；介绍帖的「20 分钟顶刊 / 两万三千技能」未核实（5,199★，CC BY-SA 4.0）
 - [android2linux](wiki/entries/android2linux.md) — 按机型把安卓手机刷成 postmarketOS / Ubuntu Touch；⚠ 可能变砖（266★，MIT）
 - [活人感写作（human-writing）](wiki/entries/human-writing.md) — 卡兹克单独开源的中文活人感写作 skill（4,805★，MIT）

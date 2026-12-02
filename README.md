@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-563-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-573-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（563 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（573 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -126,6 +126,10 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 > 以下为 Catalog 中近期高信号 / 官方包摘录。完整列表 → **[Catalog](wiki/Catalog.md)**
 
 ### 官方 / 厂商包
+- [OpenAI Plugins（官方）](wiki/entries/openai-plugins.md) — Codex 当前官方插件/技能示例；`openai/skills` 已弃用（openai/plugins，8,515★；根目录未见 LICENSE。本窗来自盘点帖）
+- [MiniMax Skills（官方）](wiki/entries/minimax-skills.md) — 前端/全栈/移动端/Shader 与 MiniMax 多模态技能，项目标为 Beta（MiniMax-AI/skills，13,942★，MIT）
+- [Venice Skills（官方）](wiki/entries/venice-skills.md) — Venice API 分面技能，与 swagger 同步（veniceai/skills，9★，MIT；社区信号仍薄）
+- [fal.ai Skills（社区）](wiki/entries/fal-skills.md) — 经 genmedia CLI 调 fal 图像/视频/3D 配方（fal-ai-community/skills，288★，MIT；不是 fal-ai 官方 org 仓）
 - [Agent Toolkit for AWS（官方）](wiki/entries/aws-agent-toolkit.md) — AWS 官方 MCP / 技能 / 插件，覆盖选服务、IaC、serverless、Bedrock AgentCore 等（3,715★，Apache-2.0；本窗来自早报盘点，不是官方发帖）
 - [Storybook Skills（官方）](wiki/entries/storybook-skills.md) — Storybook 11 自带：查组件文档、写/测 stories、UI 审阅；建议 `npx storybook automigrate skills` 与项目版本对齐（storybookjs/skills，5★，仓内未声明许可证）
 - [Laravel Rust Skills（官方）](wiki/entries/laravel-rust-skills.md) — 新应用自带 7 个技能，按本机安装版本的框架文档写惯用 Laravel Rust（laravel/rust，545★，MIT）
@@ -212,6 +216,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [郑希观点库（zhengxi-views）](wiki/entries/zhengxi-views.md) — 可溯源检索易方达基金经理郑希的公开观点、方法与持仓，并可按该框架对比基金（1,778★；代码 MIT，仅供研究学习，非投资建议）
 
 ### 设计 / UI / 品味
+- [unprompted](wiki/entries/unprompted.md) — 40 条反套路规则 + 6 种 WCAG 原型，导出 Tailwind v4 / shadcn，并带 slop 检查与对比度门禁（516★，MIT）
+- [Scrolltide AI Studio](wiki/entries/scrolltide-ai-studio.md) — 从 9 个真实滚动作品改出「滚动时会表演」的落地页（432★；技能 MIT，`library/` 另有许可）
 - [swiftui-microinteractions](wiki/entries/swiftui-microinteractions.md) — 按一句话生成带弹簧物理和触觉反馈的 SwiftUI 微交互（141★，MIT；与 SwiftUI Pro 互补，开源技能不含付费 Pro）
 - [paper-vinyl（唱片折纸）](wiki/entries/paper-vinyl.md) — 按一首歌的音色和节奏做会展开的黑胶纸剧场，Blender 渲染（70★，MIT）
 - [Ref-to-PPTX](wiki/entries/ref-to-pptx-skill.md) — 先上传视觉参考，再做成 HTML 预览和可编辑 PPTX（328★，MIT）
@@ -274,6 +280,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [LofiBot Design](wiki/entries/lofibot-design.md) — Q 版反应 GIF、像素头像和品牌横幅三件套（1★，MIT；示例角色图不可当商用素材）
 
 ### 工程 / 交付 / Meta
+- [n8n Skills](wiki/entries/n8n-skills.md) — 14 个技能教 agent 写对 n8n 表达式、用 n8n-mcp、修校验错误并部署自托管（6,749★，MIT；需先装 n8n-mcp）
+- [Bambu Studio AI](wiki/entries/bambu-studio-ai.md) — 为 Bambu Lab 找模型、做参数化零件和可打印检查，按 Print 的是你自己（300★，MIT）
 - [Abaqus AI Skills](wiki/entries/abaqus-ai-skills.md) — 用 Abaqus Python 接口建模、提交、抽结果，引用数字前要过手算/平衡检查（16★，MIT；需本机授权的 Abaqus）
 - [dzhng/skills](wiki/entries/dzhng-skills.md) — 探索、写规格、无人值守实现再策展的约 38 个跨项目技能（1,523★，MIT）
 - [oh-my-agent](wiki/entries/oh-my-agent.md) — 按任务装 QA / 设计 / 调试技能，或拉起规划-开发-审查团队（1,481★，MIT；本窗来自盘点帖）
@@ -376,6 +384,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Jason Zhu GEO/SEO Skills](wiki/entries/jasonzhu-geo-seo-skills.md) — 知识图谱实体缺口、多引擎 AEO 月榜、GSC/GA4 AI 流量与图片剪枝等 10 套 MIT 配方（介绍帖点名 4 套；与 OpenAEO 互补）
 
 ### 视频 / 成片
+- [Muse Video Prompt Skill](wiki/entries/muse-video-prompt-skill.md) — Muse 内置视频的六段提示词、分段拼接和抽帧核对（441★，MIT；部分地区上游仍 403。与 LuoJiangYong 的策划技能不是同一条）
 - [make-the-film](wiki/entries/make-the-film.md) — 一两句话让编码 agent 自写渲染器、在同一时钟上配乐做成短片，不走视频生成模型（247★，Apache-2.0）
 - [hd-gif](wiki/entries/hd-gif.md) — 用 gifski 把录屏/片段做成适合发 X 的高清循环 GIF，自动压进 15 MB/5 MB（2★，MIT）
 - [mp4-to-html-video](wiki/entries/mp4-to-html-video.md) — 把参考动效视频反编译成可逐帧渲染、可改文案的 HTML/Canvas（1★；仓内未见 LICENSE）
@@ -466,6 +475,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [h3-fight](wiki/entries/h3-fight.md) — MiniMax H3 打戏/运动提示词库 + 提交前检查（133★；工具 MIT，提示词库 CC BY-NC 4.0）
 
 ### 知识库 / 科学 / 其他高信号
+- [cos顶会skill](wiki/entries/cos-topconf-skill.md) — 把顶会/专业文献炼成带原文核查和洁净室验收的领域科研 Skill（55★，MIT；元技能，不是发论文按钮）
 - [Asking the Right Questions Skill](wiki/entries/asking-right-questions-skill.md) — 把《学会提问》蒸馏成 12 项审查方法，默认先提问、不擅自改写（0★，MIT；方法蒸馏，不能替代原书）
 - [Optics Agent Skills](wiki/entries/optics-agent-skills.md) — 用 Optiland / RayOptics 分析镜头处方并交叉验证（3★，MIT）
 - [DFT Skills](wiki/entries/dft-skills.md) — 文献锚定的 DFT / AIMD / MLIP 工作流编排（17★，MIT；VASP 等求解器需自备许可；仓最近推送停在 2026-08-16）

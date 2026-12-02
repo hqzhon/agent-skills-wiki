@@ -7,16 +7,26 @@ High-signal agent skills mined from X. Sorted by added date (newest first), then
 | [Abaqus AI Skills（有限元：建模、求解、验收）](entries/abaqus-ai-skills.md) | fea, abaqus, engineering, simulation, skill-pack | [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2127962548251291866) | 2026-12-02 |
 | [Asking the Right Questions Skill（《学会提问》批判性审查）](entries/asking-right-questions-skill.md) | critical-thinking, writing, prompts, chinese, skill | [@HanQiqun](https://x.com/HanQiqun/status/2127972253967221161) | 2026-12-02 |
 | [Agent Toolkit for AWS（官方：在 AWS 上构建、部署和管理）](entries/aws-agent-toolkit.md) | official, aws, cloud, mcp, skill-pack | [@Kent60921_0x](https://x.com/Kent60921_0x/status/2127927007858045431) | 2026-12-02 |
+| [Bambu Studio AI（Bambu Lab 打印：找模型、建模、可打印检查）](entries/bambu-studio-ai.md) | 3d-printing, bambu-lab, cad, makerworld, skill | [@hsianghui](https://x.com/hsianghui/status/2128061459393618293) | 2026-12-02 |
+| [cos顶会skill（把领域文献炼成可验证的科研 Skill）](entries/cos-topconf-skill.md) | academic, research, meta-skill, papers, skill | [@OLDPANN](https://x.com/OLDPANN/status/2128065965909049363) | 2026-12-02 |
 | [DFT Skills（第一性原理 / VASP 工作流）](entries/dft-skills.md) | dft, vasp, materials-science, research, skill | [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2128002026227556849) | 2026-12-02 |
+| [fal.ai Skills（社区：genmedia CLI 与模型配方）](entries/fal-skills.md) | fal, community, image, video, 3d, genmedia, skill-pack | [@achxvi](https://x.com/achxvi/status/2128036455368774050) | 2026-12-02 |
 | [hd-gif（给 X 用的高清 GIF）](entries/hd-gif.md) | gif, video, ffmpeg, gifski, skill | [@JI](https://x.com/JI/status/2127965055329394828) | 2026-12-02 |
 | [Jason Zhu GEO/SEO Skills（知识图谱、AEO 与 AI 搜索流量）](entries/jasonzhu-geo-seo-skills.md) | seo, geo, aeo, schema, marketing, skill-pack | [@GoSailGlobal](https://x.com/GoSailGlobal/status/2127813527343903028) | 2026-12-02 |
 | [Laravel Rust Skills（官方：7 个技能随新应用提供）](entries/laravel-rust-skills.md) | official, laravel, rust, backend, skill-pack | [@taylorotwell](https://x.com/taylorotwell/status/2127837916684800372) | 2026-12-02 |
 | [make-the-film（一句话做短片）](entries/make-the-film.md) | video, creative-coding, animation, shaders, skill | [@RoundtableSpace](https://x.com/RoundtableSpace/status/2127972272761938002) | 2026-12-02 |
+| [MiniMax Skills（官方：前端/全栈/移动端与多模态）](entries/minimax-skills.md) | official, minimax, frontend, mobile, multimodal, skill-pack | [@achxvi](https://x.com/achxvi/status/2128036455368774050) | 2026-12-02 |
 | [mp4-to-html-video（把参考视频反编译成网页代码）](entries/mp4-to-html-video.md) | video, html, canvas, reverse-engineering, skill | [@cybershanzhi](https://x.com/cybershanzhi/status/2127991517776351679) | 2026-12-02 |
+| [Muse Video Prompt Skill（Muse 内置视频：提示词到拼长片）](entries/muse-video-prompt-skill.md) | video, muse, prompt, stitching, skill | [@paisalrvldo](https://x.com/paisalrvldo/status/2128056910830313726) | 2026-12-02 |
+| [n8n Skills（14 个工作流技能 + 路由）](entries/n8n-skills.md) | n8n, automation, mcp, workflow, skill-pack | [@GitTrend0x](https://x.com/GitTrend0x/status/2128089528543928830) | 2026-12-02 |
+| [OpenAI Plugins（官方：Codex 插件与技能示例）](entries/openai-plugins.md) | official, openai, codex, plugins, skill-pack | [@achxvi](https://x.com/achxvi/status/2128036455368774050) | 2026-12-02 |
 | [Optics Agent Skills（光学设计：多引擎交叉验证）](entries/optics-agent-skills.md) | optics, lens-design, engineering, zemax, skill-pack | [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2127968022799483076) | 2026-12-02 |
+| [Scrolltide AI Studio（会跟着滚动演出的落地页）](entries/scrolltide-ai-studio.md) | frontend, scroll, animation, landing-page, skill | [@yyw2026](https://x.com/yyw2026/status/2128046063114199078) | 2026-12-02 |
 | [Skillland Skills（给 SKILL.md 打分、修好、再建新的）](entries/skillland-skills.md) | lint, validator, skill-authoring, quality, skill-pack | [@Ryrenz](https://x.com/Ryrenz/status/2127766930484310508) | 2026-12-02 |
 | [SPSS Academic Workflow（中文实证：分析到 LaTeX/PDF）](entries/spss-academic-workflow.md) | academic, spss, statistics, latex, chinese, skill | [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2127978389336441242) | 2026-12-02 |
 | [Storybook Skills（官方：组件文档、写/测 stories、UI 审阅）](entries/storybook-skills.md) | official, storybook, frontend, ui, testing, skill-pack | [@storybookjs](https://x.com/storybookjs/status/2127823947135959460) | 2026-12-02 |
+| [unprompted（反 AI 味网页设计引擎）](entries/unprompted.md) | design, anti-slop, frontend, wcag, skill-pack | [@GitTrend0x](https://x.com/GitTrend0x/status/2128089528543928830) | 2026-12-02 |
+| [Venice Skills（官方：Venice API 分面技能）](entries/venice-skills.md) | official, venice, api, privacy, skill-pack | [@achxvi](https://x.com/achxvi/status/2128036455368774050) | 2026-12-02 |
 | [ADE Document Processing Skills（LandingAI 官方：把复杂文档抽成可追溯结构化数据）](entries/ade-document-processing-skills.md) | official, landingai, documents, extraction, ocr, skill | [@adnan_hashmi](https://x.com/adnan_hashmi/status/2127417201019810209) | 2026-12-01 |
 | [/brag（把刚做完的项目做成发布短片）](entries/brag.md) | video, launch, product-demo, hyperframes, skill | [@toolkaer](https://x.com/toolkaer/status/2127624961120403925) | 2026-12-01 |
 | [CodeFilm Studio（纯代码 1080p60 商业宣传片）](entries/codefilm-studio.md) | video, launch, webgl, canvas, commercial, skill | [@Leviwoyun](https://x.com/Leviwoyun/status/2127717446014660631) | 2026-12-01 |

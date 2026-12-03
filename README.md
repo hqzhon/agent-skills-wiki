@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-573-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-588-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（573 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（588 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -133,6 +133,14 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Agent Toolkit for AWS（官方）](wiki/entries/aws-agent-toolkit.md) — AWS 官方 MCP / 技能 / 插件，覆盖选服务、IaC、serverless、Bedrock AgentCore 等（3,715★，Apache-2.0；本窗来自早报盘点，不是官方发帖）
 - [Storybook Skills（官方）](wiki/entries/storybook-skills.md) — Storybook 11 自带：查组件文档、写/测 stories、UI 审阅；建议 `npx storybook automigrate skills` 与项目版本对齐（storybookjs/skills，5★，仓内未声明许可证）
 - [Laravel Rust Skills（官方）](wiki/entries/laravel-rust-skills.md) — 新应用自带 7 个技能，按本机安装版本的框架文档写惯用 Laravel Rust（laravel/rust，545★，MIT）
+- [Laravel Agent Skills（官方）](wiki/entries/laravel-agent-skills.md) — 审 PHP/Laravel 改动、部署 Cloud、配置 Nightwatch、同步 starter kit（laravel/agent-skills，748★；根目录未见 LICENSE；与 laravel/rust 不是同一仓）
+- [Docker Skills（官方）](wiki/entries/docker-skills.md) — Dockerfile / Compose / Sandboxes / Docker Agent（docker/skills，662★，Apache-2.0）
+- [WordPress Agent Skills（官方）](wiki/entries/wordpress-agent-skills.md) — 区块、插件、REST/Abilities、WP-CLI 与 Playground（WordPress/agent-skills，2,423★，GPL-2.0-or-later）
+- [dbt Agent Skills（官方）](wiki/entries/dbt-agent-skills.md) — 模型/测试、语义层、Mesh 与 Core→v2 迁移（dbt-labs/dbt-agent-skills，777★，Apache-2.0）
+- [ClickHouse Agent Skills（官方）](wiki/entries/clickhouse-agent-skills.md) — 最佳实践、架构、chdb 与 clickhousectl（ClickHouse/agent-skills，581★，Apache-2.0）
+- [GSAP Skills（官方）](wiki/entries/gsap-skills.md) — 时间线、ScrollTrigger 与已免费的全部插件（greensock/gsap-skills，19,448★，MIT）
+- [Trail of Bits Skills（官方）](wiki/entries/trailofbits-skills.md) — 安全分析与审计的官方 marketplace（trailofbits/skills，8,618★，CC-BY-SA-4.0）
+- [Browserbase Skills（官方）](wiki/entries/browserbase-skills.md) — 云端/本地浏览器自动化、追踪与调研（browserbase/skills，3,761★；根目录未见 LICENSE）
 - [Stripe AI（官方支付与接入技能包）](wiki/entries/stripe-ai.md) — 支付 / 计费 / Connect / Stripe Apps 等 11 个官方技能，旧 toolkit 已弃用（2,101★，MIT）
 - [Sentry Skills（Sentry 官方工程技能包）](wiki/entries/sentry-skills.md) — 约 40 个代码审查 / 提交 / PR / 安全审查技能，不是接入 Sentry 排障包（1,212★，Apache-2.0）
 - [Meta VR Agentic Tools（官方）](wiki/entries/meta-vr-agentic-tools.md) — Quest / Horizon OS 开发技能 + metavr CLI / MCP（255★，Apache-2.0；仓最近推送停在 2026-09-24）
@@ -154,6 +162,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [vela-agent-skills（LuxAlgo 官方）](wiki/entries/vela-agent-skills.md) — 金融图表库自带 6 个 skill + llms.txt，避免模型编过时 API（1,378★，Apache-2.0）
 - [Meteor Agent Skills（官方）](wiki/entries/meteor-agent-skills.md) — Meteor 3 开发与迁移 17 技能
 - [last30days](wiki/entries/last30days-skill.md) — 近 30 天 Reddit / X / Polymarket 真实讨论调研
+- [Horizon](wiki/entries/horizon.md) — 自托管新闻雷达：多源聚合、中英简报，附可加载 horizon 技能（Thysrael/Horizon，15,605★，MIT）
 - [Gemini API Skills（Google 官方）](wiki/entries/gemini-skills.md) — Gemini API / 媒体生成 CLI
 - [Expo Skills（官方）](wiki/entries/expo-skills.md) — React Native / EAS
 - [Vercel Agent Skills（官方技能包）](wiki/entries/vercel-agent-skills.md) — React / Next.js 性能规则、Vercel 部署与成本审计（34,881★；与 skills CLI、agent-browser 不是同一个仓）
@@ -381,6 +390,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Instagram Agent Skill](wiki/entries/instagram-agent-skill.md) — 13 个 Instagram 运营技能：钩子打分、对标、文案与去 AI 腔，默认不代发（7,116★，MIT；与 YouTube Agent Skill 为同一作者姊妹包）
 - [AI Visibility Audit](wiki/entries/ai-visibility-audit.md) — 查本地服务商在 ChatGPT 等回答里好不好找，并给出五条带证据的下一步（1★，MIT；回答测试是近似）
 - [OpenAEO](wiki/entries/openaeo.md) — 查产品在 ChatGPT 等回答里会不会被推荐，并给出带证据的修复清单（151★，MIT；技能免密钥，正文会为 Jam 导流）
+- [jev-seo](wiki/entries/jev-seo.md) — 从一个首页 URL 做现场 SEO 审计，出 PDF/XLSX/Markdown（AgriciDaniel/jev-seo，1,082★，MIT；仓最近推送停在 2026-09-22）
 - [Jason Zhu GEO/SEO Skills](wiki/entries/jasonzhu-geo-seo-skills.md) — 知识图谱实体缺口、多引擎 AEO 月榜、GSC/GA4 AI 流量与图片剪枝等 10 套 MIT 配方（介绍帖点名 4 套；与 OpenAEO 互补）
 
 ### 视频 / 成片
@@ -399,6 +409,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Moodreel](wiki/entries/moodreel.md) — 先测量参考片的节奏和镜头，再蒸馏成风格包并写成新片（128★，MIT；从观察名单升级）
 - [Content Skills](wiki/entries/contentskills.md) — 脚本、竖屏成片、发布和私信跟进技能包（213★，AGPL-3.0；Blotato 开源包）
 - [OpenGame](wiki/entries/opengame.md) — 从可玩 HTML5 模板改游戏、测试并打包，同组织 OpenMotion 的游戏向产品（2,659★，Apache-2.0）
+- [Game Autoresearch](wiki/entries/game-autoresearch.md) — 把游戏做成可训练的研究环境：Rust 模拟器、可视化回放、按预算迭代（技能在 gameautoresearch.github.io；本窗介绍帖 80 赞 / 59 收藏）
 - [Reference to Game](wiki/entries/reference-to-game.md) — 从参考图/视频保住风格与配色，再做成可玩的游戏（382★，MIT）
 - [reel-animated-explainer](wiki/entries/reel-animated-explainer.md) — 口播视频做成带逐词字幕和讲解动画的 Reel，不走视频生成模型（5★，MIT）
 - [AutoClip](wiki/entries/autoclip.md) — 本地优先把长视频/链接切成各平台成片、封面、文案和发布包（17,578★，MIT；技能 + CLI/MCP）
@@ -459,10 +470,14 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [img2threejs](wiki/entries/img2threejs.md) — 把参考图重建成纯代码、可过质量门的过程式 Three.js 模型（22,198★，Apache-2.0）
 - [Godogen](wiki/entries/godogen.md) — 在 Godot / Bevy / Babylon / three.js / HTML 里选型，并按预算生成精灵、三维和音效（7,455★，MIT；付费 API 先问再调）
 - [Three.js Game Skills](wiki/entries/threejs-game-skills.md) — 10 个技能做可玩的 Three.js 浏览器游戏：导演路由 + 玩法 / AAA 画面与特效 / UI / 资源 / 验收（2,913★，MIT；本窗作者第一方更新）
+- [Three.js Skills（CloudAI-X）](wiki/entries/cloudai-threejs-skills.md) — 对准 three.js r186 / R3F 9.8 的分面知识技能（CloudAI-X/threejs-skills，4,721★，MIT；与 Awesome Graphics、Game Skills 不是同一仓）
+- [r3f-skills](wiki/entries/r3f-skills.md) — 9 个 React Three Fiber 技能，带 references（EnzeD/r3f-skills，138★；根目录未见 LICENSE）
+- [Forma](wiki/entries/forma.md) — 给 agent 用的轻量无头 3D 建模引擎，根目录有 SKILL.md，另提供 MCP/CLI（wrong-nebula/forma，628★，MIT；本窗介绍帖 2,370 赞 / 3,072 收藏）
 - [papercraft](wiki/entries/papercraft.md) — 弹出式剪纸风 Three.js 游戏/场景/短片，带结构类型和出片脚本（262★，MIT；本窗介绍帖 190 赞）
 - [diorama](wiki/entries/diorama.md) — 可旋转 Three.js 立体模型盒，先选像素/卡通外观和模型来源（710★，MIT）
 - [Blueprint](wiki/entries/blueprint.md) — 草图或平面图建成会在图纸上自行组装的 Blender 房子，再拍走进去的短片（171★，MIT；从观察名单升级）
 - [drama-skills（ZenStory）](wiki/entries/drama-skills.md) — 短剧/漫剧十二技能：点子或原著 → 剧本/分镜/提示词/成片（4,782★，MIT）
+- [Oh Story（ZenStory 网文）](wiki/entries/oh-story.md) — 14 个网文技能：扫榜、拆文、大纲细纲、连载、去 AI 味与封面（zenstory-ai/oh-story-claudecode，9,085★，MIT；与短剧包不是同一仓）
 - [CodeFilm Studio](wiki/entries/codefilm-studio.md) — 纯代码 WebGL2 / Canvas 做 1080p60 商业宣传片，32 套风格，零 AI 视频额度（新仓 3★，Apache-2.0；同作者另有 gif-factory）
 - [BB-Video](wiki/entries/bb-video.md) — 纯代码画出讲解片 / 产品宣传片，37 种风格，给 URL 就能做宣传片（207★，MIT）
 - [wallstreet-explainer](wiki/entries/wallstreet-explainer.md) — 华尔街式财经/科技解说短片：真新闻作证据，深蓝底 + 金色大数字，横竖屏、有口播/无人出镜四种模式（1,017★，MIT）

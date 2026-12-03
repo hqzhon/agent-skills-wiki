@@ -1,12 +1,12 @@
 {
   "timezone": "Asia/Shanghai",
-  "last_scan_at": "2026-12-03T13:52:00+08:00",
-  "last_since_id": "2128364988742205894",
+  "last_scan_at": "2026-12-04T07:52:27+08:00",
+  "last_since_id": "2128636170750029982",
   "machine_mirror": "/Users/apple/code/agent-skills-wiki",
   "queries": [
     "(\"SKILL.md\" OR \"agent skill\" OR \"agent skills\" OR \"claude skill\" OR \"cursor skill\") -is:retweet lang:en",
     "(\"SKILL.md\" OR \"agent skill\" OR 智能体技能 OR agent技能) -is:retweet lang:zh",
     "(\"awesome skills\" OR \"skills library\" OR \"reusable skill\") (agent OR cursor OR claude) -is:retweet"
   ],
-  "last_result": "Window after 2128275772607500533 (12-03 07:52, ~6h). EN 218 / ZH 62 / library 2, all paged to end; 282 unique ids (all new); 218 t.co unfurled (210 ok, 8 were 404). 7 accepted: world-taste, prism-plot, visualize, higgsfield-skills, antigravity-skills, gbro-collage-broll, seecut. Skipped catalog repeats, listicles, unmaintained vibe-motion, Acurast funnel. Watch: Convex marketplace warning, design-director, motionlock, wsinsight, java-spring-boot-agent-skills."
+  "last_result": "Window after 2128457443072180413 (12-03 19:52, ~12h; 01:45 run left no record). EN 412 / ZH 60 / library 14, all paged to end; 485 unique ids (all new); 439 t.co unfurled (423 200, 9 301, 3 400, 3 404, 1 406). 4 accepted: apple-design-skill, cook, migrate-post-quantum, x-agent-skill. Skipped catalog repeats, Acurast funnel, BlackRock Advisor Center (vendor-locked), incomplete TANTIRA/pqc-anything. Watch: Scrolltide sibling skills (0★), lekhan-pdf-skill (5★), fork-point (15★)."
 }

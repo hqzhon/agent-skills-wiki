@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-595-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-607-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（595 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（607 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -111,6 +111,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 | [MengTo Skills](wiki/entries/mengto-skills.md) | [MengTo/Skills](https://github.com/MengTo/Skills) | 7.7k | Design+Code skill pack: HTML demos, 3D, illustration |
 | [earshot](wiki/entries/earshot.md) | [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) | 6.2k | Code-rendered sound effects plus listening tools for coding agents |
 | [.NET Agent Skills](wiki/entries/dotnet-skills.md) | [dotnet/skills](https://github.com/dotnet/skills) | 5.9k | Official C# / MSBuild / NuGet skills with public evals |
+| [Apple Design Skill](wiki/entries/apple-design-skill.md) | [dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill) | 5.3k | Cross-platform UI review against Apple's HIG |
 | [Blender Skills（arjun988）](wiki/entries/blender-skills-arjun.md) | [arjun988/blender-skills](https://github.com/arjun988/blender-skills) | 5.0k | 94 Blender MCP skills from blockout to engine export |
 | [Seedance 2.0 Prompt Skill](wiki/entries/seedance2-skill.md) | [dexhunter/seedance2-skill](https://github.com/dexhunter/seedance2-skill) | 4.6k | Prompt writing for Jimeng Seedance 2.0, EN/ZH SKILL.md |
 | [wechat-selkies](wiki/entries/wechat-selkies.md) | [nickrunning/wechat-selkies](https://github.com/nickrunning/wechat-selkies) | 4.5k | Docker WeChat/QQ desktop plus an agent skill to operate it |
@@ -126,6 +127,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 > 以下为 Catalog 中近期高信号 / 官方包摘录。完整列表 → **[Catalog](wiki/Catalog.md)**
 
 ### 官方 / 厂商包
+- [migrate-post-quantum（Factory 官方）](wiki/entries/migrate-post-quantum.md) — 只读盘点量子脆弱的公钥用法，再对代码/配置开 PR；合并、轮换密钥和改生产必须人工批准（Factory-AI/migrate-post-quantum，本窗可见 0★，MIT）
 - [OpenAI Plugins（官方）](wiki/entries/openai-plugins.md) — Codex 当前官方插件/技能示例；`openai/skills` 已弃用（openai/plugins，8,515★；根目录未见 LICENSE。本窗来自盘点帖）
 - [MiniMax Skills（官方）](wiki/entries/minimax-skills.md) — 前端/全栈/移动端/Shader 与 MiniMax 多模态技能，项目标为 Beta（MiniMax-AI/skills，13,942★，MIT）
 - [Venice Skills（官方）](wiki/entries/venice-skills.md) — Venice API 分面技能，与 swagger 同步（veniceai/skills，9★，MIT；社区信号仍薄）
@@ -163,6 +165,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [vela-agent-skills（LuxAlgo 官方）](wiki/entries/vela-agent-skills.md) — 金融图表库自带 6 个 skill + llms.txt，避免模型编过时 API（1,378★，Apache-2.0）
 - [Meteor Agent Skills（官方）](wiki/entries/meteor-agent-skills.md) — Meteor 3 开发与迁移 17 技能
 - [last30days](wiki/entries/last30days-skill.md) — 近 30 天 Reddit / X / Polymarket 真实讨论调研
+- [Agent Reach](wiki/entries/agent-reach.md) — 多平台只读搜索/阅读（X / Reddit / B 站 / 小红书等），CLI + 技能 + MCP（Panniantong/Agent-Reach，116,855★，MIT；不要从 PyPI 装同名包）
 - [Horizon](wiki/entries/horizon.md) — 自托管新闻雷达：多源聚合、中英简报，附可加载 horizon 技能（Thysrael/Horizon，15,605★，MIT）
 - [Gemini API Skills（Google 官方）](wiki/entries/gemini-skills.md) — Gemini API / 媒体生成 CLI
 - [Expo Skills（官方）](wiki/entries/expo-skills.md) — React Native / EAS
@@ -226,6 +229,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [郑希观点库（zhengxi-views）](wiki/entries/zhengxi-views.md) — 可溯源检索易方达基金经理郑希的公开观点、方法与持仓，并可按该框架对比基金（1,778★；代码 MIT，仅供研究学习，非投资建议）
 
 ### 设计 / UI / 品味
+- [Apple Design Skill](wiki/entries/apple-design-skill.md) — 按苹果 123 页 HIG 审 Flutter / RN / Tauri / Electron / SwiftUI 等界面（dickwu/apple-design-skill，5,273★，MIT；与已收的小号 HIG 包不是同一仓）
 - [unprompted](wiki/entries/unprompted.md) — 40 条反套路规则 + 6 种 WCAG 原型，导出 Tailwind v4 / shadcn，并带 slop 检查与对比度门禁（516★，MIT）
 - [Scrolltide AI Studio](wiki/entries/scrolltide-ai-studio.md) — 从 9 个真实滚动作品改出「滚动时会表演」的落地页（432★；技能 MIT，`library/` 另有许可）
 - [swiftui-microinteractions](wiki/entries/swiftui-microinteractions.md) — 按一句话生成带弹簧物理和触觉反馈的 SwiftUI 微交互（141★，MIT；与 SwiftUI Pro 互补，开源技能不含付费 Pro）
@@ -347,6 +351,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [skill-guard](wiki/entries/skill-guard.md) · [SkillSpector](wiki/entries/skillspector.md) · [aig-skill-scan](wiki/entries/aig-skill-scan.md) · [agnix](wiki/entries/agnix.md) · [Skill Lens](wiki/entries/skill-lens.md) · [Ratchet](wiki/entries/ratchet.md) — 安装卫生 / 信任门；agnix 做 SKILL.md / CLAUDE.md 等配置 lint + autofix（~484★）；Skill Lens 查本机哪一份 SKILL.md 真正生效（2★，MIT）；Ratchet 把能检查的规则编成工具调用前钩子（147★，MIT）
 - [Skillland Skills](wiki/entries/skillland-skills.md) — 按官方规范给 SKILL.md 打分、自动修到 A，并按问答建新技能（161★，MIT；另有校验 CLI 与 GitHub Action）
 - [Antigravity Skill Vault](wiki/entries/antigravity-skills.md) — 307 个社区技能，用 CLI 按名字/标签/精选包安装，避免一次全装（rmyndharis/antigravity-skills，2,196★，MIT；不是 Google 官方包）
+- [Awesome Muse Skills](wiki/entries/awesome-muse-skills.md) — Muse 社区技能目录，README 计 2,648 个（899 原创 + 1,749 导入）（aicodedecode/awesome-muse-skills，145★，MIT；导入技能装前要审）
 - [Skills Hub](wiki/entries/skills-hub.md) — 一次安装技能，再同步到多家编码助手的桌面管理器，带可加载的 manage-skills-hub（1,900★，MIT；不是领域配方）
 - [vibe-shield](wiki/entries/vibe-shield.md) — AI 生成应用的静态安全扫描（含 MCP/Skill 投毒）
 - [ghost-qa](wiki/entries/ghost-qa.md) — 前端交稿前的无头浏览器闭环 QA
@@ -377,10 +382,13 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Grim Prompter](wiki/entries/grim-prompter.md) — 对着仓库做可追溯威胁建模：36 套架构工作流 + 证据报告（538★，MIT）
 
 ### 营销 / 增长
+- [x-agent-skill](wiki/entries/x-agent-skill.md) — 11 个技能起草 X 帖/评论/简介和周计划，发帖需你批准（Jakeschincariol/x-agent-skill，134★，MIT；仓最近推送停在 2026-09-29。与 X导师.skill、x-post-reader 互补）
 - [Restaurant AI Skills](wiki/entries/restaurant-ai-skills.md) — 菜单贡献、预订、评价回复、no-show 等 13 个餐厅技能，MIT 且不绑订阅（286★）
 - [活人感写作（human-writing）](wiki/entries/human-writing.md) — 中文长文先过材料关再去模型腔，与 khazix-skills 不是同一仓（4,805★，MIT）
 - [赛博小晚 3.0](wiki/entries/cyber-xiaowan.md) — Personal Agent 的思考与决策主脑，不自带发帖脚本（391★；根目录未见 LICENSE）
 - [Social Media Research Skills](wiki/entries/social-media-research-skills.md) — 爆款/评论/广告库/趋势调研（7,979★，MIT；需 ScrapeCreators API，以 README 平台列表为准）
+- [Social Media Skills](wiki/entries/social-media-skills.md) — 106 个社媒策划/文案/增长技能（social-media-skills/skills，477★，MIT；与上一行调研包不是同一仓，不要默认全装；仓最近推送停在 2026-10-15）
+- [Cross-Border E-Commerce AI Skills](wiki/entries/ecommerce-ai-skills.md) — 跨境运营知识库 + 9 个技能，缺数据不编销量，改店铺需人工审批（kangise/ecommerce-ai-skills，128★，CC0；与店铺工程包 commerce-agent-skills 不是同一回事）
 - [last30days-cn](wiki/entries/last30days-skill-cn.md) — 微博/小红书/B 站/知乎等中文平台近 30 天讨论与全网热榜（2,245★，MIT；last30days 的中文本土化 fork）
 - [Seed Skill](wiki/entries/seed-skill.md) — 11 个种子轮技能：竞品、投资人、计划/路演、条款与跟进（261★，MIT；外联需批准）
 - [Marketing Skills（coreyhaines31）](wiki/entries/marketingskills.md) — CRO / 文案 / SEO / 客户研究 (~58.8k★)
@@ -396,6 +404,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Jason Zhu GEO/SEO Skills](wiki/entries/jasonzhu-geo-seo-skills.md) — 知识图谱实体缺口、多引擎 AEO 月榜、GSC/GA4 AI 流量与图片剪枝等 10 套 MIT 配方（介绍帖点名 4 套；与 OpenAEO 互补）
 
 ### 视频 / 成片
+- [Cook](wiki/entries/cook.md) — 对照参考图/视频长时间迭代 3D 世界、代码渲染短片或界面，直到过你设的门槛；最终渲染需批准（Leonxlnx/cook，1,034★，MIT；仓最近推送停在 2026-10-31。与 Taste Skill、earshot 同一作者）
 - [Muse Video Prompt Skill](wiki/entries/muse-video-prompt-skill.md) — Muse 内置视频的六段提示词、分段拼接和抽帧核对（441★，MIT；部分地区上游仍 403。与 LuoJiangYong 的策划技能不是同一条）
 - [make-the-film](wiki/entries/make-the-film.md) — 一两句话让编码 agent 自写渲染器、在同一时钟上配乐做成短片，不走视频生成模型（247★，Apache-2.0）
 - [hd-gif](wiki/entries/hd-gif.md) — 用 gifski 把录屏/片段做成适合发 X 的高清循环 GIF，自动压进 15 MB/5 MB（2★，MIT）
@@ -515,9 +524,12 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Fingerprint Leaderboard Skill](wiki/entries/fingerprint-leaderboard-skill.md) — 给 Sentient 指纹排行榜写提交并本地回放评测（0★，MIT）
 - [notebooklm-py](wiki/entries/notebooklm-py.md) — 非官方 Gemini Notebook（原 NotebookLM）Python API / CLI / 可加载技能（20,364★，MIT；走未文档化接口，装前看风险说明）
 - [muse-grok-x-search](wiki/entries/muse-grok-x-search.md) — 给 Muse 补上只读 X 搜索（经 Grok Build CLI，227★，MIT）
+- [x-post-reader](wiki/entries/x-post-reader.md) — 经 FxEmbed 免登录、免 API key 读 X（技能 + MCP + CLI，86★，MIT；搜索不是完整索引，仓最近推送停在 2026-10-18）
 - [research-sources（rsrc）](wiki/entries/research-sources.md) — 补上网页搜索看不到的 X / Reddit / HN / YouTube 等，只读 CLI + 技能（244★，MIT；部分源走非官方接口）
 - [NVIDIA Auto Ontology](wiki/entries/nvidia-auto-ontology.md) — 从元数据建本体，经 MCP/CLI/技能做可验证问数（16,159★，Apache-2.0）
 - [Science Skills（Google DeepMind）](wiki/entries/science-skills.md) — 文献与生物信息公共库 / AlphaGenome 等约 40 个科研技能（3,536★，Apache-2.0）
+- [Geoscience Skills](wiki/entries/geoscience-skills.md) — 48 个地球科学技能：地震、测井、三维建模、反演与地统计等（SteadfastAsArt/geoscience-skills，95★，MIT；仓最近推送停在 2026-11-02）
+- [MS/MS Structure Elucidation Skills](wiki/entries/msms-structure-elucidation-skills.md) — MIT Coley 组把串联质谱解析做成 16 个技能（coleygroup/msms-structure-elucidation.skills，3★，MIT；需计算环境和模型文件，不是鉴定结论）
 - [fundraising](wiki/entries/fundraising-skill.md) — 融资 / LP / M&A 操盘护栏
 - [Seed Skill](wiki/entries/seed-skill.md) — 种子轮 11 件套（与 fundraising 不是同一包；261★，MIT）
 - [last30days-cn](wiki/entries/last30days-skill-cn.md) — 中文平台近 30 天讨论调研，互补 last30days

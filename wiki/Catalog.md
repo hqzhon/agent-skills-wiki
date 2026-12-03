@@ -4,28 +4,40 @@ High-signal agent skills mined from X. Sorted by added date (newest first), then
 
 | Skill | Tags | Source | Added |
 | --- | --- | --- | --- |
+| [Apple Design Skill（按苹果 HIG 审跨平台界面）](entries/apple-design-skill.md) | design, apple, hig, frontend, skill | [@OnlyJettTian](https://x.com/OnlyJettTian/status/2128477099610800357) | 2026-12-04 |
+| [Cook（对照参考图长时间迭代，直到视觉过关）](entries/cook.md) | visual, threejs, video, frontend, skill | [@grok](https://x.com/grok/status/2128535202792108120) | 2026-12-04 |
+| [migrate-post-quantum（Factory：盘点并迁移后量子密码）](entries/migrate-post-quantum.md) | official, security, cryptography, pqc, skill | [@factory](https://x.com/factory/status/2128618549803638971) | 2026-12-04 |
+| [x-agent-skill（11 个技能起草 X 内容，发帖需你批准）](entries/x-agent-skill.md) | social, x-twitter, writing, growth, skill-pack | [@fourj_x](https://x.com/fourj_x/status/2128519459229110429) | 2026-12-04 |
+| [Agent Reach（给 agent 补上读不到的公开网页）](entries/agent-reach.md) | research, social, cli, mcp, chinese, skill | [@123dghas](https://x.com/123dghas/status/2128381469051502859) | 2026-12-03 |
 | [Antigravity Skill Vault（307 个可按需安装的技能库）](entries/antigravity-skills.md) | antigravity, skill-pack, catalog, cli, skill | [@omnisc1entt](https://x.com/omnisc1entt/status/2128276974661468606) | 2026-12-03 |
+| [Awesome Muse Skills（Muse 技能目录：原创 + 审过的导入）](entries/awesome-muse-skills.md) | muse, catalog, skill-pack, awesome-list | [@Wnglingdadiao](https://x.com/Wnglingdadiao/status/2128372804915703837) | 2026-12-03 |
 | [Browserbase Skills（官方：浏览器自动化与调研）](entries/browserbase-skills.md) | official, browserbase, browser-automation, skill-pack | [@EdgeFillAI](https://x.com/EdgeFillAI/status/2128185033982615672) | 2026-12-03 |
 | [ClickHouse Agent Skills（官方：查询、架构与 chdb）](entries/clickhouse-agent-skills.md) | official, clickhouse, database, analytics, skill-pack | [@EdgeFillAI](https://x.com/EdgeFillAI/status/2128185033982615672) | 2026-12-03 |
 | [Three.js Skills（CloudAI-X，对准 r186）](entries/cloudai-threejs-skills.md) | threejs, webgl, r3f, graphics, skill-pack | [@LawrenceW_Zen](https://x.com/LawrenceW_Zen/status/2128115730109616623) | 2026-12-03 |
 | [dbt Agent Skills（官方：模型、语义层与 Mesh）](entries/dbt-agent-skills.md) | official, dbt, analytics-engineering, data, skill-pack | [@EdgeFillAI](https://x.com/EdgeFillAI/status/2128185033982615672) | 2026-12-03 |
 | [Docker Skills（官方：Dockerfile、Compose 与 Sandboxes）](entries/docker-skills.md) | official, docker, containers, compose, skill-pack | [@fgchiu](https://x.com/fgchiu/status/2128096806093615223) | 2026-12-03 |
+| [Cross-Border E-Commerce AI Skills（跨境运营知识库与 9 个技能）](entries/ecommerce-ai-skills.md) | ecommerce, marketplace, operations, chinese, skill-pack | [@evander2021](https://x.com/evander2021/status/2128392701578203599) | 2026-12-03 |
 | [Forma（给 agent 用的轻量无头 3D 引擎）](entries/forma.md) | 3d, cad, rust, mcp, skill | [@WrongNebula](https://x.com/WrongNebula/status/2128203228391395390) | 2026-12-03 |
 | [Game Autoresearch（把游戏变成可训练的研究环境）](entries/game-autoresearch.md) | gamedev, reinforcement-learning, simulation, skill | [@kzdagoof](https://x.com/kzdagoof/status/2128260314898866671) | 2026-12-03 |
 | [gbro-collage-broll（半调纸拼贴 B-roll）](entries/gbro-collage-broll.md) | video, collage, gemini, b-roll, skill | [@KinGao476942](https://x.com/KinGao476942/status/2128316511723094049) | 2026-12-03 |
+| [Geoscience Skills（地球科学：地震、测井、三维建模）](entries/geoscience-skills.md) | science, geoscience, geology, geophysics, skill-pack | [@IntimacyLabX](https://x.com/IntimacyLabX/status/2128402629810352586) | 2026-12-03 |
 | [GSAP Skills（官方：时间线、ScrollTrigger 与插件）](entries/gsap-skills.md) | official, gsap, animation, frontend, skill-pack | [@EdgeFillAI](https://x.com/EdgeFillAI/status/2128185033982615672) | 2026-12-03 |
 | [Higgsfield Skills（官方：图像/视频与品牌视觉）](entries/higgsfield-skills.md) | official, higgsfield, image, video, branding, skill-pack | [@theaiuniverse](https://x.com/theaiuniverse/status/2128283178112627147) | 2026-12-03 |
 | [Horizon（自托管 AI 新闻雷达技能）](entries/horizon.md) | news, digest, self-hosted, chinese, skill | [@wind2drain](https://x.com/wind2drain/status/2128199473298022558) | 2026-12-03 |
 | [jev-seo（按页现场 SEO 审计）](entries/jev-seo.md) | seo, audit, cli, skill | [@KROEHSv](https://x.com/KROEHSv/status/2128204105013252600) | 2026-12-03 |
 | [Laravel Agent Skills（官方：审代码、Cloud 与 Nightwatch）](entries/laravel-agent-skills.md) | official, laravel, php, cloud, skill-pack | [@EdgeFillAI](https://x.com/EdgeFillAI/status/2128185033982615672) | 2026-12-03 |
+| [MS/MS Structure Elucidation Skills（MIT Coley：质谱反推分子结构）](entries/msms-structure-elucidation-skills.md) | science, chemistry, mass-spectrometry, official-lab, skill-pack | [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2128453111073411231) | 2026-12-03 |
 | [Oh Story（ZenStory 网文写作技能包）](entries/oh-story.md) | writing, web-novel, chinese, skill-pack | [@fgchiu](https://x.com/fgchiu/status/2128096806093615223) | 2026-12-03 |
 | [prism-plot（调用本机 GraphPad Prism 做科研绘图）](entries/prism-plot.md) | science, graphpad-prism, statistics, plotting, windows, skill | [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2128307429964488791) | 2026-12-03 |
 | [r3f-skills（React Three Fiber 分面技能）](entries/r3f-skills.md) | r3f, threejs, react, graphics, skill-pack | [@LawrenceW_Zen](https://x.com/LawrenceW_Zen/status/2128115730109616623) | 2026-12-03 |
 | [SeeCut（会自己看片的口播精剪）](entries/seecut.md) | video, short-form, talking-head, hyperframes, chinese, skill | [@KinGao476942](https://x.com/KinGao476942/status/2128316511723094049) | 2026-12-03 |
+| [Social Media Skills（106 个社媒策划与成稿技能）](entries/social-media-skills.md) | social, marketing, content, skill-pack | [@123dghas](https://x.com/123dghas/status/2128381469051502859) | 2026-12-03 |
+| [soul.skill（把一个人的思考方式蒸馏成可加载技能）](entries/soul-skill.md) | persona, distillation, writing, meta, skill | [@123dghas](https://x.com/123dghas/status/2128381469051502859) | 2026-12-03 |
 | [Trail of Bits Skills（官方：安全分析与审计市场）](entries/trailofbits-skills.md) | official, security, audit, marketplace, skill-pack | [@EdgeFillAI](https://x.com/EdgeFillAI/status/2128185033982615672) | 2026-12-03 |
 | [Visualize（一句话做成可验证的互动讲解）](entries/visualize.md) | visualization, explainer, threejs, education, skill | [@aaryangajulaa](https://x.com/aaryangajulaa/status/2128340897297527000) | 2026-12-03 |
 | [WordPress Agent Skills（官方：区块、插件与 Playground）](entries/wordpress-agent-skills.md) | official, wordpress, php, blocks, skill-pack | [@EdgeFillAI](https://x.com/EdgeFillAI/status/2128185033982615672) | 2026-12-03 |
 | [world-taste（给 3D 世界加艺术指导）](entries/world-taste.md) | 3d, threejs, art-direction, webgl, skill | [@fngly343149](https://x.com/fngly343149/status/2128356192431005933) | 2026-12-03 |
+| [x-post-reader（免登录、免 API key 读 X）](entries/x-post-reader.md) | twitter, x, research, mcp, cli, skill | [@pingfengjj](https://x.com/pingfengjj/status/2128437311017017827) | 2026-12-03 |
 | [Abaqus AI Skills（有限元：建模、求解、验收）](entries/abaqus-ai-skills.md) | fea, abaqus, engineering, simulation, skill-pack | [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2127962548251291866) | 2026-12-02 |
 | [Asking the Right Questions Skill（《学会提问》批判性审查）](entries/asking-right-questions-skill.md) | critical-thinking, writing, prompts, chinese, skill | [@HanQiqun](https://x.com/HanQiqun/status/2127972253967221161) | 2026-12-02 |
 | [Agent Toolkit for AWS（官方：在 AWS 上构建、部署和管理）](entries/aws-agent-toolkit.md) | official, aws, cloud, mcp, skill-pack | [@Kent60921_0x](https://x.com/Kent60921_0x/status/2127927007858045431) | 2026-12-02 |

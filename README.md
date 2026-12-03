@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-588-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-595-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（588 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（595 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -130,6 +130,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [MiniMax Skills（官方）](wiki/entries/minimax-skills.md) — 前端/全栈/移动端/Shader 与 MiniMax 多模态技能，项目标为 Beta（MiniMax-AI/skills，13,942★，MIT）
 - [Venice Skills（官方）](wiki/entries/venice-skills.md) — Venice API 分面技能，与 swagger 同步（veniceai/skills，9★，MIT；社区信号仍薄）
 - [fal.ai Skills（社区）](wiki/entries/fal-skills.md) — 经 genmedia CLI 调 fal 图像/视频/3D 配方（fal-ai-community/skills，288★，MIT；不是 fal-ai 官方 org 仓）
+- [Higgsfield Skills（官方）](wiki/entries/higgsfield-skills.md) — 图像/视频、产品拍摄、无脸口播与品牌套件，需 Higgsfield CLI 与额度（higgsfield-ai/skills，2,132★，MIT；仓最近推送停在 2026-11-05）
 - [Agent Toolkit for AWS（官方）](wiki/entries/aws-agent-toolkit.md) — AWS 官方 MCP / 技能 / 插件，覆盖选服务、IaC、serverless、Bedrock AgentCore 等（3,715★，Apache-2.0；本窗来自早报盘点，不是官方发帖）
 - [Storybook Skills（官方）](wiki/entries/storybook-skills.md) — Storybook 11 自带：查组件文档、写/测 stories、UI 审阅；建议 `npx storybook automigrate skills` 与项目版本对齐（storybookjs/skills，5★，仓内未声明许可证）
 - [Laravel Rust Skills（官方）](wiki/entries/laravel-rust-skills.md) — 新应用自带 7 个技能，按本机安装版本的框架文档写惯用 Laravel Rust（laravel/rust，545★，MIT）
@@ -345,6 +346,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [skill-distill](wiki/entries/skill-distill.md) — 把一次成功的编码会话蒸馏成开源权重模型可复现的技能，循环对照验收（714★，MIT）
 - [skill-guard](wiki/entries/skill-guard.md) · [SkillSpector](wiki/entries/skillspector.md) · [aig-skill-scan](wiki/entries/aig-skill-scan.md) · [agnix](wiki/entries/agnix.md) · [Skill Lens](wiki/entries/skill-lens.md) · [Ratchet](wiki/entries/ratchet.md) — 安装卫生 / 信任门；agnix 做 SKILL.md / CLAUDE.md 等配置 lint + autofix（~484★）；Skill Lens 查本机哪一份 SKILL.md 真正生效（2★，MIT）；Ratchet 把能检查的规则编成工具调用前钩子（147★，MIT）
 - [Skillland Skills](wiki/entries/skillland-skills.md) — 按官方规范给 SKILL.md 打分、自动修到 A，并按问答建新技能（161★，MIT；另有校验 CLI 与 GitHub Action）
+- [Antigravity Skill Vault](wiki/entries/antigravity-skills.md) — 307 个社区技能，用 CLI 按名字/标签/精选包安装，避免一次全装（rmyndharis/antigravity-skills，2,196★，MIT；不是 Google 官方包）
 - [Skills Hub](wiki/entries/skills-hub.md) — 一次安装技能，再同步到多家编码助手的桌面管理器，带可加载的 manage-skills-hub（1,900★，MIT；不是领域配方）
 - [vibe-shield](wiki/entries/vibe-shield.md) — AI 生成应用的静态安全扫描（含 MCP/Skill 投毒）
 - [ghost-qa](wiki/entries/ghost-qa.md) — 前端交稿前的无头浏览器闭环 QA
@@ -419,6 +421,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Seedance 2.0 Prompt Skill](wiki/entries/seedance2-skill.md) — 即梦 Seedance 2.0 提示词：输入上限、@ 引用与 12 类场景（4,584★，MIT；仓最近推送停在 2026-09-19）
 - [video-jumpcut-polish](wiki/entries/video-jumpcut-polish.md) — macOS 14+ 把口播/开箱毛片自动精剪并出五平台文案（本窗新发布，0★，MIT；需 ffmpeg，推荐 Apple Silicon）
 - [HyperFrames（HeyGen 官方）](wiki/entries/hyperframes.md) — HTML 渲染成 MP4，官方技能包（89,560★，Apache-2.0；许多视频条目的上游）
+- [gbro-collage-broll](wiki/entries/gbro-collage-broll.md) — 5 秒口播做成半调纸拼贴 B-roll，强制三闸门再调 Gemini Omni Flash（2,091★，MIT；仓最近推送停在 2026-07-15）
+- [SeeCut](wiki/entries/seecut.md) — 口播精剪成网感短视频，渲染后用 Antigravity 看自己的成片再迭代（541★，PolyForm Noncommercial；商用需授权）
 - [claude-code-video-toolkit](wiki/entries/claude-code-video-toolkit.md) — brief → 轮询任务 → 质检 MP4，偏开源模型自托管（2,751★，MIT）
 - [Video Podcast Maker](wiki/entries/video-podcast-maker.md) — 主题 → 旁白解说/知识视频，Remotion 4K 渲染（1,733★，MIT）
 - [YouTube Skills（ZeroPointRepo）](wiki/entries/youtube-skills.md) — 转写 / 搜索 / 频道 / 播放列表（1,230★，MIT；依赖 TranscriptAPI，与频道运营包 youtube-agent-skill 不同）
@@ -473,6 +477,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Three.js Skills（CloudAI-X）](wiki/entries/cloudai-threejs-skills.md) — 对准 three.js r186 / R3F 9.8 的分面知识技能（CloudAI-X/threejs-skills，4,721★，MIT；与 Awesome Graphics、Game Skills 不是同一仓）
 - [r3f-skills](wiki/entries/r3f-skills.md) — 9 个 React Three Fiber 技能，带 references（EnzeD/r3f-skills，138★；根目录未见 LICENSE）
 - [Forma](wiki/entries/forma.md) — 给 agent 用的轻量无头 3D 建模引擎，根目录有 SKILL.md，另提供 MCP/CLI（wrong-nebula/forma，628★，MIT；本窗介绍帖 2,370 赞 / 3,072 收藏）
+- [world-taste](wiki/entries/world-taste.md) — 给 three.js / R3F / WebGPU 世界加艺术方向、真实参考图和浏览器验收（StarKnightt/world-taste，204★，MIT）
+- [Visualize](wiki/entries/visualize.md) — 一句话做成有模型、旁白和独立终审的互动讲解（Aaryan1524/Visualize，208★，MIT；需 Node 24+）
 - [papercraft](wiki/entries/papercraft.md) — 弹出式剪纸风 Three.js 游戏/场景/短片，带结构类型和出片脚本（262★，MIT；本窗介绍帖 190 赞）
 - [diorama](wiki/entries/diorama.md) — 可旋转 Three.js 立体模型盒，先选像素/卡通外观和模型来源（710★，MIT）
 - [Blueprint](wiki/entries/blueprint.md) — 草图或平面图建成会在图纸上自行组装的 Blender 房子，再拍走进去的短片（171★，MIT；从观察名单升级）
@@ -532,6 +538,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [HowToLiveLonger](wiki/entries/howtolivelonger.md) — 循证延寿数据集 + skill：先查 evidence.json 再给建议（~36.1k★，Unlicense）
 - [coolapk-skills](wiki/entries/coolapk-skills.md) — 酷安技术知识整理成 139 个技能，带证据边界（MIT，仓库仍很新）
 - [figures4papers](wiki/entries/figures4papers.md) — 投稿级 Matplotlib 作图 skill，示范图来自 Nature/NeurIPS 等（~11.8k★，CC BY-NC 4.0，商用不可直接用）
+- [prism-plot](wiki/entries/prism-plot.md) — 调用本机 GraphPad Prism 做统计和出版图，p 值由原生引擎计算（Achuan-2/prism-plot，16★；README 写 MIT，仅 Windows，需正版 Prism；介绍帖 198 赞 / 192 收藏）
 - [SciWrite](wiki/entries/sciwrite.md) — 科学/工程文稿写作审校：六轮赘词/语态/结构/术语/数字检查，基于 Sainani 课程（890★，CC-BY-4.0，DOI）
 - [best-paper-writing-skill](wiki/entries/best-paper-writing-skill.md) — 按 CVPR/ICCV/NeurIPS 获奖论文笔法写摘要/引言/方法并规划配图（424★，CC BY 4.0；与 SciWrite、figures4papers 互补）
 - [Paper Deconstruction](wiki/entries/paper-deconstruction.md) — 按目标刊会范文做四层拆解并编译成写作 Skill，可只读本地 Zotero（31★，MIT）

@@ -1,12 +1,12 @@
 {
   "timezone": "Asia/Shanghai",
-  "last_scan_at": "2026-12-04T07:52:27+08:00",
-  "last_since_id": "2128636170750029982",
+  "last_scan_at": "2026-12-04T13:50:24+08:00",
+  "last_since_id": "2128727934332735532",
   "machine_mirror": "/Users/apple/code/agent-skills-wiki",
   "queries": [
     "(\"SKILL.md\" OR \"agent skill\" OR \"agent skills\" OR \"claude skill\" OR \"cursor skill\") -is:retweet lang:en",
     "(\"SKILL.md\" OR \"agent skill\" OR 智能体技能 OR agent技能) -is:retweet lang:zh",
     "(\"awesome skills\" OR \"skills library\" OR \"reusable skill\") (agent OR cursor OR claude) -is:retweet"
   ],
-  "last_result": "Window after 2128457443072180413 (12-03 19:52, ~12h; 01:45 run left no record). EN 412 / ZH 60 / library 14, all paged to end; 485 unique ids (all new); 439 t.co unfurled (423 200, 9 301, 3 400, 3 404, 1 406). 4 accepted: apple-design-skill, cook, migrate-post-quantum, x-agent-skill. Skipped catalog repeats, Acurast funnel, BlackRock Advisor Center (vendor-locked), incomplete TANTIRA/pqc-anything. Watch: Scrolltide sibling skills (0★), lekhan-pdf-skill (5★), fork-point (15★)."
+  "last_result": "Window after 2128636170750029982 (12-04 07:52, ~6h). EN 7p / ZH 5p / library 2p, all paged to end; 227 unique ids (all new). 6 accepted: laravel-go-skills, zotero-mcp, fframes, motion-design-skills, design-os-3d-blender, openreadout. Updated laravel-rust-skills (upgrade skill, 2340★). Skipped catalog repeats, Acurast funnel, claw2bio (no SKILL.md, 1★), tela (not a skill), douyin-open-cli (CLI only). Watch: claw2bio if skills land; official Douyin skill if published."
 }

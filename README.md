@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-607-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-613-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（607 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（613 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -135,7 +135,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Higgsfield Skills（官方）](wiki/entries/higgsfield-skills.md) — 图像/视频、产品拍摄、无脸口播与品牌套件，需 Higgsfield CLI 与额度（higgsfield-ai/skills，2,132★，MIT；仓最近推送停在 2026-11-05）
 - [Agent Toolkit for AWS（官方）](wiki/entries/aws-agent-toolkit.md) — AWS 官方 MCP / 技能 / 插件，覆盖选服务、IaC、serverless、Bedrock AgentCore 等（3,715★，Apache-2.0；本窗来自早报盘点，不是官方发帖）
 - [Storybook Skills（官方）](wiki/entries/storybook-skills.md) — Storybook 11 自带：查组件文档、写/测 stories、UI 审阅；建议 `npx storybook automigrate skills` 与项目版本对齐（storybookjs/skills，5★，仓内未声明许可证）
-- [Laravel Rust Skills（官方）](wiki/entries/laravel-rust-skills.md) — 新应用自带 7 个技能，按本机安装版本的框架文档写惯用 Laravel Rust（laravel/rust，545★，MIT）
+- [Laravel Rust Skills（官方）](wiki/entries/laravel-rust-skills.md) — 新应用自带 8 个技能（含 v0.2.0 升级技能），按本机安装版本的框架文档写惯用 Laravel Rust（laravel/rust，2,340★，MIT）
+- [Laravel Go Skills（官方）](wiki/entries/laravel-go-skills.md) — 与 Rust 包平行的官方 starter-kit 技能：按本机文档写惯用 Laravel Go，并可用 `upgrading-laravel-go` 升级到新版本（laravel/go，1,333★，MIT）
 - [Laravel Agent Skills（官方）](wiki/entries/laravel-agent-skills.md) — 审 PHP/Laravel 改动、部署 Cloud、配置 Nightwatch、同步 starter kit（laravel/agent-skills，748★；根目录未见 LICENSE；与 laravel/rust 不是同一仓）
 - [Docker Skills（官方）](wiki/entries/docker-skills.md) — Dockerfile / Compose / Sandboxes / Docker Agent（docker/skills，662★，Apache-2.0）
 - [WordPress Agent Skills（官方）](wiki/entries/wordpress-agent-skills.md) — 区块、插件、REST/Abilities、WP-CLI 与 Playground（WordPress/agent-skills，2,423★，GPL-2.0-or-later）
@@ -191,6 +192,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Google Workspace CLI Skills（gws）](wiki/entries/google-workspace-cli-skills.md) — Gmail/Calendar/Drive 等 ~95 skills
 - [飞书 / Lark 官方 CLI Agent Skills](wiki/entries/lark-cli-skills.md) — 200+ 命令 + 26 个飞书办公 skill，可 dry-run
 - [Remotion Agent Skills（官方）](wiki/entries/remotion-skills.md) — React 视频创作与渲染
+- [fframes](wiki/entries/fframes.md) — 用 Rust/SVG 写代码出视频，官方 `fframes-video` 技能；作者自称渲染比 Remotion 快 30 倍以上（未复测）（dmtrKovalenko/fframes，4,859★，MIT）
 - [Remocn](wiki/entries/remocn.md) — 从约 935 个 MIT 组件做 Remotion 演示/发布视频，先分镜再写代码（1,869★，MIT；公司规模 >3 人需 Remotion 付费许可）
 - [ElevenLabs Skills（官方）](wiki/entries/elevenlabs-skills.md) — 语音 / 实时音频
 - [Anthropic Knowledge Work Plugins](wiki/entries/knowledge-work-plugins.md) — Cowork 角色技能包
@@ -209,6 +211,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Image Prompt Reverse](wiki/entries/image-prompt-reverse.md) — 从参考图反推整图/画风/构图/修词提示词，附 17 组对照画廊（1,192★，GPL-3.0）
 - [Stitch Skills（Google Labs 官方）](wiki/entries/stitch-skills.md) — 配合 Stitch MCP 出设计再出 React/RN 代码（16 个 skill，~9447★）；仓最近推送停在 2026-08-17
 - [Motion Design Skill（LottieFiles 官方）](wiki/entries/motion-design-skill.md) — 实现无关的 UI 动效原则：时长/缓动/迪士尼 12 原则与编排配方（3,206★，MIT；仓最近推送停在 2026-05-18）
+- [Motion Design Skills（iart）](wiki/entries/motion-design-skills.md) — 9 个技能：原则/美术指导 + After Effects / Remotion / logo 与循环背景（iart-ai/motion-design-skills，296★，MIT；与 LottieFiles 官方原则包不是同一仓）
 - [First Principles Tutor](wiki/entries/first-principles-tutor.md) — 不给现成答案，用第一性原理逼你自己重建概念（6★，MIT；与 Jane Street 家教包不是同一仓库）
 - [Jane Street Socratic Tutor（官方）](wiki/entries/janestreet-agent-skills.md) — 苏格拉底式家教：诊断、0–5 技能图、间隔复习
 - [FlyAI（飞猪官方旅行搜索）](wiki/entries/flyai-skill.md) — 自然语言查机票/酒店/火车，结构化可预订结果
@@ -454,6 +457,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [gpx-3d-video](wiki/entries/gpx-3d-video.md) — GPX 轨迹同步 3D 路线叠加
 - [Claude Animated Shorts](wiki/entries/claude-animated-shorts.md) — three.js + Remotion 本地渲染竖屏动画故事短片
 - [Remotion Agent Skills（官方）](wiki/entries/remotion-skills.md)
+- [fframes](wiki/entries/fframes.md) — 用 Rust/SVG 写代码出视频，官方技能（4,859★，MIT）
+- [Motion Design Skills（iart）](wiki/entries/motion-design-skills.md) — 动效原则 + AE / Remotion（296★，MIT；与 LottieFiles 官方原则包不是同一仓）
 - [video-talkcraft（口播 Remotion）](wiki/entries/video-talkcraft.md)
 - [Lemo-Opuscar](wiki/entries/lemo-opuscar.md) — 代码成片风格工具箱
 - [lemo-animi](wiki/entries/lemo-animi.md) — 一句话做定格动画短片（黏土/纸艺等八种材质），生图+代码逐帧，不走视频模型（100★，CC BY-NC 4.0）
@@ -465,6 +470,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [dream-loop](wiki/entries/dream-loop.md) — 先梦目标截图，再由 critic 对照实机画面迭代高保真 3D/游戏画面
 - [Open 3D Skills](wiki/entries/open-3d-skills.md) — three.js 场景 / 滚动影片 / 爆炸图 / 60fps 录制 8 件套
 - [Blender Agent Skills](wiki/entries/blender-skills.md) — 28 个 Blender 5.2+/5.3 全流程技能（建模到导出/质检，1,246★）
+- [design:os 3D Blender](wiki/entries/design-os-3d-blender.md) — 本机 Blender 5.2 出机械件并做 3D 打印质检，MCP + 技能（jangtrinh/design-os-3d-blender，126★，PolyForm Shield 1.0.0，含非竞争条款）
 - [creator-generalist](wiki/entries/creator-generalist.md) — 2D/3D/小游戏社媒成片技能包：先提问和廉价预览再渲染（310★，MIT；与 Blender Agent Skills、Open 3D Skills 互补）
 - [image-to-sculpt](wiki/entries/image-to-sculpt.md) — 一张图 → 可对图度量的 Blender 雕刻技能
 - [story-to-handdrawn-video](wiki/entries/story-to-handdrawn-video.md) — 中文故事 → 3:4 手绘动画
@@ -551,9 +557,11 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [coolapk-skills](wiki/entries/coolapk-skills.md) — 酷安技术知识整理成 139 个技能，带证据边界（MIT，仓库仍很新）
 - [figures4papers](wiki/entries/figures4papers.md) — 投稿级 Matplotlib 作图 skill，示范图来自 Nature/NeurIPS 等（~11.8k★，CC BY-NC 4.0，商用不可直接用）
 - [prism-plot](wiki/entries/prism-plot.md) — 调用本机 GraphPad Prism 做统计和出版图，p 值由原生引擎计算（Achuan-2/prism-plot，16★；README 写 MIT，仅 Windows，需正版 Prism；介绍帖 198 赞 / 192 收藏）
+- [OpenReadout](wiki/entries/openreadout.md) — 不装厂商软件读 120+ 种实验仪器文件，CLI / MCP + 官方技能（openreadout/openreadout，17★，MIT OR Apache-2.0）
 - [SciWrite](wiki/entries/sciwrite.md) — 科学/工程文稿写作审校：六轮赘词/语态/结构/术语/数字检查，基于 Sainani 课程（890★，CC-BY-4.0，DOI）
 - [best-paper-writing-skill](wiki/entries/best-paper-writing-skill.md) — 按 CVPR/ICCV/NeurIPS 获奖论文笔法写摘要/引言/方法并规划配图（424★，CC BY 4.0；与 SciWrite、figures4papers 互补）
 - [Paper Deconstruction](wiki/entries/paper-deconstruction.md) — 按目标刊会范文做四层拆解并编译成写作 Skill，可只读本地 Zotero（31★，MIT）
+- [Zotero MCP](wiki/entries/zotero-mcp.md) — 用 `zotero-cli` 技能检索/阅读/批注自己的 Zotero 文献库，也可走 MCP 或官方插件（54yyyu/zotero-mcp，6,209★，MIT）
 - [Rebuttal-Skills](wiki/entries/rebuttal-skills.md) — 讨论期选补实验、写回复并和模拟审稿人彩排（79★，MIT；涨分记录为作者自述）
 - [screenwriting-skills](wiki/entries/screenwriting-skills.md) — 编剧/剧集/戏剧 27 个技能，中文技能正文、按提问语言作答（2,213★，MIT）
 

@@ -6,8 +6,14 @@ High-signal agent skills mined from X. Sorted by added date (newest first), then
 | --- | --- | --- | --- |
 | [Apple Design Skill（按苹果 HIG 审跨平台界面）](entries/apple-design-skill.md) | design, apple, hig, frontend, skill | [@OnlyJettTian](https://x.com/OnlyJettTian/status/2128477099610800357) | 2026-12-04 |
 | [Cook（对照参考图长时间迭代，直到视觉过关）](entries/cook.md) | visual, threejs, video, frontend, skill | [@grok](https://x.com/grok/status/2128535202792108120) | 2026-12-04 |
+| [design:os 3D Blender（本机 Blender 5.2 出机械件）](entries/design-os-3d-blender.md) | blender, 3d, cad, mcp, skill, skill-pack | [@hsianghui](https://x.com/hsianghui/status/2128644811091857472) | 2026-12-04 |
+| [fframes（用 Rust 写代码出视频）](entries/fframes.md) | video, rust, animation, skill | [@gaoren7716](https://x.com/gaoren7716/status/2128691512024109360) | 2026-12-04 |
+| [Laravel Go Skills（官方：按本机文档写 Go 应用并升级）](entries/laravel-go-skills.md) | official, laravel, go, backend, skill-pack | [@taylorotwell](https://x.com/taylorotwell/status/2128647355293663243) | 2026-12-04 |
 | [migrate-post-quantum（Factory：盘点并迁移后量子密码）](entries/migrate-post-quantum.md) | official, security, cryptography, pqc, skill | [@factory](https://x.com/factory/status/2128618549803638971) | 2026-12-04 |
+| [Motion Design Skills（iart：动效原则 + AE / Remotion）](entries/motion-design-skills.md) | motion-design, remotion, after-effects, animation, skill-pack | [@2363yzzy](https://x.com/2363yzzy/status/2128699061930762605) | 2026-12-04 |
+| [OpenReadout（不装厂商软件读实验仪器文件）](entries/openreadout.md) | science, lab, microscopy, mcp, cli, skill | [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2128688116131397886) | 2026-12-04 |
 | [x-agent-skill（11 个技能起草 X 内容，发帖需你批准）](entries/x-agent-skill.md) | social, x-twitter, writing, growth, skill-pack | [@fourj_x](https://x.com/fourj_x/status/2128519459229110429) | 2026-12-04 |
+| [Zotero MCP（用 CLI 技能读自己的文献库）](entries/zotero-mcp.md) | research, zotero, academic, mcp, cli, skill | [@IntimacyLabX](https://x.com/IntimacyLabX/status/2128681160721264646) | 2026-12-04 |
 | [Agent Reach（给 agent 补上读不到的公开网页）](entries/agent-reach.md) | research, social, cli, mcp, chinese, skill | [@123dghas](https://x.com/123dghas/status/2128381469051502859) | 2026-12-03 |
 | [Antigravity Skill Vault（307 个可按需安装的技能库）](entries/antigravity-skills.md) | antigravity, skill-pack, catalog, cli, skill | [@omnisc1entt](https://x.com/omnisc1entt/status/2128276974661468606) | 2026-12-03 |
 | [Awesome Muse Skills（Muse 技能目录：原创 + 审过的导入）](entries/awesome-muse-skills.md) | muse, catalog, skill-pack, awesome-list | [@Wnglingdadiao](https://x.com/Wnglingdadiao/status/2128372804915703837) | 2026-12-03 |

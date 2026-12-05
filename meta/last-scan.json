@@ -1,12 +1,12 @@
 {
   "timezone": "Asia/Shanghai",
-  "last_scan_at": "2026-12-05T13:55:00+08:00",
-  "last_since_id": "2129089488446263485",
+  "last_scan_at": "2026-12-05T19:48:00+08:00",
+  "last_since_id": "2129180906535657610",
   "machine_mirror": "/Users/apple/code/agent-skills-wiki",
   "queries": [
     "(\"SKILL.md\" OR \"agent skill\" OR \"agent skills\" OR \"claude skill\" OR \"cursor skill\") -is:retweet lang:en",
     "(\"SKILL.md\" OR \"agent skill\" OR 智能体技能 OR agent技能) -is:retweet lang:zh",
     "(\"awesome skills\" OR \"skills library\" OR \"reusable skill\") (agent OR cursor OR claude) -is:retweet"
   ],
-  "last_result": "Window after 2129001363711701306 (12-05 08:01, ~6h). EN 6p / ZH 4p / library 2p, all paged to end; 167 unique ids (all new). 5 accepted: ai-zemax-optical-design, paper-terrain, robotics-agent-skills, rossark-motion-skill, xurl. Skipped catalog repeats, Acurast/TermiX/lvlltd funnels, openai/mcpfs (tool demo), unofficial Muse dump, captcha-solver, video-only posts. Watch: HiLCoder now 4★; animated-flow-gif, ae-recreate, gtm-agent-skills still 0★; agent-honeypot 1★; shaders-skill still 4★."
+  "last_result": "Window after 2129089488446263485 (12-05 13:55, ~6h). EN 6p / ZH 4p / library 2p, all paged to end; 176 unique ids (all new). 8 accepted: blogsplain, cad-modeling-fusion-skill, certora-pqc-exposure-checker, comsol-skills, dyz-plain-talk-decoder, salesforce-revenue-cloud-skills, scholarly-agent-skills, sciplot-figure-skill. Skipped catalog repeats, oxylabs ads, remotion, jane street, frame (SAST, no SKILL.md), javdb-cli, chargeback funnel, bytebroom/create-fun-lessons/omarchy-watts/ai-ria. Watch: HiLCoder now 6★; animated-flow-gif, ae-recreate, gtm-agent-skills still 0★; agent-honeypot 1★; shaders-skill still 4★."
 }

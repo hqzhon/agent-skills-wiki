@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-637-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-645-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（637 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（645 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -128,6 +128,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 
 ### 官方 / 厂商包
 - [migrate-post-quantum（Factory 官方）](wiki/entries/migrate-post-quantum.md) — 只读盘点量子脆弱的公钥用法，再对代码/配置开 PR；合并、轮换密钥和改生产必须人工批准（Factory-AI/migrate-post-quantum，本窗可见 0★，MIT）
+- [Certora Post-Quantum Exposure Checker](wiki/entries/certora-pqc-exposure-checker.md) — 按 NSA PP-26-4956 盘点后量子暴露并写迁移优先级，不直接改代码（Certora/PostQuantumExposureChecker，7★，MIT；与 Factory 迁移技能互补）
+- [Revenue Cloud Skills Library（Salesforce Labs）](wiki/entries/salesforce-revenue-cloud-skills.md) — 32 个产品目录 / 定价 / 计费 / 报价技能；改 org 需 Revenue Cloud 许可，须克隆整仓（41★，Apache-2.0）
 - [OpenAI Plugins（官方）](wiki/entries/openai-plugins.md) — Codex 当前官方插件/技能示例；`openai/skills` 已弃用（openai/plugins，8,515★；根目录未见 LICENSE。本窗来自盘点帖）
 - [MiniMax Skills（官方）](wiki/entries/minimax-skills.md) — 前端/全栈/移动端/Shader 与 MiniMax 多模态技能，项目标为 Beta（MiniMax-AI/skills，13,942★，MIT）
 - [Venice Skills（官方）](wiki/entries/venice-skills.md) — Venice API 分面技能，与 swagger 同步（veniceai/skills，9★，MIT；社区信号仍薄）
@@ -525,6 +527,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [AI Zemax Optical Design](wiki/entries/ai-zemax-optical-design.md) — 经 ZOS-API 驱动本机 OpticStudio 做分阶段光学设计（Jerry-del975/ai-zemax-optical-design，102★，MIT；需 Windows 与商业许可证，与上一条开源分析路径互补）
 - [Aspice](wiki/entries/aspice.md) — 华盛顿大学 EMiT Lab：晶体管级 CMOS 设计、SPICE/Cadence 仿真与签核技能（JonathanLiu1401/Aspice，24★，MIT）
 - [CST Paper Simulation Skills](wiki/entries/cst-paper-sim-skills.md) — 10 个技能把电磁论文复现到 CST 2025 仿真，含实测坑清单（Neil2DP/cst-paper-sim-skills，16★，MIT）
+- [COMSOL Skills](wiki/entries/comsol-skills.md) — 经 mphserver / Java API 驱动本机 COMSOL 建模与仿真（2p1c/comsol-skills，57★，MIT；需 6.2+ 与商业许可证）
 - [LTspice Agent Skill](wiki/entries/ltspice-agent-skill.md) — 读写/构建 LTspice 原理图并解析波形，注意编码与单位后缀（muhammad345ishar/ltspice-agent-skill，2★，MIT）
 - [orcad-mcp](wiki/entries/orcad-mcp.md) — 经官方 Tcl/COM 让 agent 操作 OrCAD Capture / PSpice，并附 orcad-automate 技能（wbz2006/orcad-mcp，6★，MIT）
 - [DFT Skills](wiki/entries/dft-skills.md) — 文献锚定的 DFT / AIMD / MLIP 工作流编排（17★，MIT；VASP 等求解器需自备许可；仓最近推送停在 2026-08-16）
@@ -532,6 +535,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Auto-Empirical Research Skills](wiki/entries/auto-empirical-research-skills.md) — 社科实证研究技能库，README 检索页写 1,151 个技能；介绍帖的「20 分钟顶刊 / 两万三千技能」未核实（5,199★，CC BY-SA 4.0）
 - [android2linux](wiki/entries/android2linux.md) — 按机型把安卓手机刷成 postmarketOS / Ubuntu Touch；⚠ 可能变砖（266★，MIT）
 - [活人感写作（human-writing）](wiki/entries/human-writing.md) — 卡兹克单独开源的中文活人感写作 skill（4,805★，MIT）
+- [人话解码器（dyz-plain-talk-decoder）](wiki/entries/dyz-plain-talk-decoder.md) — 把通稿/宣传/热搜讲成人话，标可信度但不做最终专业意见（180★，MIT；v0.1.0 中文文本主路径）
 - [赛博小晚 3.0](wiki/entries/cyber-xiaowan.md) — 把需求澄清和判断做成可跨宿主加载的思考技能（391★）
 - [OpenMAIC](wiki/entries/openmaic.md) — 清华多 Agent 互动课堂的安装 / 生成 / 二开技能（44,605★，MIT）
 - [Visual Learning Skill](wiki/entries/visual-learning-skill.md) — 把有步骤或部件关系的知识点做成可交互讲解页（24★，MIT）
@@ -570,9 +574,11 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [HowToLiveLonger](wiki/entries/howtolivelonger.md) — 循证延寿数据集 + skill：先查 evidence.json 再给建议（~36.1k★，Unlicense）
 - [coolapk-skills](wiki/entries/coolapk-skills.md) — 酷安技术知识整理成 139 个技能，带证据边界（MIT，仓库仍很新）
 - [figures4papers](wiki/entries/figures4papers.md) — 投稿级 Matplotlib 作图 skill，示范图来自 Nature/NeurIPS 等（~11.8k★，CC BY-NC 4.0，商用不可直接用）
+- [SciPlot Figure Skill](wiki/entries/sciplot-figure-skill.md) — VisualSpec + 分档质检出 PNG/SVG/PDF，可做审计包（peterbruce716-art/sciplot-figure-skill，26★，MIT；需 Python 3.14，仓最近推送停在 2026-09-08）
 - [prism-plot](wiki/entries/prism-plot.md) — 调用本机 GraphPad Prism 做统计和出版图，p 值由原生引擎计算（Achuan-2/prism-plot，16★；README 写 MIT，仅 Windows，需正版 Prism；介绍帖 198 赞 / 192 收藏）
 - [OpenReadout](wiki/entries/openreadout.md) — 不装厂商软件读 120+ 种实验仪器文件，CLI / MCP + 官方技能（openreadout/openreadout，17★，MIT OR Apache-2.0）
 - [SciWrite](wiki/entries/sciwrite.md) — 科学/工程文稿写作审校：六轮赘词/语态/结构/术语/数字检查，基于 Sainani 课程（890★，CC-BY-4.0，DOI）
+- [Scholarly Agent Skills](wiki/entries/scholarly-agent-skills.md) — 24 个英/日技能：主张-证据门禁、引用审计与文献检索（hideshi/scholarly-agent-skills，8★，MIT；仓最近推送停在 2026-10-21，责任在作者）
 - [best-paper-writing-skill](wiki/entries/best-paper-writing-skill.md) — 按 CVPR/ICCV/NeurIPS 获奖论文笔法写摘要/引言/方法并规划配图（424★，CC BY 4.0；与 SciWrite、figures4papers 互补）
 - [Paper Deconstruction](wiki/entries/paper-deconstruction.md) — 按目标刊会范文做四层拆解并编译成写作 Skill，可只读本地 Zotero（31★，MIT）
 - [Zotero MCP](wiki/entries/zotero-mcp.md) — 用 `zotero-cli` 技能检索/阅读/批注自己的 Zotero 文献库，也可走 MCP 或官方插件（54yyyu/zotero-mcp，6,209★，MIT）

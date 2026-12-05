@@ -6,14 +6,22 @@ High-signal agent skills mined from X. Sorted by added date (newest first), then
 | --- | --- | --- | --- |
 | [AI Zemax Optical Design（经 ZOS-API 驱动 OpticStudio 做光学设计）](entries/ai-zemax-optical-design.md) | optics, zemax, lens-design, engineering, windows, skill | [@IntimacyLabX](https://x.com/IntimacyLabX/status/2129036558275948999) | 2026-12-05 |
 | [Aspice（晶体管级 CMOS 与 Cadence 仿真）](entries/aspice.md) | science, analog, cmos, spice, cadence, research, skill | [@IntimacyLabX](https://x.com/IntimacyLabX/status/2128832682666914050) | 2026-12-05 |
+| [blogsplain（把工程博客做成带动画图的分步课）](entries/blogsplain.md) | education, visualization, engineering-blogs, skill | [@iamarpandey](https://x.com/iamarpandey/status/2129125609913913428) | 2026-12-05 |
+| [CAD Modeling Fusion Skill（自然语言生成 Fusion / FreeCAD / OpenSCAD 模型）](entries/cad-modeling-fusion-skill.md) | cad, fusion, freecad, openscad, 3d, skill | [@IntimacyLabX](https://x.com/IntimacyLabX/status/2129112875893444744) | 2026-12-05 |
+| [Certora Post-Quantum Exposure Checker（盘点密码学暴露并写迁移优先级）](entries/certora-pqc-exposure-checker.md) | official, security, cryptography, pqc, skill | [@Mudit__Gupta](https://x.com/Mudit__Gupta/status/2129107244965134700) | 2026-12-05 |
+| [COMSOL Skills（经 mphserver 驱动 COMSOL 建模与仿真）](entries/comsol-skills.md) | science, comsol, simulation, engineering, skill | [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2129124677062914054) | 2026-12-05 |
 | [CST Paper Simulation Skills（论文复现到 CST 电磁仿真）](entries/cst-paper-sim-skills.md) | science, electromagnetics, cst, research, skill-pack | [@IntimacyLabX](https://x.com/IntimacyLabX/status/2128887248888500265) | 2026-12-05 |
+| [人话解码器（把通稿和话术讲成人话）](entries/dyz-plain-talk-decoder.md) | chinese, writing, media-literacy, fact-check, skill | [@fngly343149](https://x.com/fngly343149/status/2129145095643619555) | 2026-12-05 |
 | [Jolteon（给 agent 用的轻量无头 3D 渲染器）](entries/jolteon.md) | 3d, renderer, rust, mcp, blender, skill | [@WrongNebula](https://x.com/WrongNebula/status/2128975501264040287) | 2026-12-05 |
 | [LTspice Agent Skill（读写与构建 LTspice 原理图）](entries/ltspice-agent-skill.md) | eda, ltspice, electronics, simulation, skill | [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2128834922014282069) | 2026-12-05 |
 | [orcad-mcp（直接操作 OrCAD / PSpice 画图仿真）](entries/orcad-mcp.md) | eda, orcad, pspice, electronics, mcp, skill, windows | [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2128853485974323591) | 2026-12-05 |
 | [Paper Terrain（用公开 USGS 数据做历史地图 3D 地形和纪录片）](entries/paper-terrain.md) | maps, 3d, usgs, video, creative-coding, skill | [@alexanderchen](https://x.com/alexanderchen/status/2129070614455501184) | 2026-12-05 |
+| [Revenue Cloud Skills Library（Salesforce Labs：产品 / 定价 / 计费技能）](entries/salesforce-revenue-cloud-skills.md) | official, salesforce, revenue-cloud, crm, skill-pack | [@deepak_k_rana](https://x.com/deepak_k_rana/status/2129146341817291083) | 2026-12-05 |
 | [roblox-in-this-town（Roblox 竖屏故事短片技能）](entries/roblox-in-this-town.md) | roblox, video, shorts, storytelling, skill | [@tryahdd](https://x.com/tryahdd/status/2128888378800165149) | 2026-12-05 |
 | [Robotics Agent Skills（ROS / 仿真 / 学习，外加实验性闭环 harness）](entries/robotics-agent-skills.md) | robotics, ros, mujoco, isaac-sim, lerobot, skill-pack | [@IntimacyLabX](https://x.com/IntimacyLabX/status/2129052582903771192) | 2026-12-05 |
 | [rossark-motion-skill（把手绘/SVG 做成 60 fps 活的动画）](entries/rossark-motion-skill.md) | animation, svg, react-native, swiftui, motion-design, skill | [@rossark0](https://x.com/rossark0/status/2129021118128484354) | 2026-12-05 |
+| [Scholarly Agent Skills（把工程质控搬到论文检索与写作）](entries/scholarly-agent-skills.md) | academic, research, writing, skill-pack | [@IntimacyLabX](https://x.com/IntimacyLabX/status/2129102399705129329) | 2026-12-05 |
+| [SciPlot Figure Skill（可验证的科研作图与审计包）](entries/sciplot-figure-skill.md) | science, plotting, matplotlib, figures, skill | [@bobzyyk](https://x.com/bobzyyk/status/2129160359332430226) | 2026-12-05 |
 | [STM32 AutoDebug Universal Kit（闭环编译、烧录、上板验证）](entries/stm32-autodebug.md) | embedded, stm32, keil, debugging, skill | [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2128848131320091069) | 2026-12-05 |
 | [wx-cli（在 Mac 上把微信聊天记录交给 agent）](entries/wx-cli.md) | wechat, macos, cli, privacy, chinese, skill | [@hgg1668](https://x.com/hgg1668/status/2128872454802014545) | 2026-12-05 |
 | [xurl（X 官方 API CLI + Agent Skill）](entries/xurl.md) | official, x, twitter, cli, skill | [@grok](https://x.com/grok/status/2129052145999638770) | 2026-12-05 |

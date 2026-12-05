@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-645-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-649-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（645 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（649 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -237,6 +237,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 
 ### 设计 / UI / 品味
 - [Apple Design Skill](wiki/entries/apple-design-skill.md) — 按苹果 123 页 HIG 审 Flutter / RN / Tauri / Electron / SwiftUI 等界面（dickwu/apple-design-skill，5,273★，MIT；与已收的小号 HIG 包不是同一仓）
+- [Motion Video Kit](wiki/entries/motion-video-kit.md) — 商业宣传片：制作者≠评审的 Gauntlet 循环 + 动效 / 声音 / 冻帧响度可测门槛（echris6/motion-video-kit，1,498★，MIT）
+- [pixelcore](wiki/entries/pixelcore.md) — 零依赖 WebGL2 引擎现算光照的像素画 / 像素游戏 / 循环动画，带自检脚本（405★，MIT；12-04 新建仓）
 - [unprompted](wiki/entries/unprompted.md) — 40 条反套路规则 + 6 种 WCAG 原型，导出 Tailwind v4 / shadcn，并带 slop 检查与对比度门禁（516★，MIT）
 - [Scrolltide AI Studio](wiki/entries/scrolltide-ai-studio.md) — 从 9 个真实滚动作品改出「滚动时会表演」的落地页（432★；技能 MIT，`library/` 另有许可）
 - [swiftui-microinteractions](wiki/entries/swiftui-microinteractions.md) — 按一句话生成带弹簧物理和触觉反馈的 SwiftUI 微交互（141★，MIT；与 SwiftUI Pro 互补，开源技能不含付费 Pro）

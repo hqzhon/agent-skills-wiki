@@ -4,6 +4,10 @@ High-signal agent skills mined from X. Sorted by added date (newest first), then
 
 | Skill | Tags | Source | Added |
 | --- | --- | --- | --- |
+| [Game Craft（65 种游戏画面打磨技法 + 验证技能）](entries/game-craft.md) | game-dev, unity, threejs, animation, verification, skill | [@max7dev](https://x.com/max7dev/status/2129244795705172467) | 2026-12-06 |
+| [Motion Video Kit（商业宣传片：独立评审循环 + 动效 / 声音规则）](entries/motion-video-kit.md) | video, motion-design, marketing, threejs, claude-code, skill | [@cyan02946497642](https://x.com/cyan02946497642/status/2129198410230104132) | 2026-12-06 |
+| [pixelcore（WebGL2 现算光照的像素画 / 像素游戏技能）](entries/pixelcore.md) | pixel-art, game-dev, webgl, animation, design, skill | [@anye3141](https://x.com/anye3141/status/2129189494783868995) | 2026-12-06 |
+| [r2g Skills（OpenROAD：RTL 到签核版图与 EDA 数据集）](entries/r2g-skills.md) | eda, asic, openroad, hardware, codex, skill-pack | [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2129253664980377773) | 2026-12-06 |
 | [AI Zemax Optical Design（经 ZOS-API 驱动 OpticStudio 做光学设计）](entries/ai-zemax-optical-design.md) | optics, zemax, lens-design, engineering, windows, skill | [@IntimacyLabX](https://x.com/IntimacyLabX/status/2129036558275948999) | 2026-12-05 |
 | [Aspice（晶体管级 CMOS 与 Cadence 仿真）](entries/aspice.md) | science, analog, cmos, spice, cadence, research, skill | [@IntimacyLabX](https://x.com/IntimacyLabX/status/2128832682666914050) | 2026-12-05 |
 | [blogsplain（把工程博客做成带动画图的分步课）](entries/blogsplain.md) | education, visualization, engineering-blogs, skill | [@iamarpandey](https://x.com/iamarpandey/status/2129125609913913428) | 2026-12-05 |

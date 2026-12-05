@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-613-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-632-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（613 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（632 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -191,6 +191,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [migrate-to-rust（Google 官方）](wiki/entries/migrate-to-rust.md) — 克隆/本地遗留代码迁到 100% Safe Rust：先确认构建命令，再基准、自愈测试和 PGO，并出对照 HTML 报告（google/skills，约 25.2k★，Apache-2.0）
 - [Google Workspace CLI Skills（gws）](wiki/entries/google-workspace-cli-skills.md) — Gmail/Calendar/Drive 等 ~95 skills
 - [飞书 / Lark 官方 CLI Agent Skills](wiki/entries/lark-cli-skills.md) — 200+ 命令 + 26 个飞书办公 skill，可 dry-run
+- [douyin-open-cli（抖音开放平台官方）](wiki/entries/douyin-open-cli.md) — 官方 CLI 安装时自动落下配套 Agent Skill，扫码授权后可查作品、搜索、评论和 AI 分身；写入操作需确认（技能随官方安装包分发，无公开 GitHub 仓库）
 - [Remotion Agent Skills（官方）](wiki/entries/remotion-skills.md) — React 视频创作与渲染
 - [fframes](wiki/entries/fframes.md) — 用 Rust/SVG 写代码出视频，官方 `fframes-video` 技能；作者自称渲染比 Remotion 快 30 倍以上（未复测）（dmtrKovalenko/fframes，4,859★，MIT）
 - [Remocn](wiki/entries/remocn.md) — 从约 935 个 MIT 组件做 Remotion 演示/发布视频，先分镜再写代码（1,869★，MIT；公司规模 >3 人需 Remotion 付费许可）
@@ -340,7 +341,9 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [finetune-inkling-2-mini](wiki/entries/finetune-inkling-2-mini.md) — 同一作者的 Inkling 2 Mini（26B-A3B）微调与导出配方（13★，MIT；Tinker 训练需付费）
 - [gh-smart-clone](wiki/entries/gh-smart-clone.md) — GitHub CLI 扩展 + 技能：按第一方 / 上游 / 贡献克隆整理 agent 的本地仓库（13★，MIT）
 - [roblox-dev-skill](wiki/entries/roblox-dev-skill.md) — 按已核对的 Studio / Luau 版本写 Roblox，附 14 篇参考（101★，MIT）
+- [roblox-in-this-town](wiki/entries/roblox-in-this-town.md) — 用 Claude 驱动 Roblox Studio 做「In this town, ...」竖屏故事短片，不走 AI 视频生成（laSenu/roblox-in-this-town，90★，MIT）
 - [mcu-skills](wiki/entries/mcu-skills.md) — STM32 / ESP32 / RP2040 等开发板固件技能：引脚、时钟、烧录，一块板一个 SKILL.md（29★，MIT）
+- [STM32 AutoDebug Universal Kit](wiki/entries/stm32-autodebug.md) — Windows 上让 agent 闭环编译、SWD 烧录、串口验收并把崩溃定位到源码行（TaoCosmo-Dev/STM32_AutoDebug_Universal_Kit，73★，MIT；本窗介绍帖 194 赞 / 172 收藏）
 - [open-robotics-plugin](wiki/entries/open-robotics-plugin.md) — 把 DeepMind 机器人技能装进 10 种编码代理；社区改编，真机技能带 ⚠（144★，Apache-2.0）
 - [ruby-memsafety-exposure](wiki/entries/ruby-memsafety-exposure.md) — 升级前只读审查 Rails/Sinatra 是否暴露于 2026-11-18 Ruby 内存安全修复（与官方公告同日发布；0★，未标许可证）
 - [founder-skill](wiki/entries/founder-skill.md) — 创业压力测试包
@@ -492,6 +495,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Three.js Skills（CloudAI-X）](wiki/entries/cloudai-threejs-skills.md) — 对准 three.js r186 / R3F 9.8 的分面知识技能（CloudAI-X/threejs-skills，4,721★，MIT；与 Awesome Graphics、Game Skills 不是同一仓）
 - [r3f-skills](wiki/entries/r3f-skills.md) — 9 个 React Three Fiber 技能，带 references（EnzeD/r3f-skills，138★；根目录未见 LICENSE）
 - [Forma](wiki/entries/forma.md) — 给 agent 用的轻量无头 3D 建模引擎，根目录有 SKILL.md，另提供 MCP/CLI（wrong-nebula/forma，628★，MIT；本窗介绍帖 2,370 赞 / 3,072 收藏）
+- [Hullyeah](wiki/entries/hullyeah.md) — 无头网格整理 / LOD / 凸包，可与 Forma 互补（wrong-nebula/hullyeah，9★，MIT OR Apache-2.0）
+- [Jolteon](wiki/entries/jolteon.md) — 同一作者的轻量无头 3D 渲染器，CLI + MCP + `SKILL.md`，GPL-3.0（wrong-nebula/jolteon，3★；本窗介绍帖 47 赞 / 31 收藏）
 - [world-taste](wiki/entries/world-taste.md) — 给 three.js / R3F / WebGPU 世界加艺术方向、真实参考图和浏览器验收（StarKnightt/world-taste，204★，MIT）
 - [Visualize](wiki/entries/visualize.md) — 一句话做成有模型、旁白和独立终审的互动讲解（Aaryan1524/Visualize，208★，MIT；需 Node 24+）
 - [papercraft](wiki/entries/papercraft.md) — 弹出式剪纸风 Three.js 游戏/场景/短片，带结构类型和出片脚本（262★，MIT；本窗介绍帖 190 赞）
@@ -514,6 +519,10 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [cos顶会skill](wiki/entries/cos-topconf-skill.md) — 把顶会/专业文献炼成带原文核查和洁净室验收的领域科研 Skill（55★，MIT；元技能，不是发论文按钮）
 - [Asking the Right Questions Skill](wiki/entries/asking-right-questions-skill.md) — 把《学会提问》蒸馏成 12 项审查方法，默认先提问、不擅自改写（0★，MIT；方法蒸馏，不能替代原书）
 - [Optics Agent Skills](wiki/entries/optics-agent-skills.md) — 用 Optiland / RayOptics 分析镜头处方并交叉验证（3★，MIT）
+- [Aspice](wiki/entries/aspice.md) — 华盛顿大学 EMiT Lab：晶体管级 CMOS 设计、SPICE/Cadence 仿真与签核技能（JonathanLiu1401/Aspice，24★，MIT）
+- [CST Paper Simulation Skills](wiki/entries/cst-paper-sim-skills.md) — 10 个技能把电磁论文复现到 CST 2025 仿真，含实测坑清单（Neil2DP/cst-paper-sim-skills，16★，MIT）
+- [LTspice Agent Skill](wiki/entries/ltspice-agent-skill.md) — 读写/构建 LTspice 原理图并解析波形，注意编码与单位后缀（muhammad345ishar/ltspice-agent-skill，2★，MIT）
+- [orcad-mcp](wiki/entries/orcad-mcp.md) — 经官方 Tcl/COM 让 agent 操作 OrCAD Capture / PSpice，并附 orcad-automate 技能（wbz2006/orcad-mcp，6★，MIT）
 - [DFT Skills](wiki/entries/dft-skills.md) — 文献锚定的 DFT / AIMD / MLIP 工作流编排（17★，MIT；VASP 等求解器需自备许可；仓最近推送停在 2026-08-16）
 - [SPSS Academic Workflow](wiki/entries/spss-academic-workflow.md) — 本机 SPSS 做中文实证，并导出表格与 LaTeX/PDF（33★，MIT；需 Windows 与 SPSS 许可）
 - [Auto-Empirical Research Skills](wiki/entries/auto-empirical-research-skills.md) — 社科实证研究技能库，README 检索页写 1,151 个技能；介绍帖的「20 分钟顶刊 / 两万三千技能」未核实（5,199★，CC BY-SA 4.0）
@@ -526,6 +535,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [「动」悉万物（z-dongxi）](wiki/entries/z-dongxi.md) — 把内容做成会动的解析图（35 图型 / 27 风格），位于 tjxj/z-skills 包（684★；根目录未见 LICENSE）
 - [jevgrep](wiki/entries/jevgrep.md) — 用自然语言问仓库行为在哪，返回相关文件和原文摘录（3,271★，MIT）
 - [wechat-selkies](wiki/entries/wechat-selkies.md) — Docker 网页版微信/QQ + 通过桌面 API 操作的技能（4,533★，MIT）
+- [wx-cli](wiki/entries/wx-cli.md) — 在 Apple Silicon Mac 上只读本机微信数据库，CLI / REST / SSE + 可加载技能（pandorafuture/wx-cli，1,180★，MIT；首次提取密钥需关 SIP）
 - [lean-work](wiki/entries/lean-work.md) — 少走步、少读上下文，守住「没验证不说做完」（0★，MIT；对照样本很小）
 - [Fingerprint Leaderboard Skill](wiki/entries/fingerprint-leaderboard-skill.md) — 给 Sentient 指纹排行榜写提交并本地回放评测（0★，MIT）
 - [notebooklm-py](wiki/entries/notebooklm-py.md) — 非官方 Gemini Notebook（原 NotebookLM）Python API / CLI / 可加载技能（20,364★，MIT；走未文档化接口，装前看风险说明）

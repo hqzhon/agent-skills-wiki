@@ -1,12 +1,12 @@
 {
   "timezone": "Asia/Shanghai",
-  "last_scan_at": "2026-12-04T13:50:24+08:00",
-  "last_since_id": "2128727934332735532",
+  "last_scan_at": "2026-12-05T08:01:51+08:00",
+  "last_since_id": "2129001363711701306",
   "machine_mirror": "/Users/apple/code/agent-skills-wiki",
   "queries": [
     "(\"SKILL.md\" OR \"agent skill\" OR \"agent skills\" OR \"claude skill\" OR \"cursor skill\") -is:retweet lang:en",
     "(\"SKILL.md\" OR \"agent skill\" OR 智能体技能 OR agent技能) -is:retweet lang:zh",
     "(\"awesome skills\" OR \"skills library\" OR \"reusable skill\") (agent OR cursor OR claude) -is:retweet"
   ],
-  "last_result": "Window after 2128636170750029982 (12-04 07:52, ~6h). EN 7p / ZH 5p / library 2p, all paged to end; 227 unique ids (all new). 6 accepted: laravel-go-skills, zotero-mcp, fframes, motion-design-skills, design-os-3d-blender, openreadout. Updated laravel-rust-skills (upgrade skill, 2340★). Skipped catalog repeats, Acurast funnel, claw2bio (no SKILL.md, 1★), tela (not a skill), douyin-open-cli (CLI only). Watch: claw2bio if skills land; official Douyin skill if published."
+  "last_result": "Window after 2128818086270963988 (12-04 19:52, ~12h). EN 16p / ZH 5p / library 2p, all paged to end; 452 unique ids (all new). 8 accepted: jolteon, wx-cli, stm32-autodebug, orcad-mcp, ltspice-agent-skill, aspice, cst-paper-sim-skills, roblox-in-this-town. Skipped catalog repeats, Google/Anthropic listicles, Acurast/TermiX/Oxylabs funnels, video-only posts without repos. Watch: HiLCoder (0★ + paper); animated-flow-gif, ae-recreate, gtm-agent-skills, agent-honeypot; shaders-skill now 4★."
 }

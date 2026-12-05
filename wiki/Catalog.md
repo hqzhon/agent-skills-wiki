@@ -4,11 +4,30 @@ High-signal agent skills mined from X. Sorted by added date (newest first), then
 
 | Skill | Tags | Source | Added |
 | --- | --- | --- | --- |
+| [Aspice（晶体管级 CMOS 与 Cadence 仿真）](entries/aspice.md) | science, analog, cmos, spice, cadence, research, skill | [@IntimacyLabX](https://x.com/IntimacyLabX/status/2128832682666914050) | 2026-12-05 |
+| [CST Paper Simulation Skills（论文复现到 CST 电磁仿真）](entries/cst-paper-sim-skills.md) | science, electromagnetics, cst, research, skill-pack | [@IntimacyLabX](https://x.com/IntimacyLabX/status/2128887248888500265) | 2026-12-05 |
+| [Jolteon（给 agent 用的轻量无头 3D 渲染器）](entries/jolteon.md) | 3d, renderer, rust, mcp, blender, skill | [@WrongNebula](https://x.com/WrongNebula/status/2128975501264040287) | 2026-12-05 |
+| [LTspice Agent Skill（读写与构建 LTspice 原理图）](entries/ltspice-agent-skill.md) | eda, ltspice, electronics, simulation, skill | [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2128834922014282069) | 2026-12-05 |
+| [orcad-mcp（直接操作 OrCAD / PSpice 画图仿真）](entries/orcad-mcp.md) | eda, orcad, pspice, electronics, mcp, skill, windows | [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2128853485974323591) | 2026-12-05 |
+| [roblox-in-this-town（Roblox 竖屏故事短片技能）](entries/roblox-in-this-town.md) | roblox, video, shorts, storytelling, skill | [@tryahdd](https://x.com/tryahdd/status/2128888378800165149) | 2026-12-05 |
+| [STM32 AutoDebug Universal Kit（闭环编译、烧录、上板验证）](entries/stm32-autodebug.md) | embedded, stm32, keil, debugging, skill | [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2128848131320091069) | 2026-12-05 |
+| [wx-cli（在 Mac 上把微信聊天记录交给 agent）](entries/wx-cli.md) | wechat, macos, cli, privacy, chinese, skill | [@hgg1668](https://x.com/hgg1668/status/2128872454802014545) | 2026-12-05 |
+| [AD Safety Research Skills（自动驾驶安全研究的 10 个技能）](entries/ad-safety-research-skills.md) | science, autonomous-driving, safety, research, skill-pack | [@IntimacyLabX](https://x.com/IntimacyLabX/status/2128812259950657898) | 2026-12-04 |
+| [agent-sim（在 Linux 上给 agent 跑 iOS 模拟器）](entries/agent-sim.md) | ios, simulator, testing, mcp, linux, skill | [@sketch942001](https://x.com/sketch942001/status/2128794663226310742) | 2026-12-04 |
 | [Apple Design Skill（按苹果 HIG 审跨平台界面）](entries/apple-design-skill.md) | design, apple, hig, frontend, skill | [@OnlyJettTian](https://x.com/OnlyJettTian/status/2128477099610800357) | 2026-12-04 |
+| [boraoztunc/skills（文案、SEO 与设计技能包）](entries/boraoztunc-skills.md) | copywriting, seo, design, frontend, skill-pack | [@borakaizen](https://x.com/borakaizen/status/2128764554666528891) | 2026-12-04 |
 | [Cook（对照参考图长时间迭代，直到视觉过关）](entries/cook.md) | visual, threejs, video, frontend, skill | [@grok](https://x.com/grok/status/2128535202792108120) | 2026-12-04 |
+| [外贸海关数据技能库（42 个获客/寻源/核验技能）](entries/customs-data-skills.md) | ecommerce, customs, sales, chinese, skill-pack | [@Maxwell653814](https://x.com/Maxwell653814/status/2128814232053706952) | 2026-12-04 |
+| [declaude（用非 Claude 模型做法医审计，清理 Claude 留下的暗改）](entries/declaude.md) | security, audit, forensics, skill | [@GitTrend0x](https://x.com/GitTrend0x/status/2128814216928706654) | 2026-12-04 |
 | [design:os 3D Blender（本机 Blender 5.2 出机械件）](entries/design-os-3d-blender.md) | blender, 3d, cad, mcp, skill, skill-pack | [@hsianghui](https://x.com/hsianghui/status/2128644811091857472) | 2026-12-04 |
+| [douyin-open-cli（抖音开放平台官方 CLI 与配套 Skill）](entries/douyin-open-cli.md) | official, douyin, social, cli, chinese, skill | [@xiaomovps](https://x.com/xiaomovps/status/2128747290336854293) | 2026-12-04 |
 | [fframes（用 Rust 写代码出视频）](entries/fframes.md) | video, rust, animation, skill | [@gaoren7716](https://x.com/gaoren7716/status/2128691512024109360) | 2026-12-04 |
+| [Freeze Anything（做对一次就冻成可重复跑的代码）](entries/freeze-anything.md) | automation, workflow, productivity, skill-pack | [@GitTrend0x](https://x.com/GitTrend0x/status/2128814216928706654) | 2026-12-04 |
+| [GROMACS Everything Skill（分子动力学实操知识库）](entries/gromacs-everything-skill.md) | science, chemistry, molecular-dynamics, gromacs, skill | [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2128779106523484586) | 2026-12-04 |
+| [歸藏 Audio Drama Skill（小说/广播剧做成带插画字幕的视频）](entries/guizang-audio-drama-skill.md) | video, audio-drama, hyperframes, chinese, skill | [@GitTrend0x](https://x.com/GitTrend0x/status/2128814216928706654) | 2026-12-04 |
+| [Hullyeah（给 agent 的无头 3D 网格整理与碰撞体引擎）](entries/hullyeah.md) | 3d, mesh, rust, mcp, gamedev, skill | [@WrongNebula](https://x.com/WrongNebula/status/2128767100340900114) | 2026-12-04 |
 | [Laravel Go Skills（官方：按本机文档写 Go 应用并升级）](entries/laravel-go-skills.md) | official, laravel, go, backend, skill-pack | [@taylorotwell](https://x.com/taylorotwell/status/2128647355293663243) | 2026-12-04 |
+| [lowpoly-photo-collage（用真实照片碎块做低多边形物件和旋转 GIF）](entries/lowpoly-photo-collage.md) | 3d, threejs, design, gif, skill | [@GitTrend0x](https://x.com/GitTrend0x/status/2128814216928706654) | 2026-12-04 |
 | [migrate-post-quantum（Factory：盘点并迁移后量子密码）](entries/migrate-post-quantum.md) | official, security, cryptography, pqc, skill | [@factory](https://x.com/factory/status/2128618549803638971) | 2026-12-04 |
 | [Motion Design Skills（iart：动效原则 + AE / Remotion）](entries/motion-design-skills.md) | motion-design, remotion, after-effects, animation, skill-pack | [@2363yzzy](https://x.com/2363yzzy/status/2128699061930762605) | 2026-12-04 |
 | [OpenReadout（不装厂商软件读实验仪器文件）](entries/openreadout.md) | science, lab, microscopy, mcp, cli, skill | [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2128688116131397886) | 2026-12-04 |

@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-632-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-637-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（632 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（637 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -192,6 +192,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Google Workspace CLI Skills（gws）](wiki/entries/google-workspace-cli-skills.md) — Gmail/Calendar/Drive 等 ~95 skills
 - [飞书 / Lark 官方 CLI Agent Skills](wiki/entries/lark-cli-skills.md) — 200+ 命令 + 26 个飞书办公 skill，可 dry-run
 - [douyin-open-cli（抖音开放平台官方）](wiki/entries/douyin-open-cli.md) — 官方 CLI 安装时自动落下配套 Agent Skill，扫码授权后可查作品、搜索、评论和 AI 分身；写入操作需确认（技能随官方安装包分发，无公开 GitHub 仓库）
+- [xurl（X 官方 API CLI）](wiki/entries/xurl.md) — curl 风格访问正式 X API，自带 `SKILL.md`；需开发者 App 与 OAuth，按用量计费（xdevplatform/xurl，1,398★，MIT；不要在 agent 会话里读取 `~/.xurl/`）
 - [Remotion Agent Skills（官方）](wiki/entries/remotion-skills.md) — React 视频创作与渲染
 - [fframes](wiki/entries/fframes.md) — 用 Rust/SVG 写代码出视频，官方 `fframes-video` 技能；作者自称渲染比 Remotion 快 30 倍以上（未复测）（dmtrKovalenko/fframes，4,859★，MIT）
 - [Remocn](wiki/entries/remocn.md) — 从约 935 个 MIT 组件做 Remotion 演示/发布视频，先分镜再写代码（1,869★，MIT；公司规模 >3 人需 Remotion 付费许可）
@@ -290,6 +291,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Effective HTML](wiki/entries/effective-html.md) — 8 个自包含 HTML 产物技能：线框 / 原型 / 一页纸 / 图解（4,194★，MIT）
 - [scroll-world](wiki/entries/scroll-world.md) — 滚动穿越 3D 世界落地页（生成镜头链 + scrub 引擎，11,029★；需付费视频 API，与 scroll-craft 互补）
 - [line-art-animation](wiki/entries/line-art-animation.md) — SVG 线描动画 skill + 无依赖 TypeScript 库（920★，MIT）
+- [rossark-motion-skill](wiki/entries/rossark-motion-skill.md) — 把手绘/SVG 做成 60 fps 活的动画，模板面向 React Native 与 SwiftUI（rossark0/rossark-motion-skill，1,015★，MIT；仓最近推送停在 2026-10-22）
 - [Spine Animation AI](wiki/entries/spine-animation-ai.md) — 从角色素材自动绑定并生成 Spine 2D 骨骼动画（786★，PolyForm Noncommercial，商用需另授权）
 - [MengTo Skills](wiki/entries/mengto-skills.md) — Design+Code 作者的设计师/前端技能包，约 177 个 SKILL.md；本窗点名 html-demo（7,671★，MIT）
 - [flawless-ui-ux](wiki/entries/flawless-ui-ux.md) — 按产品语境做网页/手机/桌面界面，并带本地检查 CLI（248★，MIT）
@@ -345,6 +347,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [mcu-skills](wiki/entries/mcu-skills.md) — STM32 / ESP32 / RP2040 等开发板固件技能：引脚、时钟、烧录，一块板一个 SKILL.md（29★，MIT）
 - [STM32 AutoDebug Universal Kit](wiki/entries/stm32-autodebug.md) — Windows 上让 agent 闭环编译、SWD 烧录、串口验收并把崩溃定位到源码行（TaoCosmo-Dev/STM32_AutoDebug_Universal_Kit，73★，MIT；本窗介绍帖 194 赞 / 172 收藏）
 - [open-robotics-plugin](wiki/entries/open-robotics-plugin.md) — 把 DeepMind 机器人技能装进 10 种编码代理；社区改编，真机技能带 ⚠（144★，Apache-2.0）
+- [Robotics Agent Skills](wiki/entries/robotics-agent-skills.md) — 17 个 ROS / 感知 / MuJoCo / Isaac Sim / LeRobot 技能，另有实验性仿真闭环 harness（arpitg1304/robotics-agent-skills，441★，Apache-2.0；与 open-robotics-plugin 不是同一包）
 - [ruby-memsafety-exposure](wiki/entries/ruby-memsafety-exposure.md) — 升级前只读审查 Rails/Sinatra 是否暴露于 2026-11-18 Ruby 内存安全修复（与官方公告同日发布；0★，未标许可证）
 - [founder-skill](wiki/entries/founder-skill.md) — 创业压力测试包
 - [Addy Osmani Agent Skills](wiki/entries/addyosmani-agent-skills.md) · [Matt Pocock Skills](wiki/entries/mattpocock-skills.md)
@@ -519,6 +522,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [cos顶会skill](wiki/entries/cos-topconf-skill.md) — 把顶会/专业文献炼成带原文核查和洁净室验收的领域科研 Skill（55★，MIT；元技能，不是发论文按钮）
 - [Asking the Right Questions Skill](wiki/entries/asking-right-questions-skill.md) — 把《学会提问》蒸馏成 12 项审查方法，默认先提问、不擅自改写（0★，MIT；方法蒸馏，不能替代原书）
 - [Optics Agent Skills](wiki/entries/optics-agent-skills.md) — 用 Optiland / RayOptics 分析镜头处方并交叉验证（3★，MIT）
+- [AI Zemax Optical Design](wiki/entries/ai-zemax-optical-design.md) — 经 ZOS-API 驱动本机 OpticStudio 做分阶段光学设计（Jerry-del975/ai-zemax-optical-design，102★，MIT；需 Windows 与商业许可证，与上一条开源分析路径互补）
 - [Aspice](wiki/entries/aspice.md) — 华盛顿大学 EMiT Lab：晶体管级 CMOS 设计、SPICE/Cadence 仿真与签核技能（JonathanLiu1401/Aspice，24★，MIT）
 - [CST Paper Simulation Skills](wiki/entries/cst-paper-sim-skills.md) — 10 个技能把电磁论文复现到 CST 2025 仿真，含实测坑清单（Neil2DP/cst-paper-sim-skills，16★，MIT）
 - [LTspice Agent Skill](wiki/entries/ltspice-agent-skill.md) — 读写/构建 LTspice 原理图并解析波形，注意编码与单位后缀（muhammad345ishar/ltspice-agent-skill，2★，MIT）

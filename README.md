@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-649-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-658-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（649 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（658 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -135,6 +135,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Venice Skills（官方）](wiki/entries/venice-skills.md) — Venice API 分面技能，与 swagger 同步（veniceai/skills，9★，MIT；社区信号仍薄）
 - [fal.ai Skills（社区）](wiki/entries/fal-skills.md) — 经 genmedia CLI 调 fal 图像/视频/3D 配方（fal-ai-community/skills，288★，MIT；不是 fal-ai 官方 org 仓）
 - [Higgsfield Skills（官方）](wiki/entries/higgsfield-skills.md) — 图像/视频、产品拍摄、无脸口播与品牌套件，需 Higgsfield CLI 与额度（higgsfield-ai/skills，2,132★，MIT；仓最近推送停在 2026-11-05）
+- [Kling AI Skills（官方）](wiki/entries/kling-ai-skills.md) — 可灵官方 CLI 技能：文生图/视频、Omni 与动作控制；中国站与国际站账号和积分分开（klingai-tech/skills，2★，根目录未见 LICENSE）
 - [Agent Toolkit for AWS（官方）](wiki/entries/aws-agent-toolkit.md) — AWS 官方 MCP / 技能 / 插件，覆盖选服务、IaC、serverless、Bedrock AgentCore 等（3,715★，Apache-2.0；本窗来自早报盘点，不是官方发帖）
 - [Storybook Skills（官方）](wiki/entries/storybook-skills.md) — Storybook 11 自带：查组件文档、写/测 stories、UI 审阅；建议 `npx storybook automigrate skills` 与项目版本对齐（storybookjs/skills，5★，仓内未声明许可证）
 - [Laravel Rust Skills（官方）](wiki/entries/laravel-rust-skills.md) — 新应用自带 8 个技能（含 v0.2.0 升级技能），按本机安装版本的框架文档写惯用 Laravel Rust（laravel/rust，2,340★，MIT）
@@ -328,6 +329,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Graphify](wiki/entries/graphify.md) — 本地 AST 知识图谱 CLI
 - [skill-diet](wiki/entries/skill-diet.md) — 给臃肿 Skill 减重（token ↓）
 - [planning-with-files](wiki/entries/planning-with-files.md) — 计划/发现/进度落盘，`/clear` 后仍可续上（28.2k★，MIT）
+- [ICM Architect](wiki/entries/icm-architect.md) — 用编号文件夹和 Markdown 状态代替多智能体编排代码（RinDig/icm-architect，约 6.3k★，MIT；shields 显示最近提交约 2026-10）
+- [Sno Station Skills](wiki/entries/sno-station-skills.md) — 换模型审查、配额耗尽前交接、用真实运行证明做完；完整能力需配套工作站（sno-ai/sno-station-skills，876★，Apache-2.0）
 - [PM Skills](wiki/entries/pm-skills.md) — 72 个产品决策技能 / 9 个插件（28.3k★，MIT）；与已收录的 [product-engineering](wiki/entries/product-engineering.md) 配套
 - [Agentic Production Skills](wiki/entries/agentic-production-skills.md) — 12 个生产门禁（审计、检查点、输入防火墙、影子评估）+ 零依赖参考实现
 - [project-health](wiki/entries/project-health.md) — 上线/交接前证据驱动审计，输出带 file:line 的 P0–P3 清单（1★，PolyForm Noncommercial，商用需另授权）
@@ -390,8 +393,10 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Modern Java Guidance](wiki/entries/modern-java-guidance.md) — 拦 Java 8 / Boot 2.x 旧写法，版本感知 CLI + PostToolUse 钩子（对标 modern-web-guidance；新建仓，5★，MIT）
 - [inference-optimisation](wiki/entries/inference-optimisation-skill.md) — 本地 LLM decode/prefill/投机解码爬坡：先算上限再交错 A/B（914★，MIT）
 - [rust-anything](wiki/entries/rust-anything.md) — 把 TS/Python/Go/Java 等一块块迁到 Rust，先给原程序录像再对照（2,386★，MIT）
+- [ohmyrust](wiki/entries/ohmyrust.md) — Rust 编码 agent 的技能 + 零依赖 CLI：先体检包装器冲突，再脚手架和门禁（agnogad/ohmyrust，39★，MIT；与 rust-anything 互补）
 - [fast-anything](wiki/entries/fast-anything.md) — 只把最慢的约 5% 热点纯函数迁到 Rust，并用录制调用做对照（3,425★，MIT；与 rust-anything 互补）
 - [safe-anything](wiki/entries/safe-anything.md) — 扫描代码漏洞、密钥、CVE 依赖和不安全的 MCP/skill 配置（567★，MIT）
+- [quantum-safe](wiki/entries/quantum-safe.md) — 盘点后再把密钥交换/签名迁到混合 ML-KEM 与 ML-DSA，并做测试和 TLS 检查（DrCintas/quantum-safe，39★，MIT；与 Factory / Certora 的 PQC 技能互补，不是认证）
 - [Grim Prompter](wiki/entries/grim-prompter.md) — 对着仓库做可追溯威胁建模：36 套架构工作流 + 证据报告（538★，MIT）
 
 ### 营销 / 增长
@@ -554,6 +559,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [research-sources（rsrc）](wiki/entries/research-sources.md) — 补上网页搜索看不到的 X / Reddit / HN / YouTube 等，只读 CLI + 技能（244★，MIT；部分源走非官方接口）
 - [NVIDIA Auto Ontology](wiki/entries/nvidia-auto-ontology.md) — 从元数据建本体，经 MCP/CLI/技能做可验证问数（16,159★，Apache-2.0）
 - [Science Skills（Google DeepMind）](wiki/entries/science-skills.md) — 文献与生物信息公共库 / AlphaGenome 等约 40 个科研技能（3,536★，Apache-2.0）
+- [Research Agent Skills](wiki/entries/research-agent-skills.md) — 文献、实验设计、分析、写作到引用核验与审稿，280+ 技能（KalarisLabs/research-agent-skills，238★，README 标 MIT；与 scientific-agent-skills 不是同一仓）
 - [Geoscience Skills](wiki/entries/geoscience-skills.md) — 48 个地球科学技能：地震、测井、三维建模、反演与地统计等（SteadfastAsArt/geoscience-skills，95★，MIT；仓最近推送停在 2026-11-02）
 - [MS/MS Structure Elucidation Skills](wiki/entries/msms-structure-elucidation-skills.md) — MIT Coley 组把串联质谱解析做成 16 个技能（coleygroup/msms-structure-elucidation.skills，3★，MIT；需计算环境和模型文件，不是鉴定结论）
 - [fundraising](wiki/entries/fundraising-skill.md) — 融资 / LP / M&A 操盘护栏

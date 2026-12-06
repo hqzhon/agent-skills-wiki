@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-665-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-670-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（665 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（670 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -127,6 +127,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 > 以下为 Catalog 中近期高信号 / 官方包摘录。完整列表 → **[Catalog](wiki/Catalog.md)**
 
 ### 官方 / 厂商包
+- [ACE-RTL（NVIDIA 官方）](wiki/entries/ace-rtl.md) — 用 Generator / Reflector / Coordinator 和真实 EDA 工具迭代修 RTL；默认走 NVIDIA Inference API，也可自备适配器（NVlabs/ACE-RTL，66★；代码 Apache-2.0，技能/文档 CC-BY-4.0 AND Apache-2.0。仓最近推送停在 2026-09-20）
 - [migrate-post-quantum（Factory 官方）](wiki/entries/migrate-post-quantum.md) — 只读盘点量子脆弱的公钥用法，再对代码/配置开 PR；合并、轮换密钥和改生产必须人工批准（Factory-AI/migrate-post-quantum，本窗可见 0★，MIT）
 - [Certora Post-Quantum Exposure Checker](wiki/entries/certora-pqc-exposure-checker.md) — 按 NSA PP-26-4956 盘点后量子暴露并写迁移优先级，不直接改代码（Certora/PostQuantumExposureChecker，7★，MIT；与 Factory 迁移技能互补）
 - [Revenue Cloud Skills Library（Salesforce Labs）](wiki/entries/salesforce-revenue-cloud-skills.md) — 32 个产品目录 / 定价 / 计费 / 报价技能；改 org 需 Revenue Cloud 许可，须克隆整仓（41★，Apache-2.0）
@@ -237,6 +238,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [郑希观点库（zhengxi-views）](wiki/entries/zhengxi-views.md) — 可溯源检索易方达基金经理郑希的公开观点、方法与持仓，并可按该框架对比基金（1,778★；代码 MIT，仅供研究学习，非投资建议）
 
 ### 设计 / UI / 品味
+- [ibelick Skills](wiki/entries/ibelick-skills.md) — 14 个技能：从站点/图片抽出品味、清理 UI / 无障碍 / 元数据，并做设备框和产品片（ibelick/skills，1,716★，MIT；2026-11-30 建仓）
 - [Apple Design Skill](wiki/entries/apple-design-skill.md) — 按苹果 123 页 HIG 审 Flutter / RN / Tauri / Electron / SwiftUI 等界面（dickwu/apple-design-skill，5,273★，MIT；与已收的小号 HIG 包不是同一仓）
 - [Motion Video Kit](wiki/entries/motion-video-kit.md) — 商业宣传片：制作者≠评审的 Gauntlet 循环 + 动效 / 声音 / 冻帧响度可测门槛（echris6/motion-video-kit，1,498★，MIT）
 - [pixelcore](wiki/entries/pixelcore.md) — 零依赖 WebGL2 引擎现算光照的像素画 / 像素游戏 / 循环动画，带自检脚本（405★，MIT；12-04 新建仓）
@@ -305,6 +307,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [LofiBot Design](wiki/entries/lofibot-design.md) — Q 版反应 GIF、像素头像和品牌横幅三件套（1★，MIT；示例角色图不可当商用素材）
 
 ### 工程 / 交付 / Meta
+- [drawio-skill](wiki/entries/drawio-skill.md) — 把自然语言、代码、IaC 和 API schema 做成可编辑的 `.drawio` 架构图，可增量同步并在 CI 做架构测试（Agents365-ai/drawio-skill，11,152★，MIT；原生导出需 draw.io CLI ≥ 30）
 - [Architectural Concept Design](wiki/entries/architectural-concept-design.md) — 任务书写成 design.json，引擎校验流线/门扇/面积后再出 DXF/PDF 和 3D 模型（Mhrnqaruni/ai-agent-skill-architectural-concept-design，107★，MIT；仓最近推送停在 2026-11-08，不是施工图）
 - [contributor-magnet](wiki/entries/contributor-magnet.md) — 十个技能给仓库打贡献友好度分数，并补文档、good first issues 和维护机器人（Priyanshu-byte-coder/contributor-magnet，58★，MIT）
 - [agent-scrub](wiki/entries/agent-scrub.md) — 离线扫描并在确认后脱敏本机 coding agent 日志里的密钥（rm-rf-enjoyer163/agent-scrub，0★，MIT；脱敏不能代替轮换密钥）
@@ -426,6 +429,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Jason Zhu GEO/SEO Skills](wiki/entries/jasonzhu-geo-seo-skills.md) — 知识图谱实体缺口、多引擎 AEO 月榜、GSC/GA4 AI 流量与图片剪枝等 10 套 MIT 配方（介绍帖点名 4 套；与 OpenAEO 互补）
 
 ### 视频 / 成片
+- [Manim Skill](wiki/entries/manim-skill.md) — 用 Manim Community Edition 0.22 做数学/算法讲解动画：先低质量检片再出片（awesome-skills/manim-skill，29★，MIT；仓最近推送停在 2026-10-30）
+- [promo-teaser](wiki/entries/promo-teaser.md) — 用 1–10 段自己的素材剪五幕 60 fps 宣传片，并给出对点用的 cue sheet（designeraashish/skills，0★，MIT；需 ffmpeg）
 - [anything2explainer](wiki/entries/anything2explainer.md) — 主题或论文做成黑底 MG 讲解片：调研出处、撰稿、TTS、Remotion 代码绘制并做 QC（Vincentwei1021/anything2explainer，3,918★，PolyForm Noncommercial，商用需授权；与 video-shotcraft / video-talkcraft 互补）
 - [papercut-explainer](wiki/entries/papercut-explainer.md) — 九个技能 + Remotion 剪纸组件库，做 9:16 竖屏讲解短片（0xS4N4TG/papercut-explainer，282★，MIT）
 - [velvet-cast](wiki/entries/velvet-cast.md) — 1 MB 无头 Rust 引擎，把录屏加成带弹簧变焦的 60 fps 演示片（rm-rf-enjoyer163/velvet-cast，2★，MIT；需 ffmpeg）

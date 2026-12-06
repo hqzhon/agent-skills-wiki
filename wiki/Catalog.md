@@ -4,6 +4,11 @@ High-signal agent skills mined from X. Sorted by added date (newest first), then
 
 | Skill | Tags | Source | Added |
 | --- | --- | --- | --- |
+| [ACE-RTL（NVIDIA：用真实 EDA 工具迭代修 RTL）](entries/ace-rtl.md) | official, nvidia, rtl, eda, hardware, verification, skill | [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2129609089055703394) | 2026-12-07 |
+| [drawio-skill（自然语言和源码做成可编辑架构图）](entries/drawio-skill.md) | diagrams, drawio, architecture, iac, cli, skill | [@IntimacyLabX](https://x.com/IntimacyLabX/status/2129614750543991272) | 2026-12-07 |
+| [ibelick Skills（品味提取、UI 清理和产品成片）](entries/ibelick-skills.md) | design, ui, accessibility, video, frontend, skill-pack | [@CreativeAiNinja](https://x.com/CreativeAiNinja/status/2129561632074571820) | 2026-12-07 |
+| [Manim Skill（用 ManimCE 做讲解动画）](entries/manim-skill.md) | video, manim, animation, education, python, skill | [@IntimacyLabX](https://x.com/IntimacyLabX/status/2129546544961704387) | 2026-12-07 |
+| [promo-teaser（用自己的素材剪 60fps 宣传片）](entries/promo-teaser.md) | video, motion-design, ffmpeg, promo, skill | [@blurrhaus](https://x.com/blurrhaus/status/2129638216928251997) | 2026-12-07 |
 | [agent-scrub（清理本地 agent 日志里的密钥）](entries/agent-scrub.md) | security, secrets, cli, rust, skill | [@rm_rf_enjoyer](https://x.com/rm_rf_enjoyer/status/2129475583658840481) | 2026-12-06 |
 | [anything2explainer（主题/论文做成黑底 MG 讲解片）](entries/anything2explainer.md) | video, remotion, explainer, tts, chinese, skill | [@IntimacyLabX](https://x.com/IntimacyLabX/status/2129487300103139641) | 2026-12-06 |
 | [Architectural Concept Design（建筑概念方案：校验后再出图）](entries/architectural-concept-design.md) | architecture, cad, floor-plan, 3d, skill | [@IntimacyLabX](https://x.com/IntimacyLabX/status/2129503739614785641) | 2026-12-06 |

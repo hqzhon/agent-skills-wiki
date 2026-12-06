@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-658-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-665-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（658 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（665 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -305,6 +305,10 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [LofiBot Design](wiki/entries/lofibot-design.md) — Q 版反应 GIF、像素头像和品牌横幅三件套（1★，MIT；示例角色图不可当商用素材）
 
 ### 工程 / 交付 / Meta
+- [Architectural Concept Design](wiki/entries/architectural-concept-design.md) — 任务书写成 design.json，引擎校验流线/门扇/面积后再出 DXF/PDF 和 3D 模型（Mhrnqaruni/ai-agent-skill-architectural-concept-design，107★，MIT；仓最近推送停在 2026-11-08，不是施工图）
+- [contributor-magnet](wiki/entries/contributor-magnet.md) — 十个技能给仓库打贡献友好度分数，并补文档、good first issues 和维护机器人（Priyanshu-byte-coder/contributor-magnet，58★，MIT）
+- [agent-scrub](wiki/entries/agent-scrub.md) — 离线扫描并在确认后脱敏本机 coding agent 日志里的密钥（rm-rf-enjoyer163/agent-scrub，0★，MIT；脱敏不能代替轮换密钥）
+- [governance-kit](wiki/entries/governance-kit.md) — 对照欧盟 AI 法案做快速透视，不是法律意见（MartinZ17/governance-kit，0★，Apache-2.0；目前只有第一支 x-ray 技能）
 - [n8n Skills](wiki/entries/n8n-skills.md) — 14 个技能教 agent 写对 n8n 表达式、用 n8n-mcp、修校验错误并部署自托管（6,749★，MIT；需先装 n8n-mcp）
 - [Bambu Studio AI](wiki/entries/bambu-studio-ai.md) — 为 Bambu Lab 找模型、做参数化零件和可打印检查，按 Print 的是你自己（300★，MIT）
 - [Abaqus AI Skills](wiki/entries/abaqus-ai-skills.md) — 用 Abaqus Python 接口建模、提交、抽结果，引用数字前要过手算/平衡检查（16★，MIT；需本机授权的 Abaqus）
@@ -422,6 +426,9 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Jason Zhu GEO/SEO Skills](wiki/entries/jasonzhu-geo-seo-skills.md) — 知识图谱实体缺口、多引擎 AEO 月榜、GSC/GA4 AI 流量与图片剪枝等 10 套 MIT 配方（介绍帖点名 4 套；与 OpenAEO 互补）
 
 ### 视频 / 成片
+- [anything2explainer](wiki/entries/anything2explainer.md) — 主题或论文做成黑底 MG 讲解片：调研出处、撰稿、TTS、Remotion 代码绘制并做 QC（Vincentwei1021/anything2explainer，3,918★，PolyForm Noncommercial，商用需授权；与 video-shotcraft / video-talkcraft 互补）
+- [papercut-explainer](wiki/entries/papercut-explainer.md) — 九个技能 + Remotion 剪纸组件库，做 9:16 竖屏讲解短片（0xS4N4TG/papercut-explainer，282★，MIT）
+- [velvet-cast](wiki/entries/velvet-cast.md) — 1 MB 无头 Rust 引擎，把录屏加成带弹簧变焦的 60 fps 演示片（rm-rf-enjoyer163/velvet-cast，2★，MIT；需 ffmpeg）
 - [Cook](wiki/entries/cook.md) — 对照参考图/视频长时间迭代 3D 世界、代码渲染短片或界面，直到过你设的门槛；最终渲染需批准（Leonxlnx/cook，1,034★，MIT；仓最近推送停在 2026-10-31。与 Taste Skill、earshot 同一作者）
 - [Muse Video Prompt Skill](wiki/entries/muse-video-prompt-skill.md) — Muse 内置视频的六段提示词、分段拼接和抽帧核对（441★，MIT；部分地区上游仍 403。与 LuoJiangYong 的策划技能不是同一条）
 - [make-the-film](wiki/entries/make-the-film.md) — 一两句话让编码 agent 自写渲染器、在同一时钟上配乐做成短片，不走视频生成模型（247★，Apache-2.0）

@@ -4,19 +4,26 @@ High-signal agent skills mined from X. Sorted by added date (newest first), then
 
 | Skill | Tags | Source | Added |
 | --- | --- | --- | --- |
+| [agent-scrub（清理本地 agent 日志里的密钥）](entries/agent-scrub.md) | security, secrets, cli, rust, skill | [@rm_rf_enjoyer](https://x.com/rm_rf_enjoyer/status/2129475583658840481) | 2026-12-06 |
+| [anything2explainer（主题/论文做成黑底 MG 讲解片）](entries/anything2explainer.md) | video, remotion, explainer, tts, chinese, skill | [@IntimacyLabX](https://x.com/IntimacyLabX/status/2129487300103139641) | 2026-12-06 |
+| [Architectural Concept Design（建筑概念方案：校验后再出图）](entries/architectural-concept-design.md) | architecture, cad, floor-plan, 3d, skill | [@IntimacyLabX](https://x.com/IntimacyLabX/status/2129503739614785641) | 2026-12-06 |
 | [boxbrowse（给 agent 用的文本模式浏览器）](entries/boxbrowse.md) | browser, cli, playwright, mcp, skill | [@Awesemo](https://x.com/Awesemo/status/2129388242890109066) | 2026-12-06 |
+| [contributor-magnet（把冷清仓库变成可贡献状态）](entries/contributor-magnet.md) | open-source, maintainers, github, documentation, skill-pack | [@Priyanshu_26_11](https://x.com/Priyanshu_26_11/status/2129520468801814540) | 2026-12-06 |
 | [Game Craft（65 种游戏画面打磨技法 + 验证技能）](entries/game-craft.md) | game-dev, unity, threejs, animation, verification, skill | [@max7dev](https://x.com/max7dev/status/2129244795705172467) | 2026-12-06 |
+| [governance-kit（EU AI Act 快速透视）](entries/governance-kit.md) | governance, compliance, eu-ai-act, skill | [@martinzdravkov_](https://x.com/martinzdravkov_/status/2129540055261700462) | 2026-12-06 |
 | [ICM Architect（用文件夹结构当 agent 架构）](entries/icm-architect.md) | architecture, workflow, context, documentation, skill | [@Call_sLy31](https://x.com/Call_sLy31/status/2129406004114960795) | 2026-12-06 |
 | [Kling AI Skills（可灵官方 CLI 技能）](entries/kling-ai-skills.md) | official, video, image-generation, kling, cli, skill | [@william99048294](https://x.com/william99048294/status/2129434640490676591) | 2026-12-06 |
 | [Midnight Skills（在 Midnight Network 上做隐私 dApp）](entries/midnight-skills.md) | blockchain, midnight, dapp, web3, skill-pack | [@Keyle_ada](https://x.com/Keyle_ada/status/2129370519569133930) | 2026-12-06 |
 | [Motion Video Kit（商业宣传片：独立评审循环 + 动效 / 声音规则）](entries/motion-video-kit.md) | video, motion-design, marketing, threejs, claude-code, skill | [@cyan02946497642](https://x.com/cyan02946497642/status/2129198410230104132) | 2026-12-06 |
 | [ohmyrust（Rust 编码 agent 的技能 + 零依赖 CLI）](entries/ohmyrust.md) | rust, cli, lint, tooling, skill | [@meow2149](https://x.com/meow2149/status/2129402952918159494) | 2026-12-06 |
+| [papercut-explainer（剪纸风竖屏讲解短片）](entries/papercut-explainer.md) | video, remotion, shorts, explainer, skill-pack | [@dextune](https://x.com/dextune/status/2129463347942969523) | 2026-12-06 |
 | [pixelcore（WebGL2 现算光照的像素画 / 像素游戏技能）](entries/pixelcore.md) | pixel-art, game-dev, webgl, animation, design, skill | [@anye3141](https://x.com/anye3141/status/2129189494783868995) | 2026-12-06 |
 | [quantum-safe（把代码库迁到后量子密码并做验证）](entries/quantum-safe.md) | security, cryptography, pqc, skill | [@benny1388](https://x.com/benny1388/status/2129435006997258404) | 2026-12-06 |
 | [r2g Skills（OpenROAD：RTL 到签核版图与 EDA 数据集）](entries/r2g-skills.md) | eda, asic, openroad, hardware, codex, skill-pack | [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2129253664980377773) | 2026-12-06 |
 | [Research Agent Skills（文献到同行评审的科研技能包）](entries/research-agent-skills.md) | science, research, citations, writing, skill-pack | [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2129452004653285604) | 2026-12-06 |
 | [Sno Station Skills（跨模型审查、交接与夜间改进）](entries/sno-station-skills.md) | code-review, workflow, multi-agent, skill-pack | [@LuckyVerse7](https://x.com/LuckyVerse7/status/2129370234280677387) | 2026-12-06 |
 | [uikits-md（84 套给编码 agent 的 UI 技能包）](entries/uikits-md-kits.md) | design, ui, frontend, accessibility, skill-pack | [@huishu96225748](https://x.com/huishu96225748/status/2129379124821254169) | 2026-12-06 |
+| [velvet-cast（1 MB 无头 Screen Studio 引擎）](entries/velvet-cast.md) | video, demo, screencast, cli, rust, skill | [@rm_rf_enjoyer](https://x.com/rm_rf_enjoyer/status/2129466923213795480) | 2026-12-06 |
 | [AI Zemax Optical Design（经 ZOS-API 驱动 OpticStudio 做光学设计）](entries/ai-zemax-optical-design.md) | optics, zemax, lens-design, engineering, windows, skill | [@IntimacyLabX](https://x.com/IntimacyLabX/status/2129036558275948999) | 2026-12-05 |
 | [Aspice（晶体管级 CMOS 与 Cadence 仿真）](entries/aspice.md) | science, analog, cmos, spice, cadence, research, skill | [@IntimacyLabX](https://x.com/IntimacyLabX/status/2128832682666914050) | 2026-12-05 |
 | [blogsplain（把工程博客做成带动画图的分步课）](entries/blogsplain.md) | education, visualization, engineering-blogs, skill | [@iamarpandey](https://x.com/iamarpandey/status/2129125609913913428) | 2026-12-05 |

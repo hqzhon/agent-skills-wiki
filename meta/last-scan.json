@@ -1,12 +1,12 @@
 {
   "timezone": "Asia/Shanghai",
-  "last_scan_at": "2026-12-06T13:52:00+08:00",
-  "last_since_id": "2129453416770318746",
+  "last_scan_at": "2026-12-06T19:50:00+08:00",
+  "last_since_id": "2129544142472847428",
   "machine_mirror": "/Users/apple/code/agent-skills-wiki",
   "queries": [
     "(\"SKILL.md\" OR \"agent skill\" OR \"agent skills\" OR \"claude skill\" OR \"cursor skill\") -is:retweet lang:en",
     "(\"SKILL.md\" OR \"agent skill\" OR 智能体技能 OR agent技能) -is:retweet lang:zh",
     "(\"awesome skills\" OR \"skills library\" OR \"reusable skill\") (agent OR cursor OR claude) -is:retweet"
   ],
-  "last_result": "Window after 2129360723805360305 (12-06 07:47, ~6h). EN 6p / ZH 4p / library 2p, all paged to end; 184 unique ids (all new). 9 accepted: icm-architect, research-agent-skills, sno-station-skills, quantum-safe, ohmyrust, kling-ai-skills, midnight-skills, uikits-md-kits, boxbrowse. Skipped catalog repeats, listicles, Muse 293-skill dump, promo/funnel posts, concept-only posts. Watch: z0idsec SKILL.md editor, Pi-RUA, o6njb short-link repo."
+  "last_result": "Window after 2129453416770318746 (12-06 13:52, ~6h). EN 145p / ZH 74p / library 4p, all paged to end; 223 unique ids (all new). 7 accepted: anything2explainer, papercut-explainer, architectural-concept-design, contributor-magnet, governance-kit, agent-scrub, velvet-cast. Skipped catalog repeats, listicles, Muse dumps, funnel posts, pentest packs, concept-only posts, thin/overlapping PR-review skills, stale blender/p2p-foundation repos. Watch: kuroko, basecamp-headless-kit, lookbk-skills."
 }

@@ -4,6 +4,11 @@ High-signal agent skills mined from X. Sorted by added date (newest first), then
 
 | Skill | Tags | Source | Added |
 | --- | --- | --- | --- |
+| [HiLCoder（电力电子拓扑 → FPGA 实时 HiL 求解器）](entries/hilcoder.md) | hardware, fpga, verilog, power-electronics, research, skill | [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2129847574551253184) | 2026-12-07 |
+| [kicad-happy（KiCad 电路板设计审查）](entries/kicad-happy.md) | hardware, electronics, kicad, pcb, emc, spice, skill-pack | [@IntimacyLabX](https://x.com/IntimacyLabX/status/2129844644553109916) | 2026-12-07 |
+| [meta-analysis-skill（系统综述与 Meta 分析，R 计算 + 七道人工签字）](entries/meta-analysis-skill.md) | research, science, meta-analysis, statistics, r, academic, skill-pack | [@lovethelife2333](https://x.com/lovethelife2333/status/2129868484565663899) | 2026-12-07 |
+| [sci-writing-geors（地理 / 遥感 SCI 论文写作四件套）](entries/sci-writing-geors.md) | academic, writing, geography, remote-sensing, ecology, review, skill-pack | [@lovethelife2333](https://x.com/lovethelife2333/status/2129854618465075629) | 2026-12-07 |
+| [喂鱼 AI 剪辑 Skills（人后大字 + 圆窗关系图竖屏切片）](entries/weiyu-vibevideo-skills.md) | video, short-video, remotion, editing, chinese, skill-pack | [@MannaAGI](https://x.com/MannaAGI/status/2129824313985634805) | 2026-12-07 |
 | [QA Skills（50 个测试与 QA 自动化技能）](entries/qa-skills.md) | testing, qa, playwright, cypress, ci, skill-pack | [@tranngocthuycom](https://x.com/tranngocthuycom/status/2129738913401151521) | 2026-12-07 |
 | [Quantum Skills（量子算法与编程，52 个指南）](entries/quantum-skills.md) | quantum, science, qiskit, pennylane, education, skill | [@IntimacyLabX](https://x.com/IntimacyLabX/status/2129793841054335308) | 2026-12-07 |
 | [ACE-RTL（NVIDIA：用真实 EDA 工具迭代修 RTL）](entries/ace-rtl.md) | official, nvidia, rtl, eda, hardware, verification, skill | [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2129609089055703394) | 2026-12-07 |

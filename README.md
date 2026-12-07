@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-672-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-677-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（672 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（677 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -430,6 +430,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Jason Zhu GEO/SEO Skills](wiki/entries/jasonzhu-geo-seo-skills.md) — 知识图谱实体缺口、多引擎 AEO 月榜、GSC/GA4 AI 流量与图片剪枝等 10 套 MIT 配方（介绍帖点名 4 套；与 OpenAEO 互补）
 
 ### 视频 / 成片
+- [喂鱼 AI 剪辑 Skills](wiki/entries/weiyu-vibevideo-skills.md) — 口播 / 直播切片成竖屏：钩子开头、按气口精剪、人后大字或圆窗关系图包装，分阶段闸门防跳步（249★，CC BY-NC-SA，禁止商用）
 - [Manim Skill](wiki/entries/manim-skill.md) — 用 Manim Community Edition 0.22 做数学/算法讲解动画：先低质量检片再出片（awesome-skills/manim-skill，29★，MIT；仓最近推送停在 2026-10-30）
 - [promo-teaser](wiki/entries/promo-teaser.md) — 用 1–10 段自己的素材剪五幕 60 fps 宣传片，并给出对点用的 cue sheet（designeraashish/skills，0★，MIT；需 ffmpeg）
 - [anything2explainer](wiki/entries/anything2explainer.md) — 主题或论文做成黑底 MG 讲解片：调研出处、撰稿、TTS、Remotion 代码绘制并做 QC（Vincentwei1021/anything2explainer，3,918★，PolyForm Noncommercial，商用需授权；与 video-shotcraft / video-talkcraft 互补）
@@ -541,6 +542,10 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [h3-fight](wiki/entries/h3-fight.md) — MiniMax H3 打戏/运动提示词库 + 提交前检查（133★；工具 MIT，提示词库 CC BY-NC 4.0）
 
 ### 知识库 / 科学 / 其他高信号
+- [kicad-happy](wiki/entries/kicad-happy.md) — KiCad 原理图 / PCB 审查：电源树、EMC 预检、SPICE、选型与制板准备，11 个技能（aklofas/kicad-happy，1.9k★，MIT）
+- [meta-analysis-skill](wiki/entries/meta-analysis-skill.md) — 系统综述与 Meta 分析：统计由 R 算红灯，七道人工签字闸门真阻断（15★）
+- [sci-writing-geors](wiki/entries/sci-writing-geors.md) — 地理 / 遥感 SCI 写作四件套：论文、综述 / Meta、审稿回复、个人风格档案（65★）
+- [HiLCoder](wiki/entries/hilcoder.md) — 电力电子拓扑生成并验证 FPGA 实时 HiL 求解器，ECCE 2026 论文配套（14★，非商业）
 - [Quantum Skills](wiki/entries/quantum-skills.md) — 量子算法与编程：SKILL.md 路由 52 个指南，默认 UnitaryLab，可切 Qiskit / PennyLane（unitarylab/quantum-skills，48★）
 - [cos顶会skill](wiki/entries/cos-topconf-skill.md) — 把顶会/专业文献炼成带原文核查和洁净室验收的领域科研 Skill（55★，MIT；元技能，不是发论文按钮）
 - [Asking the Right Questions Skill](wiki/entries/asking-right-questions-skill.md) — 把《学会提问》蒸馏成 12 项审查方法，默认先提问、不擅自改写（0★，MIT；方法蒸馏，不能替代原书）

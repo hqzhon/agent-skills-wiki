@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-670-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-672-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（670 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（672 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -307,6 +307,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [LofiBot Design](wiki/entries/lofibot-design.md) — Q 版反应 GIF、像素头像和品牌横幅三件套（1★，MIT；示例角色图不可当商用素材）
 
 ### 工程 / 交付 / Meta
+- [QA Skills](wiki/entries/qa-skills.md) — 50 个测试与 QA 自动化技能：Playwright / Cypress、API、CI、无障碍、视觉回归，可按名单装（petrkindlmann/qa-skills，327★，MIT）
 - [drawio-skill](wiki/entries/drawio-skill.md) — 把自然语言、代码、IaC 和 API schema 做成可编辑的 `.drawio` 架构图，可增量同步并在 CI 做架构测试（Agents365-ai/drawio-skill，11,152★，MIT；原生导出需 draw.io CLI ≥ 30）
 - [Architectural Concept Design](wiki/entries/architectural-concept-design.md) — 任务书写成 design.json，引擎校验流线/门扇/面积后再出 DXF/PDF 和 3D 模型（Mhrnqaruni/ai-agent-skill-architectural-concept-design，107★，MIT；仓最近推送停在 2026-11-08，不是施工图）
 - [contributor-magnet](wiki/entries/contributor-magnet.md) — 十个技能给仓库打贡献友好度分数，并补文档、good first issues 和维护机器人（Priyanshu-byte-coder/contributor-magnet，58★，MIT）
@@ -540,6 +541,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [h3-fight](wiki/entries/h3-fight.md) — MiniMax H3 打戏/运动提示词库 + 提交前检查（133★；工具 MIT，提示词库 CC BY-NC 4.0）
 
 ### 知识库 / 科学 / 其他高信号
+- [Quantum Skills](wiki/entries/quantum-skills.md) — 量子算法与编程：SKILL.md 路由 52 个指南，默认 UnitaryLab，可切 Qiskit / PennyLane（unitarylab/quantum-skills，48★）
 - [cos顶会skill](wiki/entries/cos-topconf-skill.md) — 把顶会/专业文献炼成带原文核查和洁净室验收的领域科研 Skill（55★，MIT；元技能，不是发论文按钮）
 - [Asking the Right Questions Skill](wiki/entries/asking-right-questions-skill.md) — 把《学会提问》蒸馏成 12 项审查方法，默认先提问、不擅自改写（0★，MIT；方法蒸馏，不能替代原书）
 - [Optics Agent Skills](wiki/entries/optics-agent-skills.md) — 用 Optiland / RayOptics 分析镜头处方并交叉验证（3★，MIT）

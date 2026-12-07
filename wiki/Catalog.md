@@ -4,6 +4,8 @@ High-signal agent skills mined from X. Sorted by added date (newest first), then
 
 | Skill | Tags | Source | Added |
 | --- | --- | --- | --- |
+| [QA Skills（50 个测试与 QA 自动化技能）](entries/qa-skills.md) | testing, qa, playwright, cypress, ci, skill-pack | [@tranngocthuycom](https://x.com/tranngocthuycom/status/2129738913401151521) | 2026-12-07 |
+| [Quantum Skills（量子算法与编程，52 个指南）](entries/quantum-skills.md) | quantum, science, qiskit, pennylane, education, skill | [@IntimacyLabX](https://x.com/IntimacyLabX/status/2129793841054335308) | 2026-12-07 |
 | [ACE-RTL（NVIDIA：用真实 EDA 工具迭代修 RTL）](entries/ace-rtl.md) | official, nvidia, rtl, eda, hardware, verification, skill | [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2129609089055703394) | 2026-12-07 |
 | [drawio-skill（自然语言和源码做成可编辑架构图）](entries/drawio-skill.md) | diagrams, drawio, architecture, iac, cli, skill | [@IntimacyLabX](https://x.com/IntimacyLabX/status/2129614750543991272) | 2026-12-07 |
 | [ibelick Skills（品味提取、UI 清理和产品成片）](entries/ibelick-skills.md) | design, ui, accessibility, video, frontend, skill-pack | [@CreativeAiNinja](https://x.com/CreativeAiNinja/status/2129561632074571820) | 2026-12-07 |

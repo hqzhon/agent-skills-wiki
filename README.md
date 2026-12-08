@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-689-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-692-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（689 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（692 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -310,6 +310,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [LofiBot Design](wiki/entries/lofibot-design.md) — Q 版反应 GIF、像素头像和品牌横幅三件套（1★，MIT；示例角色图不可当商用素材）
 
 ### 工程 / 交付 / Meta
+- [AutoHarness](wiki/entries/autoharness.md) — Claude Code 插件：从真实会话自动蒸馏 SKILL.md，同场景合并、不用就归档，只动自己写的 skill（tigerless-labs/autoharness，约 1.05 万★，MIT）
+- [Inference Optimization Playbook](wiki/entries/inference-optimization-playbook.md) — 本地大 MoE 推理提速：情况卡定位 → 按标签查 148 条实测假设账本（1–4 张 3090，含负面结果）（alesha-pro/inference-optimization-playbook，163★，MIT）
 - [Agent Skills for Context Engineering](wiki/entries/agent-skills-context-engineering.md) — 上下文退化 / 压缩交接 / 多 agent / 记忆 / 评测 / harness 等 20+ 技能，Claude Code 插件市场一键装（muratcankoylan，约 18.5k★，MIT）
 - [wifi-optimizer](wiki/entries/wifi-optimizer.md) — macOS / Windows Wi-Fi 深度排查：只读诊断优先、分段排查、看长尾延迟、最小改动后同口径复测（zemul/wifi-optimizer，138★，MIT）
 - [QA Skills](wiki/entries/qa-skills.md) — 50 个测试与 QA 自动化技能：Playwright / Cypress、API、CI、无障碍、视觉回归，可按名单装（petrkindlmann/qa-skills，327★，MIT）
@@ -550,6 +552,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [h3-fight](wiki/entries/h3-fight.md) — MiniMax H3 打戏/运动提示词库 + 提交前检查（133★；工具 MIT，提示词库 CC BY-NC 4.0）
 
 ### 知识库 / 科学 / 其他高信号
+- [Qiaomu 3D](wiki/entries/qiaomu-3d.md) — 一句话写成 Forma 参数化脚本，出水密模型、4 视图预览、STL / GLB / STEP 与可旋转 3D 网页，无需 Blender（joeseesun/qiaomu-3d，44★，GPL-3.0）
 - [persona-loop](wiki/entries/persona-loop.md) — 用真实模型生成数百条回复 + 盲审 reviewer 循环调 AI 角色人设，附真人盲测与封存验收（Eas00000n/persona-loop，143★，MIT）
 - [GEEMu](wiki/entries/geemu-skill.md) — Google Earth Engine / geemap 遥感工作流：先确认 Project ID 并验证环境，内置本地知识库（sadassimov/geemu-skill，63★，MIT）
 - [SciVisAgentSkills](wiki/entries/scivis-agent-skills.md) — ParaView / napari / VMD / TTK 四个科学可视化技能，配套 SciVisAgentBench（KuangshiAi/SciVisAgentSkills，41★，MIT）

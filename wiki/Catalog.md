@@ -4,6 +4,9 @@ High-signal agent skills mined from X. Sorted by added date (newest first), then
 
 | Skill | Tags | Source | Added |
 | --- | --- | --- | --- |
+| [Inference Optimization Playbook（本地 MoE 大模型推理提速手册）](entries/inference-optimization-playbook.md) | local-llm, inference, moe, offload, multi-gpu, llama-cpp, vllm, benchmark, performance, skill | [@superalesha](https://x.com/superalesha/status/2130255494497329484) | 2026-12-08 |
+| [AutoHarness（从真实会话自动学出 skill 的 Claude Code 插件）](entries/autoharness.md) | meta-skill, skill-creation, self-learning, memory, claude-code-plugin, harness, skill | [@07008apex](https://x.com/07008apex/status/2130205613162410106) | 2026-12-08 |
+| [Qiaomu 3D（一句话生成水密 3D 模型）](entries/qiaomu-3d.md) | 3d, cad, 3d-printing, modeling, forma, glb, stl, three-js, chinese, skill | [@cutetoxicguy](https://x.com/cutetoxicguy/status/2130195679590912458) | 2026-12-08 |
 | [persona-loop（AI 角色人设调到「像人在说话」）](entries/persona-loop.md) | persona, character, roleplay, prompt, evaluation, chinese, skill | [@ASMD_BLSH](https://x.com/ASMD_BLSH/status/2130177553713279385) | 2026-12-08 |
 | [Agent Skills for Context Engineering（上下文工程技能集）](entries/agent-skills-context-engineering.md) | context-engineering, agents, multi-agent, memory, evaluation, harness, skill-pack, claude-code-plugin | [@huangcheng943](https://x.com/huangcheng943/status/2130158150980710535) | 2026-12-08 |
 | [Langfuse Skills（官方：追踪 / 提示管理 / 评测）](entries/langfuse-skills.md) | llm-observability, tracing, evaluation, prompt-management, langfuse, official, cursor-plugin, skill | [@shao__meng](https://x.com/shao__meng/status/2130122509261644188) | 2026-12-08 |

@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-677-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-686-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（677 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（686 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -238,6 +238,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [郑希观点库（zhengxi-views）](wiki/entries/zhengxi-views.md) — 可溯源检索易方达基金经理郑希的公开观点、方法与持仓，并可按该框架对比基金（1,778★；代码 MIT，仅供研究学习，非投资建议）
 
 ### 设计 / UI / 品味
+- [Unrender](wiki/entries/unrender.md) — 照片写成 Blender Python 代码，Cycles 写实渲染并出新视角视频，分阶段渲染—对比—改代码（chingswy/unrender，107★，MIT）
+- [Lida 3D 角色制作流程](wiki/entries/lida-avatar-workflow.md) — AI 生成网格在 Blender 精修手 / 脸 / 头发 / 服装后导出 VRM，45 章图解 + 检查脚本（Lida-V/3DCharaMakeSkills-Lida，99★，署名许可）
 - [ibelick Skills](wiki/entries/ibelick-skills.md) — 14 个技能：从站点/图片抽出品味、清理 UI / 无障碍 / 元数据，并做设备框和产品片（ibelick/skills，1,716★，MIT；2026-11-30 建仓）
 - [Apple Design Skill](wiki/entries/apple-design-skill.md) — 按苹果 123 页 HIG 审 Flutter / RN / Tauri / Electron / SwiftUI 等界面（dickwu/apple-design-skill，5,273★，MIT；与已收的小号 HIG 包不是同一仓）
 - [Motion Video Kit](wiki/entries/motion-video-kit.md) — 商业宣传片：制作者≠评审的 Gauntlet 循环 + 动效 / 声音 / 冻帧响度可测门槛（echris6/motion-video-kit，1,498★，MIT）
@@ -307,6 +309,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [LofiBot Design](wiki/entries/lofibot-design.md) — Q 版反应 GIF、像素头像和品牌横幅三件套（1★，MIT；示例角色图不可当商用素材）
 
 ### 工程 / 交付 / Meta
+- [wifi-optimizer](wiki/entries/wifi-optimizer.md) — macOS / Windows Wi-Fi 深度排查：只读诊断优先、分段排查、看长尾延迟、最小改动后同口径复测（zemul/wifi-optimizer，138★，MIT）
 - [QA Skills](wiki/entries/qa-skills.md) — 50 个测试与 QA 自动化技能：Playwright / Cypress、API、CI、无障碍、视觉回归，可按名单装（petrkindlmann/qa-skills，327★，MIT）
 - [drawio-skill](wiki/entries/drawio-skill.md) — 把自然语言、代码、IaC 和 API schema 做成可编辑的 `.drawio` 架构图，可增量同步并在 CI 做架构测试（Agents365-ai/drawio-skill，11,152★，MIT；原生导出需 draw.io CLI ≥ 30）
 - [Architectural Concept Design](wiki/entries/architectural-concept-design.md) — 任务书写成 design.json，引擎校验流线/门扇/面积后再出 DXF/PDF 和 3D 模型（Mhrnqaruni/ai-agent-skill-architectural-concept-design，107★，MIT；仓最近推送停在 2026-11-08，不是施工图）
@@ -408,6 +411,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Grim Prompter](wiki/entries/grim-prompter.md) — 对着仓库做可追溯威胁建模：36 套架构工作流 + 证据报告（538★，MIT）
 
 ### 营销 / 增长
+- [Dark Social Attribution](wiki/entries/dark-social-attribution.md) — 用内容事件和流量时间序列还原 UTM 漏掉的社交流量、品牌搜索提升与转化滞后，标准库脚本（sarwarner/dark-social-attribution，172★，公有领域）
 - [x-agent-skill](wiki/entries/x-agent-skill.md) — 11 个技能起草 X 帖/评论/简介和周计划，发帖需你批准（Jakeschincariol/x-agent-skill，134★，MIT；仓最近推送停在 2026-09-29。与 X导师.skill、x-post-reader 互补）
 - [Restaurant AI Skills](wiki/entries/restaurant-ai-skills.md) — 菜单贡献、预订、评价回复、no-show 等 13 个餐厅技能，MIT 且不绑订阅（286★）
 - [活人感写作（human-writing）](wiki/entries/human-writing.md) — 中文长文先过材料关再去模型腔，与 khazix-skills 不是同一仓（4,805★，MIT）
@@ -430,6 +434,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Jason Zhu GEO/SEO Skills](wiki/entries/jasonzhu-geo-seo-skills.md) — 知识图谱实体缺口、多引擎 AEO 月榜、GSC/GA4 AI 流量与图片剪枝等 10 套 MIT 配方（介绍帖点名 4 套；与 OpenAEO 互补）
 
 ### 视频 / 成片
+- [CINEMA DNA](wiki/entries/cinema-dna.md) — 剧情 / 参考图 → 电影静帧、三联 / 九镜分镜和全中文视频提示词，附离线 HTML 工作台（dacnay816y62-hub/cinema-dna-21x9x3，1,658★，未附许可证）
+- [MyGo Render Skill](wiki/entries/mygo-render-skill.md) — 用 Go 程序 + MyGo render 插件在 GPU 上出视频 / 图片：7 模板 × 4 风格，先拼 contact sheet 检片（egoist/mygo-render-skill，9★，MIT）
 - [喂鱼 AI 剪辑 Skills](wiki/entries/weiyu-vibevideo-skills.md) — 口播 / 直播切片成竖屏：钩子开头、按气口精剪、人后大字或圆窗关系图包装，分阶段闸门防跳步（249★，CC BY-NC-SA，禁止商用）
 - [Manim Skill](wiki/entries/manim-skill.md) — 用 Manim Community Edition 0.22 做数学/算法讲解动画：先低质量检片再出片（awesome-skills/manim-skill，29★，MIT；仓最近推送停在 2026-10-30）
 - [promo-teaser](wiki/entries/promo-teaser.md) — 用 1–10 段自己的素材剪五幕 60 fps 宣传片，并给出对点用的 cue sheet（designeraashish/skills，0★，MIT；需 ffmpeg）
@@ -542,6 +548,9 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [h3-fight](wiki/entries/h3-fight.md) — MiniMax H3 打戏/运动提示词库 + 提交前检查（133★；工具 MIT，提示词库 CC BY-NC 4.0）
 
 ### 知识库 / 科学 / 其他高信号
+- [GEEMu](wiki/entries/geemu-skill.md) — Google Earth Engine / geemap 遥感工作流：先确认 Project ID 并验证环境，内置本地知识库（sadassimov/geemu-skill，63★，MIT）
+- [SciVisAgentSkills](wiki/entries/scivis-agent-skills.md) — ParaView / napari / VMD / TTK 四个科学可视化技能，配套 SciVisAgentBench（KuangshiAi/SciVisAgentSkills，41★，MIT）
+- [非暴力沟通 Skill](wiki/entries/ayi-nonviolent-communication.md) — 把《非暴力沟通》做成「观察—感受—需要—请求」四要素引擎，按意图路由到话术改写 / 倾听 / 调解（ayi-ai/ayi-nonviolent-communication，198★，MIT）
 - [kicad-happy](wiki/entries/kicad-happy.md) — KiCad 原理图 / PCB 审查：电源树、EMC 预检、SPICE、选型与制板准备，11 个技能（aklofas/kicad-happy，1.9k★，MIT）
 - [meta-analysis-skill](wiki/entries/meta-analysis-skill.md) — 系统综述与 Meta 分析：统计由 R 算红灯，七道人工签字闸门真阻断（15★）
 - [sci-writing-geors](wiki/entries/sci-writing-geors.md) — 地理 / 遥感 SCI 写作四件套：论文、综述 / Meta、审稿回复、个人风格档案（65★）

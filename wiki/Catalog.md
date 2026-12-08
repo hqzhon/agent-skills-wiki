@@ -4,6 +4,15 @@ High-signal agent skills mined from X. Sorted by added date (newest first), then
 
 | Skill | Tags | Source | Added |
 | --- | --- | --- | --- |
+| [CINEMA DNA（电影感分镜与中文视频提示词）](entries/cinema-dna.md) | video, storyboard, cinematography, prompt, image-generation, chinese, skill | [@dextune](https://x.com/dextune/status/2130076136139092359) | 2026-12-08 |
+| [Unrender（照片 → Blender 代码 → Cycles 渲染新视角）](entries/unrender.md) | 3d, blender, cycles, image-to-3d, video, rendering, skill | [@herryhengAI](https://x.com/herryhengAI/status/2129925733841809775) | 2026-12-08 |
+| [Lida 3D 角色制作流程（AI 生成网格 → Blender 精修 → VRM 导出）](entries/lida-avatar-workflow.md) | 3d, character, blender, vrm, avatar, rigging, tripo, japanese, skill | [@cutetoxicguy](https://x.com/cutetoxicguy/status/2129999391662714880) | 2026-12-08 |
+| [SciVisAgentSkills（ParaView / napari / VMD / TTK 科学可视化）](entries/scivis-agent-skills.md) | science, visualization, paraview, napari, vmd, ttk, research, skill-pack | [@IntimacyLabX](https://x.com/IntimacyLabX/status/2129958924866711665) | 2026-12-08 |
+| [Dark Social Attribution（还原 UTM 漏掉的社交带来的流量）](entries/dark-social-attribution.md) | marketing, analytics, attribution, growth, python, skill | [@benou_irl](https://x.com/benou_irl/status/2129938986743243071) | 2026-12-08 |
+| [wifi-optimizer（像网络工程师一样排查 Wi-Fi）](entries/wifi-optimizer.md) | network, wifi, troubleshooting, macos, windows, diagnostics, skill | [@benou_irl](https://x.com/benou_irl/status/2129938986743243071) | 2026-12-08 |
+| [MyGo Render Skill（用 Go 程序渲染视频和图片）](entries/mygo-render-skill.md) | video, image, golang, mygo, motion-design, launch-video, skill | [@localhost_5173](https://x.com/localhost_5173/status/2129960123376554047) | 2026-12-08 |
+| [GEEMu（Google Earth Engine / geemap 遥感工作流技能）](entries/geemu-skill.md) | science, remote-sensing, google-earth-engine, geemap, gis, skill | [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2129965437828071489) | 2026-12-08 |
+| [非暴力沟通 Skill（观察—感受—需要—请求）](entries/ayi-nonviolent-communication.md) | communication, nvc, writing, coaching, chinese, skill | [@longhaiqwe123](https://x.com/longhaiqwe123/status/2129924525177655798) | 2026-12-08 |
 | [HiLCoder（电力电子拓扑 → FPGA 实时 HiL 求解器）](entries/hilcoder.md) | hardware, fpga, verilog, power-electronics, research, skill | [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2129847574551253184) | 2026-12-07 |
 | [kicad-happy（KiCad 电路板设计审查）](entries/kicad-happy.md) | hardware, electronics, kicad, pcb, emc, spice, skill-pack | [@IntimacyLabX](https://x.com/IntimacyLabX/status/2129844644553109916) | 2026-12-07 |
 | [meta-analysis-skill（系统综述与 Meta 分析，R 计算 + 七道人工签字）](entries/meta-analysis-skill.md) | research, science, meta-analysis, statistics, r, academic, skill-pack | [@lovethelife2333](https://x.com/lovethelife2333/status/2129868484565663899) | 2026-12-07 |

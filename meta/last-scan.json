@@ -1,12 +1,12 @@
 {
   "timezone": "Asia/Shanghai",
-  "last_scan_at": "2026-12-07T19:48:00+08:00",
-  "last_since_id": "2129905008720420973",
+  "last_scan_at": "2026-12-08T07:48:00+08:00",
+  "last_since_id": "2130087082374967429",
   "machine_mirror": "/Users/apple/code/agent-skills-wiki",
   "queries": [
     "(\"SKILL.md\" OR \"agent skill\" OR \"agent skills\" OR \"claude skill\" OR \"cursor skill\") -is:retweet lang:en",
     "(\"SKILL.md\" OR \"agent skill\" OR 智能体技能 OR agent技能) -is:retweet lang:zh",
     "(\"awesome skills\" OR \"skills library\" OR \"reusable skill\") (agent OR cursor OR claude) -is:retweet"
   ],
-  "last_result": "Window after 2129814318820835662 (12-07 13:47, ~6h). EN 9p / ZH 5p / library 2p, all paged to end; 277 unique ids (all new). 5 accepted: kicad-happy, meta-analysis-skill, sci-writing-geors, weiyu-vibevideo-skills, hilcoder. Skipped catalog repeats (icm-architect, blender, pixelcore, muse-video-prompt, addyosmani, superpowers, google/skills), listicles, promos. Watch: Agent-Record-Rules, zhijun-visuals, pnc-diag-mcp, midjourney-cc-skill."
+  "last_result": "Window after 2129905008720420973 (12-07 19:48, ~12h). EN 18p / ZH 5p / library 2p, all paged to end; 535 unique ids (all new). 9 accepted: cinema-dna, unrender, lida-avatar-workflow, scivis-agent-skills, dark-social-attribution, wifi-optimizer, mygo-render-skill, geemu-skill, ayi-nonviolent-communication. Skipped catalog repeats, listicles, promos. Watch: NDS-Kit / nigerian-design-system-skill, openteacher, rudderwp-skills, agentic-trading-desk-mcp, brickwright. Found store-only files from 12-04 19:52 (11 entries + digest) missing on mirror/GitHub; synced them."
 }

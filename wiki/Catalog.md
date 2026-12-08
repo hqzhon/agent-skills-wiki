@@ -4,6 +4,9 @@ High-signal agent skills mined from X. Sorted by added date (newest first), then
 
 | Skill | Tags | Source | Added |
 | --- | --- | --- | --- |
+| [persona-loop（AI 角色人设调到「像人在说话」）](entries/persona-loop.md) | persona, character, roleplay, prompt, evaluation, chinese, skill | [@ASMD_BLSH](https://x.com/ASMD_BLSH/status/2130177553713279385) | 2026-12-08 |
+| [Agent Skills for Context Engineering（上下文工程技能集）](entries/agent-skills-context-engineering.md) | context-engineering, agents, multi-agent, memory, evaluation, harness, skill-pack, claude-code-plugin | [@huangcheng943](https://x.com/huangcheng943/status/2130158150980710535) | 2026-12-08 |
+| [Langfuse Skills（官方：追踪 / 提示管理 / 评测）](entries/langfuse-skills.md) | llm-observability, tracing, evaluation, prompt-management, langfuse, official, cursor-plugin, skill | [@shao__meng](https://x.com/shao__meng/status/2130122509261644188) | 2026-12-08 |
 | [CINEMA DNA（电影感分镜与中文视频提示词）](entries/cinema-dna.md) | video, storyboard, cinematography, prompt, image-generation, chinese, skill | [@dextune](https://x.com/dextune/status/2130076136139092359) | 2026-12-08 |
 | [Unrender（照片 → Blender 代码 → Cycles 渲染新视角）](entries/unrender.md) | 3d, blender, cycles, image-to-3d, video, rendering, skill | [@herryhengAI](https://x.com/herryhengAI/status/2129925733841809775) | 2026-12-08 |
 | [Lida 3D 角色制作流程（AI 生成网格 → Blender 精修 → VRM 导出）](entries/lida-avatar-workflow.md) | 3d, character, blender, vrm, avatar, rigging, tripo, japanese, skill | [@cutetoxicguy](https://x.com/cutetoxicguy/status/2129999391662714880) | 2026-12-08 |

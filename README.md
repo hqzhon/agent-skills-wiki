@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-686-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-689-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（686 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（689 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -127,6 +127,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 > 以下为 Catalog 中近期高信号 / 官方包摘录。完整列表 → **[Catalog](wiki/Catalog.md)**
 
 ### 官方 / 厂商包
+- [Langfuse Skills（官方）](wiki/entries/langfuse-skills.md) — 文档优先 + `@langfuse/cli` 做追踪埋点、提示管理、数据集与评测，另含从 LangSmith / Arize 等迁移技能（langfuse/skills，353★，MIT）
 - [ACE-RTL（NVIDIA 官方）](wiki/entries/ace-rtl.md) — 用 Generator / Reflector / Coordinator 和真实 EDA 工具迭代修 RTL；默认走 NVIDIA Inference API，也可自备适配器（NVlabs/ACE-RTL，66★；代码 Apache-2.0，技能/文档 CC-BY-4.0 AND Apache-2.0。仓最近推送停在 2026-09-20）
 - [migrate-post-quantum（Factory 官方）](wiki/entries/migrate-post-quantum.md) — 只读盘点量子脆弱的公钥用法，再对代码/配置开 PR；合并、轮换密钥和改生产必须人工批准（Factory-AI/migrate-post-quantum，本窗可见 0★，MIT）
 - [Certora Post-Quantum Exposure Checker](wiki/entries/certora-pqc-exposure-checker.md) — 按 NSA PP-26-4956 盘点后量子暴露并写迁移优先级，不直接改代码（Certora/PostQuantumExposureChecker，7★，MIT；与 Factory 迁移技能互补）
@@ -309,6 +310,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [LofiBot Design](wiki/entries/lofibot-design.md) — Q 版反应 GIF、像素头像和品牌横幅三件套（1★，MIT；示例角色图不可当商用素材）
 
 ### 工程 / 交付 / Meta
+- [Agent Skills for Context Engineering](wiki/entries/agent-skills-context-engineering.md) — 上下文退化 / 压缩交接 / 多 agent / 记忆 / 评测 / harness 等 20+ 技能，Claude Code 插件市场一键装（muratcankoylan，约 18.5k★，MIT）
 - [wifi-optimizer](wiki/entries/wifi-optimizer.md) — macOS / Windows Wi-Fi 深度排查：只读诊断优先、分段排查、看长尾延迟、最小改动后同口径复测（zemul/wifi-optimizer，138★，MIT）
 - [QA Skills](wiki/entries/qa-skills.md) — 50 个测试与 QA 自动化技能：Playwright / Cypress、API、CI、无障碍、视觉回归，可按名单装（petrkindlmann/qa-skills，327★，MIT）
 - [drawio-skill](wiki/entries/drawio-skill.md) — 把自然语言、代码、IaC 和 API schema 做成可编辑的 `.drawio` 架构图，可增量同步并在 CI 做架构测试（Agents365-ai/drawio-skill，11,152★，MIT；原生导出需 draw.io CLI ≥ 30）
@@ -548,6 +550,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [h3-fight](wiki/entries/h3-fight.md) — MiniMax H3 打戏/运动提示词库 + 提交前检查（133★；工具 MIT，提示词库 CC BY-NC 4.0）
 
 ### 知识库 / 科学 / 其他高信号
+- [persona-loop](wiki/entries/persona-loop.md) — 用真实模型生成数百条回复 + 盲审 reviewer 循环调 AI 角色人设，附真人盲测与封存验收（Eas00000n/persona-loop，143★，MIT）
 - [GEEMu](wiki/entries/geemu-skill.md) — Google Earth Engine / geemap 遥感工作流：先确认 Project ID 并验证环境，内置本地知识库（sadassimov/geemu-skill，63★，MIT）
 - [SciVisAgentSkills](wiki/entries/scivis-agent-skills.md) — ParaView / napari / VMD / TTK 四个科学可视化技能，配套 SciVisAgentBench（KuangshiAi/SciVisAgentSkills，41★，MIT）
 - [非暴力沟通 Skill](wiki/entries/ayi-nonviolent-communication.md) — 把《非暴力沟通》做成「观察—感受—需要—请求」四要素引擎，按意图路由到话术改写 / 倾听 / 调解（ayi-ai/ayi-nonviolent-communication，198★，MIT）

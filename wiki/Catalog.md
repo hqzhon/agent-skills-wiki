@@ -4,6 +4,10 @@ High-signal agent skills mined from X. Sorted by added date (newest first), then
 
 | Skill | Tags | Source | Added |
 | --- | --- | --- | --- |
+| [Mechanical Engineering Skills（CMU Barati Lab：机械工程设计 / 分析 / 制造 33 技能）](entries/mechanical-engineering-skills.md) | engineering, mechanical, cad, cfd, fem, 3d-printing, additive-manufacturing, lattice, gdt, research, cmu, skill-pack | [@Dicknpxl](https://x.com/Dicknpxl/status/2130277630029291712) | 2026-12-09 |
+| [NVIDIA Medical AI Skills（NVIDIA MedTech 官方：医学影像技能目录 + 配套验证器）](entries/nvidia-medical-ai-skills.md) | official, nvidia, medical, medical-imaging, dicom, monai, ct, mri, segmentation, verification, science, skill-pack | [@IntimacyLabX](https://x.com/IntimacyLabX/status/2130285898638197069) | 2026-12-09 |
+| [FEMis（有限元 / CAE 结果可信度把关的 Agent Skill）](entries/femis-skill.md) | engineering, fem, fea, cae, simulation, verification, vv, mesh-convergence, ansys, abaqus, comsol, openfoam, science, skill | [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2130337684409418059) | 2026-12-09 |
+| [Explainer Video（kaomei：纯代码绘制的讲解片 / 3D 发布视频技能）](entries/explainer-video.md) | video, explainer, motion-graphics, 3d, three-js, webgl, faceless-youtube, launch-video, skill | [@AveryRunsAI](https://x.com/AveryRunsAI/status/2130374535106928899) | 2026-12-09 |
 | [Inference Optimization Playbook（本地 MoE 大模型推理提速手册）](entries/inference-optimization-playbook.md) | local-llm, inference, moe, offload, multi-gpu, llama-cpp, vllm, benchmark, performance, skill | [@superalesha](https://x.com/superalesha/status/2130255494497329484) | 2026-12-08 |
 | [AutoHarness（从真实会话自动学出 skill 的 Claude Code 插件）](entries/autoharness.md) | meta-skill, skill-creation, self-learning, memory, claude-code-plugin, harness, skill | [@07008apex](https://x.com/07008apex/status/2130205613162410106) | 2026-12-08 |
 | [Qiaomu 3D（一句话生成水密 3D 模型）](entries/qiaomu-3d.md) | 3d, cad, 3d-printing, modeling, forma, glb, stl, three-js, chinese, skill | [@cutetoxicguy](https://x.com/cutetoxicguy/status/2130195679590912458) | 2026-12-08 |

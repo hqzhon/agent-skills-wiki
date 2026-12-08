@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-692-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-696-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（692 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（696 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -127,6 +127,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 > 以下为 Catalog 中近期高信号 / 官方包摘录。完整列表 → **[Catalog](wiki/Catalog.md)**
 
 ### 官方 / 厂商包
+- [NVIDIA Medical AI Skills（NVIDIA MedTech 官方）](wiki/entries/nvidia-medical-ai-skills.md) — 医学影像技能目录：16 个技能（DICOM 预检 / PHI 审计、CT/MR 分割与生成、胸片与病理推理等）+ 配套验证器和可回放证据包（NVIDIA-Medtech/medical-AI-skills，169★；代码 Apache-2.0，文档 / 技能 CC-BY-4.0；非临床诊断工具）
 - [Langfuse Skills（官方）](wiki/entries/langfuse-skills.md) — 文档优先 + `@langfuse/cli` 做追踪埋点、提示管理、数据集与评测，另含从 LangSmith / Arize 等迁移技能（langfuse/skills，353★，MIT）
 - [ACE-RTL（NVIDIA 官方）](wiki/entries/ace-rtl.md) — 用 Generator / Reflector / Coordinator 和真实 EDA 工具迭代修 RTL；默认走 NVIDIA Inference API，也可自备适配器（NVlabs/ACE-RTL，66★；代码 Apache-2.0，技能/文档 CC-BY-4.0 AND Apache-2.0。仓最近推送停在 2026-09-20）
 - [migrate-post-quantum（Factory 官方）](wiki/entries/migrate-post-quantum.md) — 只读盘点量子脆弱的公钥用法，再对代码/配置开 PR；合并、轮换密钥和改生产必须人工批准（Factory-AI/migrate-post-quantum，本窗可见 0★，MIT）
@@ -438,6 +439,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Jason Zhu GEO/SEO Skills](wiki/entries/jasonzhu-geo-seo-skills.md) — 知识图谱实体缺口、多引擎 AEO 月榜、GSC/GA4 AI 流量与图片剪枝等 10 套 MIT 配方（介绍帖点名 4 套；与 OpenAEO 互补）
 
 ### 视频 / 成片
+- [Explainer Video（kaomei）](wiki/entries/explainer-video.md) — 纯代码（Three.js / WebGL / Canvas）绘制讲解片与 3D 发布视频，100 个模板，本地渲染 1080p，零生成 API 成本（kaomei/explainer-video，122★，MIT；与同作者 Stickman Video Director 不是同一仓）
 - [CINEMA DNA](wiki/entries/cinema-dna.md) — 剧情 / 参考图 → 电影静帧、三联 / 九镜分镜和全中文视频提示词，附离线 HTML 工作台（dacnay816y62-hub/cinema-dna-21x9x3，1,658★，未附许可证）
 - [MyGo Render Skill](wiki/entries/mygo-render-skill.md) — 用 Go 程序 + MyGo render 插件在 GPU 上出视频 / 图片：7 模板 × 4 风格，先拼 contact sheet 检片（egoist/mygo-render-skill，9★，MIT）
 - [喂鱼 AI 剪辑 Skills](wiki/entries/weiyu-vibevideo-skills.md) — 口播 / 直播切片成竖屏：钩子开头、按气口精剪、人后大字或圆窗关系图包装，分阶段闸门防跳步（249★，CC BY-NC-SA，禁止商用）
@@ -552,6 +554,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [h3-fight](wiki/entries/h3-fight.md) — MiniMax H3 打戏/运动提示词库 + 提交前检查（133★；工具 MIT，提示词库 CC BY-NC 4.0）
 
 ### 知识库 / 科学 / 其他高信号
+- [Mechanical Engineering Skills（CMU Barati Lab）](wiki/entries/mechanical-engineering-skills.md) — 33 个机械工程技能：文字 / 草图转 CAD、图纸与 GD&T 审查、CFD/FEA、晶格反求、3D 打印监控、零件选型；19 个来自实验室论文并附复现教程（BaratiLab/mechanical-engineering-skills，321★，MIT）
+- [FEMis](wiki/entries/femis-skill.md) — 有限元 / CAE 结果可信度把关：DIAGNOSTIC / VERIFIED 两状态 + 5 条硬规则（单位密度、平衡收敛、奇异点、GCI、人工判断边界），不驱动求解器（test1card/femis-skill，14★，Apache-2.0；介绍帖 76 收藏）
 - [Qiaomu 3D](wiki/entries/qiaomu-3d.md) — 一句话写成 Forma 参数化脚本，出水密模型、4 视图预览、STL / GLB / STEP 与可旋转 3D 网页，无需 Blender（joeseesun/qiaomu-3d，44★，GPL-3.0）
 - [persona-loop](wiki/entries/persona-loop.md) — 用真实模型生成数百条回复 + 盲审 reviewer 循环调 AI 角色人设，附真人盲测与封存验收（Eas00000n/persona-loop，143★，MIT）
 - [GEEMu](wiki/entries/geemu-skill.md) — Google Earth Engine / geemap 遥感工作流：先确认 Project ID 并验证环境，内置本地知识库（sadassimov/geemu-skill，63★，MIT）

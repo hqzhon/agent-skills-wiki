@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-701-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-705-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（701 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（705 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -160,6 +160,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Safe Agent Skills（Safe 官方）](wiki/entries/safe-agent-skills.md) — 只读 Safe 状态、解码 calldata 并提出交易，不能代签（1★，MIT）
 - [gemini-frontend-design（Google 官方）](wiki/entries/gemini-frontend-design.md) — 按主题定制视觉方向、渲染后自检的前端设计 skill
 - [Gemini Deep Research Skill（Google 官方实验）](wiki/entries/gemini-deep-research.md) — 约 16 行把编程代理变成多路调研员，强调一手来源与引用（google-gemini/demolab，974★，Apache-2.0；介绍帖约 2,000 赞）
+- [nano-banana-parallax（Google Gemini DemoLab）](wiki/entries/nano-banana-parallax.md) — 滚动驱动的 4K 多层 2.5D 视差叙事站：先规划 5–6 屏的远 / 中 / 近分层，用 Nano Banana 3 出透明图层，Playwright 查对比度（正文 ≥ 4.5:1）。同仓另有已收录的 deep-research、frontend-design（google-gemini/demolab，5,935★，Apache-2.0；README 声明不是 Google 官方支持的产品；需 GEMINI_API_KEY）
+- [Anneal Agent Skills（Google）](wiki/entries/anneal.md) — Rust 形式化验证配套 6 个技能：写 Lean 规格、推进证明、边界审计、改动审查与信任边界审查（google/anneal，1,819★，Apache-2.0；alpha，回执会写明已证明 / 假定 / 未成立）
 - [ECMWF Weather Skills（官方）](wiki/entries/ecmwf-weather-skills.md) — 预报 / ERA5 / Destination Earth / MARS 等天气数据技能 + 可选 MCP（23★，Apache-2.0；项目标为 Emerging）
 - [Wallet Theft Detective（GoPlus 官方）](wiki/entries/wallet-theft-detective.md) — 只读排查加密资产被盗可能原因，不读私钥或钱包文件（5★；许可未在 GitHub 明确标出）
 - [Binance Skills Hub（官方）](wiki/entries/binance-skills-hub.md) — 用自然语言查行情、盘口、钱包和链上信号；下单/划转必须另加人工审批（1,233★；根目录未见 LICENSE）
@@ -255,6 +257,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [paper-vinyl（唱片折纸）](wiki/entries/paper-vinyl.md) — 按一首歌的音色和节奏做会展开的黑胶纸剧场，Blender 渲染（70★，MIT）
 - [Ref-to-PPTX](wiki/entries/ref-to-pptx-skill.md) — 先上传视觉参考，再做成 HTML 预览和可编辑 PPTX（328★，MIT）
 - [jinba-consulting-pptx-skill](wiki/entries/jinba-consulting-pptx-skill.md) — 咨询规约 + 机械检查 + 65 型 HTML 零件；现为 PolyForm Noncommercial，商用需授权（1,681★）
+- [hire-your-mck](wiki/entries/hire-your-mck.md) — 前麦肯锡顾问的咨询风幻灯片技能：先确认故事线，行动标题，可编辑 PPTX，另附逐页来源 Excel；没有来源的数字标成待补（brianlee0113/hire-your-mck，516★，MIT；与麦肯锡无关联）
 - [Animation Principles](wiki/entries/animation-principles.md) — 迪士尼 12 原则拆成约 144 个可按技术栈挑选的动效技能（642★，MIT；不要一次全装）
 - [generate-icons](wiki/entries/generate-icons.md) — 先按设计系统出 6–8 个样例，确认后再画完整图标库（173★，MIT）
 - [sepia（去 AI 味写作）](wiki/entries/sepia.md) — 叙事架构层去 AI 味
@@ -469,6 +472,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Moodreel](wiki/entries/moodreel.md) — 先测量参考片的节奏和镜头，再蒸馏成风格包并写成新片（128★，MIT；从观察名单升级）
 - [Content Skills](wiki/entries/contentskills.md) — 脚本、竖屏成片、发布和私信跟进技能包（213★，AGPL-3.0；Blotato 开源包）
 - [OpenGame](wiki/entries/opengame.md) — 从可玩 HTML5 模板改游戏、测试并打包，同组织 OpenMotion 的游戏向产品（2,659★，Apache-2.0）
+- [Game-Anything（港大 HKUDS）](wiki/entries/game-anything.md) — 把想学的主题做成规则真实的浏览器游戏：35 个 harness 技能，学习闭环是选主题 → 做成游戏 → 玩 → 回顾 → 再改（HKUDS/Game-Anything，3,943★，MIT）
 - [Game Autoresearch](wiki/entries/game-autoresearch.md) — 把游戏做成可训练的研究环境：Rust 模拟器、可视化回放、按预算迭代（技能在 gameautoresearch.github.io；本窗介绍帖 80 赞 / 59 收藏）
 - [Reference to Game](wiki/entries/reference-to-game.md) — 从参考图/视频保住风格与配色，再做成可玩的游戏（382★，MIT）
 - [reel-animated-explainer](wiki/entries/reel-animated-explainer.md) — 口播视频做成带逐词字幕和讲解动画的 Reel，不走视频生成模型（5★，MIT）

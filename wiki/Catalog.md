@@ -4,6 +4,10 @@ High-signal agent skills mined from X. Sorted by added date (newest first), then
 
 | Skill | Tags | Source | Added |
 | --- | --- | --- | --- |
+| [Anneal Agent Skills（Google：Rust 形式化验证的规格 / 证明 / 边界审计技能）](entries/anneal.md) | official, google, rust, lean4, formal-verification, specification, proof, audit, skill-pack | [@summer_ikiki_](https://x.com/summer_ikiki_/status/2130553825123787053) | 2026-12-09 |
+| [Game-Anything（港大 HKUDS：把想学的东西做成规则真实的浏览器游戏）](entries/game-anything.md) | games, education, learning, browser-game, harness, skill-pack, hkuds | [@01736518v](https://x.com/01736518v/status/2130572112066908329) | 2026-12-09 |
+| [hire-your-mck（前麦肯锡顾问：咨询风幻灯片 + 逐页来源工作簿）](entries/hire-your-mck.md) | slides, pptx, consulting, storyline, excel, sources, skill | [@_vmlops](https://x.com/_vmlops/status/2130603614351888812) | 2026-12-09 |
+| [nano-banana-parallax（Google Gemini DemoLab：滚动驱动的 4K 多层视差叙事网站）](entries/nano-banana-parallax.md) | official, google, gemini, parallax, frontend, web-design, nano-banana, 4k, playwright, skill | [@MasoNKai720](https://x.com/MasoNKai720/status/2130616751792783563) | 2026-12-09 |
 | [FastAPI Skill（FastAPI 官方：随版本同步的 FastAPI 最佳实践技能）](entries/fastapi-skill.md) | official, fastapi, python, web-api, pydantic, sse, dependencies, backend, skill, library-skills | [@bmegan_](https://x.com/bmegan_/status/2130453119771484457) | 2026-12-09 |
 | [free-model-rotation（免费大模型路由：钉死使用顺位 + 每周小基准 + 按证据轮换）](entries/free-model-rotation.md) | llm-routing, free-models, openrouter, gateway, operations, benchmark, cost-saving, japanese, skill | [@Dejavufs](https://x.com/Dejavufs/status/2130483164422492548) | 2026-12-09 |
 | [户型图设计器 Skill（house-plan-designer：一张户型图 → 可交互的装修设计器网页）](entries/house-plan-designer.md) | design, interior-design, architecture, floor-plan, cad, dxf, 3d, html, chinese, skill | [@CryptoOracle666](https://x.com/CryptoOracle666/status/2130467898103611628) | 2026-12-09 |

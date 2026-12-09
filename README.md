@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-696-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-701-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（696 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（701 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -127,6 +127,9 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 > 以下为 Catalog 中近期高信号 / 官方包摘录。完整列表 → **[Catalog](wiki/Catalog.md)**
 
 ### 官方 / 厂商包
+- [Matlantis Agent Skills（Matlantis 官方）](wiki/entries/matlantis-agent-skills.md) — 原子尺度材料模拟 16 个技能：结构搭建、优化、MD、NEB、吸附、物性分析与高通量流程，基于 PFP + ASE（matlantis/matlantis-agent-skills，22★，Apache-2.0；需 Matlantis 平台）
+- [Microsoft Research Vibe Kit（微软研究院官方）](wiki/entries/microsoft-research-vibe-kit.md) — Aurora 天气、MatterGen 按性质生成晶体、BioEmu / Dayhoff 蛋白质、Promptions 共 5 个科研技能（microsoft/vibe-kit，38★，MIT；仓最近推送停在 2026-05-20）
+- [FastAPI Skill（FastAPI 官方）](wiki/entries/fastapi-skill.md) — 随安装版本同步的 FastAPI 最佳实践技能（依赖注入、SSE、响应模型、OpenAPI 客户端），用 `uvx library-skills` 装（fastapi/fastapi 内 `fastapi/.agents/skills/fastapi/`，MIT）
 - [NVIDIA Medical AI Skills（NVIDIA MedTech 官方）](wiki/entries/nvidia-medical-ai-skills.md) — 医学影像技能目录：16 个技能（DICOM 预检 / PHI 审计、CT/MR 分割与生成、胸片与病理推理等）+ 配套验证器和可回放证据包（NVIDIA-Medtech/medical-AI-skills，169★；代码 Apache-2.0，文档 / 技能 CC-BY-4.0；非临床诊断工具）
 - [Langfuse Skills（官方）](wiki/entries/langfuse-skills.md) — 文档优先 + `@langfuse/cli` 做追踪埋点、提示管理、数据集与评测，另含从 LangSmith / Arize 等迁移技能（langfuse/skills，353★，MIT）
 - [ACE-RTL（NVIDIA 官方）](wiki/entries/ace-rtl.md) — 用 Generator / Reflector / Coordinator 和真实 EDA 工具迭代修 RTL；默认走 NVIDIA Inference API，也可自备适配器（NVlabs/ACE-RTL，66★；代码 Apache-2.0，技能/文档 CC-BY-4.0 AND Apache-2.0。仓最近推送停在 2026-09-20）
@@ -313,10 +316,12 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 ### 工程 / 交付 / Meta
 - [AutoHarness](wiki/entries/autoharness.md) — Claude Code 插件：从真实会话自动蒸馏 SKILL.md，同场景合并、不用就归档，只动自己写的 skill（tigerless-labs/autoharness，约 1.05 万★，MIT）
 - [Inference Optimization Playbook](wiki/entries/inference-optimization-playbook.md) — 本地大 MoE 推理提速：情况卡定位 → 按标签查 148 条实测假设账本（1–4 张 3090，含负面结果）（alesha-pro/inference-optimization-playbook，163★，MIT）
+- [free-model-rotation](wiki/entries/free-model-rotation.md) — 免费大模型路由运维：钉死第 1–3 顺位、禁止网关 auto、每周 3 个小任务基准、连续两周失败才降级、月度调查新免费模型（tadshino/free-model-rotation-skill-for-ai-agents，46★，MIT）
 - [Agent Skills for Context Engineering](wiki/entries/agent-skills-context-engineering.md) — 上下文退化 / 压缩交接 / 多 agent / 记忆 / 评测 / harness 等 20+ 技能，Claude Code 插件市场一键装（muratcankoylan，约 18.5k★，MIT）
 - [wifi-optimizer](wiki/entries/wifi-optimizer.md) — macOS / Windows Wi-Fi 深度排查：只读诊断优先、分段排查、看长尾延迟、最小改动后同口径复测（zemul/wifi-optimizer，138★，MIT）
 - [QA Skills](wiki/entries/qa-skills.md) — 50 个测试与 QA 自动化技能：Playwright / Cypress、API、CI、无障碍、视觉回归，可按名单装（petrkindlmann/qa-skills，327★，MIT）
 - [drawio-skill](wiki/entries/drawio-skill.md) — 把自然语言、代码、IaC 和 API schema 做成可编辑的 `.drawio` 架构图，可增量同步并在 CI 做架构测试（Agents365-ai/drawio-skill，11,152★，MIT；原生导出需 draw.io CLI ≥ 30）
+- [户型图设计器 Skill（house-plan-designer）](wiki/entries/house-plan-designer.md) — 一张户型图或 CAD 图纸还原成单文件 HTML 装修设计器：2D 布置、3D 漫游、家具、水电管线自动排布、报价与 DXF 导出（ZWD11/house-plan-designer，1,106★，MIT）
 - [Architectural Concept Design](wiki/entries/architectural-concept-design.md) — 任务书写成 design.json，引擎校验流线/门扇/面积后再出 DXF/PDF 和 3D 模型（Mhrnqaruni/ai-agent-skill-architectural-concept-design，107★，MIT；仓最近推送停在 2026-11-08，不是施工图）
 - [contributor-magnet](wiki/entries/contributor-magnet.md) — 十个技能给仓库打贡献友好度分数，并补文档、good first issues 和维护机器人（Priyanshu-byte-coder/contributor-magnet，58★，MIT）
 - [agent-scrub](wiki/entries/agent-scrub.md) — 离线扫描并在确认后脱敏本机 coding agent 日志里的密钥（rm-rf-enjoyer163/agent-scrub，0★，MIT；脱敏不能代替轮换密钥）

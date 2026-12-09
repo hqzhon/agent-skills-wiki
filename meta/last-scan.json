@@ -1,12 +1,12 @@
 {
   "timezone": "Asia/Shanghai",
-  "last_scan_at": "2026-12-09T07:46:00+08:00",
-  "last_since_id": "2130448708605206573",
+  "last_scan_at": "2026-12-09T13:50:00+08:00",
+  "last_since_id": "2130540074265878538",
   "machine_mirror": "/Users/apple/code/agent-skills-wiki",
   "queries": [
     "(\"SKILL.md\" OR \"agent skill\" OR \"agent skills\" OR \"claude skill\" OR \"cursor skill\") -is:retweet lang:en",
     "(\"SKILL.md\" OR \"agent skill\" OR 智能体技能 OR agent技能) -is:retweet lang:zh",
     "(\"awesome skills\" OR \"skills library\" OR \"reusable skill\") (agent OR cursor OR claude) -is:retweet"
   ],
-  "last_result": "Window after 2130269632246477186 (12-08 19:57, ~12h). EN 22p / ZH 4p / library 2p, all paged to end; 592 unique ids (all new). 4 accepted: mechanical-engineering-skills (BaratiLab, CMU, 321★), nvidia-medical-ai-skills (NVIDIA-Medtech, 169★), femis-skill (14★, 76 bookmarks), explainer-video (kaomei, 122★). Skipped catalog repeats, listicles, Interoperable Context news, gated video-format skills, install-prompt posts. Watch: law-firm-skills, deterministic-agent-gates, run-planner, opifex-ui-motion, vibelock, scene-vocab-cards, vox-map-explainer, product-hunt-launch-sprint, pqc-migration-skill, smart-buy, unbias."
+  "last_result": "Window after 2130448708605206573 (12-09 07:46, ~6h). EN 6p / ZH 4p / library 2p, all paged to end; 185 unique ids (all new). 5 accepted: house-plan-designer (ZWD11, 1,106★), matlantis-agent-skills (Matlantis official, 22★), microsoft-research-vibe-kit (MSR official, 38★), free-model-rotation (tadshino, 46★), fastapi-skill (FastAPI official, bundled). Skipped catalog repeats (icm-architect flood), listicles, Interoperable Context news, skill-security research, paid scan / promo posts. Watch: vfxskill, google-flow-cli, awesome-game-skill, samfcheng handwriting-font skill (download 404), opencode-skill-creator, Xcode 27.3 built-in skills, ShortsCutAI VoxCPM2, code-tidy."
 }

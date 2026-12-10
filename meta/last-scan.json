@@ -1,12 +1,12 @@
 {
   "timezone": "Asia/Shanghai",
-  "last_scan_at": "2026-12-10T07:52:00+08:00",
-  "last_since_id": "2130812774142115888",
+  "last_scan_at": "2026-12-10T13:50:00+08:00",
+  "last_since_id": "2130902898653712697",
   "machine_mirror": "/Users/apple/code/agent-skills-wiki",
   "queries": [
     "(\"SKILL.md\" OR \"agent skill\" OR \"agent skills\" OR \"claude skill\" OR \"cursor skill\") -is:retweet lang:en",
     "(\"SKILL.md\" OR \"agent skill\" OR 智能体技能 OR agent技能) -is:retweet lang:zh",
     "(\"awesome skills\" OR \"skills library\" OR \"reusable skill\") (agent OR cursor OR claude) -is:retweet"
   ],
-  "last_result": "Window after 2130631490480263554 (12-09 19:51, ~12h). EN 17p / ZH 5p / library 2p, all paged to end; 492 unique ids (all new). 6 accepted: easyeda-agent (1,472★), langcore-live2d-studio (317★, new 12-09), blender-procedural-animation-skill (141★), muse-ugc-skills (60★), code-animation-prompts (1,949★, custom free-share license), pyconformal (43★). Skipped catalog repeats (icm-architect, lieflat-gongwen, free-model-rotation, archify, expo/skills, android/skills, nano-banana-parallax, GenOffice, yomiyasu etc.), listicles / N-repo roundups, skill-security / poisoning commentary, paid Gumroad / funnel skills, CardPress reply-spam. Watch: xibbon/xo (Xogot official Godot CLI + skill, 11★, MIT), egebilge/scenic-footer (illustrated scenic footer/hero, 0★, MIT), ianlyoo/rulemolt (lessons that retire when fixed, 0★, MIT), bigocean221/gmsh-elmer-skill (4★, no LICENSE), qinghonglin/paperdoctor (11 review skills, 69★, last push 2026-07-04), sammollaei/law-firm-skills (2★)."
+  "last_result": "Window after 2130812774142115888 (12-10 07:52, ~6h). EN 10p / ZH 5p / library 2p, all paged to end; 306 unique ids (all new). 6 accepted: reelcue (198★), givemotion (424★), threejs-cinematic-skill (233★), experience-engine-skill (187★), lightpanda-agent-skill (124★, Apache-2.0), muse-active-learning (304★). Updated existing khazix-skills entry with new agent-cast skill. Skipped Acurast wallet-skill reply spam, catalog repeats (muse-video-prompt-skill, langcore-live2d-studio, papercraft, wx-cli, archify, ratchet, unslop, icm-architect, sprite-stacking, ponytail etc.), N-repo Muse roundups, skill-security / TermiX commentary, paid Roblox / Skillry / SkillPay. Watch: slatehq-repo/marketing-skills (296 skills, 10★, MIT; 86 require Slate data, product funnel), justjavac/convert-anything (local format conversion, 14★, MIT), autodesk-platform-services/skills (official APS / AutoCAD skills, 18★, MIT), AryanPatil5/glass-everywhere (0★, MIT), code-soup/mad-skills (PHP/WordPress, 0★, MIT, created 12-10), motouchi6124-ship-it/pose-contact-skill (0★, MIT), ship-to-github (no repo link), humanizer-cn (xxjwxc, repo not found), xibbon/xo (11★, unchanged)."
 }

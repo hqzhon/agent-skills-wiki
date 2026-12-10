@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-711-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-717-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（711 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（717 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -154,6 +154,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [GSAP Skills（官方）](wiki/entries/gsap-skills.md) — 时间线、ScrollTrigger 与已免费的全部插件（greensock/gsap-skills，19,448★，MIT）
 - [Trail of Bits Skills（官方）](wiki/entries/trailofbits-skills.md) — 安全分析与审计的官方 marketplace（trailofbits/skills，8,618★，CC-BY-SA-4.0）
 - [Browserbase Skills（官方）](wiki/entries/browserbase-skills.md) — 云端/本地浏览器自动化、追踪与调研（browserbase/skills，3,761★；根目录未见 LICENSE）
+- [Lightpanda Agent Skill（官方）](wiki/entries/lightpanda-agent-skill.md) — 让 agent 用轻量无头浏览器 Lightpanda 读网页 / 做自动化：MCP、CLI fetch、CDP、WebDriver 与可重放的 PandaScript 怎么选（lightpanda-io/agent-skill，124★，Apache-2.0）
 - [Stripe AI（官方支付与接入技能包）](wiki/entries/stripe-ai.md) — 支付 / 计费 / Connect / Stripe Apps 等 11 个官方技能，旧 toolkit 已弃用（2,101★，MIT）
 - [Sentry Skills（Sentry 官方工程技能包）](wiki/entries/sentry-skills.md) — 约 40 个代码审查 / 提交 / PR / 安全审查技能，不是接入 Sentry 排障包（1,212★，Apache-2.0）
 - [Meta VR Agentic Tools（官方）](wiki/entries/meta-vr-agentic-tools.md) — Quest / Horizon OS 开发技能 + metavr CLI / MCP（255★，Apache-2.0；仓最近推送停在 2026-09-24）
@@ -318,6 +319,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 
 ### 工程 / 交付 / Meta
 - [AutoHarness](wiki/entries/autoharness.md) — Claude Code 插件：从真实会话自动蒸馏 SKILL.md，同场景合并、不用就归档，只动自己写的 skill（tigerless-labs/autoharness，约 1.05 万★，MIT）
+- [Muse 主动学习 Skill](wiki/entries/muse-active-learning.md) — Muse 卡住时先查记忆，没有再按需去官方文档 / GitHub 找方法，经用户确认后使用，满意才记录；同一方法用满 5 次且改进 2 次才提议升级成独立 skill（shuo4476-ship-it/muse-active-learning，304★，MIT）
 - [Inference Optimization Playbook](wiki/entries/inference-optimization-playbook.md) — 本地大 MoE 推理提速：情况卡定位 → 按标签查 148 条实测假设账本（1–4 张 3090，含负面结果）（alesha-pro/inference-optimization-playbook，163★，MIT）
 - [free-model-rotation](wiki/entries/free-model-rotation.md) — 免费大模型路由运维：钉死第 1–3 顺位、禁止网关 auto、每周 3 个小任务基准、连续两周失败才降级、月度调查新免费模型（tadshino/free-model-rotation-skill-for-ai-agents，46★，MIT）
 - [Agent Skills for Context Engineering](wiki/entries/agent-skills-context-engineering.md) — 上下文退化 / 压缩交接 / 多 agent / 记忆 / 评测 / harness 等 20+ 技能，Claude Code 插件市场一键装（muratcankoylan，约 18.5k★，MIT）
@@ -460,6 +462,9 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Muse Video Prompt Skill](wiki/entries/muse-video-prompt-skill.md) — Muse 内置视频的六段提示词、分段拼接和抽帧核对（441★，MIT；部分地区上游仍 403。与 LuoJiangYong 的策划技能不是同一条）
 - [Code Animation Prompts](wiki/entries/code-animation-prompts.md) — 341 种代码动画风格提示词 + 196 张参考静帧 + 检索脚本，封装为 Claude Code / Codex 技能（XiaoyeCodes/code-animation-prompts，1,949★，自定义免费分享约定，禁止付费转售）
 - [Muse UGC Skills](wiki/entries/muse-ugc-skills.md) — 用 Muse 做真人感 AI UGC 视频，7 步带教：台词脚本、定妆母图、分镜、首帧、生成审片、剪辑成片（Frio99/muse-ugc-skills，60★，MIT）
+- [givemotion](wiki/entries/givemotion.md) — HTML + CSS + JS 写动效视频，虚拟时钟逐帧精确渲染；先做静态关键帧当海报判断，再按 brief 逐拍审片出 MP4（givemotion/givemotion，424★，MIT）
+- [ReelCue](wiki/entries/reelcue.md) — 参考视频配乐：按参考片的音乐风格给自己的片子写原创配乐、对点音效并保留对白，本地 Python + FFmpeg（bmz404/ReelCue，198★，MIT；第三方采样另看授权）
+- [Three.js Cinematic Skill](wiki/entries/threejs-cinematic-skill.md) — 一张参考图 → 像电影镜头拍出来的实时 three.js 场景 / 预告片，附 12 镜头示例全源码与逐帧校验（michaelheina/threejs-cinematic-skill-for-agents，233★，MIT；与 Moh4696/cinematic-skill 不是同一项目）
 - [make-the-film](wiki/entries/make-the-film.md) — 一两句话让编码 agent 自写渲染器、在同一时钟上配乐做成短片，不走视频生成模型（247★，Apache-2.0）
 - [hd-gif](wiki/entries/hd-gif.md) — 用 gifski 把录屏/片段做成适合发 X 的高清循环 GIF，自动压进 15 MB/5 MB（2★，MIT）
 - [mp4-to-html-video](wiki/entries/mp4-to-html-video.md) — 把参考动效视频反编译成可逐帧渲染、可改文案的 HTML/Canvas（1★；仓内未见 LICENSE）
@@ -475,6 +480,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Content Skills](wiki/entries/contentskills.md) — 脚本、竖屏成片、发布和私信跟进技能包（213★，AGPL-3.0；Blotato 开源包）
 - [OpenGame](wiki/entries/opengame.md) — 从可玩 HTML5 模板改游戏、测试并打包，同组织 OpenMotion 的游戏向产品（2,659★，Apache-2.0）
 - [Game-Anything（港大 HKUDS）](wiki/entries/game-anything.md) — 把想学的主题做成规则真实的浏览器游戏：35 个 harness 技能，学习闭环是选主题 → 做成游戏 → 玩 → 回顾 → 再改（HKUDS/Game-Anything，3,943★，MIT）
+- [Experience Engine Skill](wiki/entries/experience-engine-skill.md) — 把《体验引擎 / Designing Games》整理成编码 agent 的游戏设计评审手册：10 份手册按问题路由，先做减法与权衡审计（Justin-sky/experience-engine-skill，187★，MIT；非官方授权版本）
 - [Game Autoresearch](wiki/entries/game-autoresearch.md) — 把游戏做成可训练的研究环境：Rust 模拟器、可视化回放、按预算迭代（技能在 gameautoresearch.github.io；本窗介绍帖 80 赞 / 59 收藏）
 - [Reference to Game](wiki/entries/reference-to-game.md) — 从参考图/视频保住风格与配色，再做成可玩的游戏（382★，MIT）
 - [reel-animated-explainer](wiki/entries/reel-animated-explainer.md) — 口播视频做成带逐词字幕和讲解动画的 Reel，不走视频生成模型（5★，MIT）
@@ -620,7 +626,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [last30days-cn](wiki/entries/last30days-skill-cn.md) — 中文平台近 30 天讨论调研，互补 last30days
 - [BLA / Blind LLM Agents](wiki/entries/bla-blind-llm-agents.md) — Counter-REA 加固 skill + MCP/CLI（防御自有产物）
 - [ghidra-rpc](wiki/entries/ghidra-rpc.md) — Cellebrite Labs 出品，agent 驱动 Ghidra 做二进制逆向
-- [khazix-skills（数字生命卡兹克）](wiki/entries/khazix-skills.md) — leader 定目标 / neat-freak 收工对齐 / 横纵分析 (~22k★)
+- [khazix-skills（数字生命卡兹克）](wiki/entries/khazix-skills.md) — leader 定目标 / neat-freak 收工对齐 / 横纵分析 / agent-cast 让本机其他 AI 助手互相派活与审改（~22k★）
 - [ljg-skills（李继刚）](wiki/entries/ljg-skills.md) — 26 个原子思考/写作/铸卡技能（MIT，约 7719★）
 - [书脉（weread-atlas）](wiki/entries/weread-atlas.md) — 微信读书划线 → Obsidian 主题卡片 + 知识环地图
 - [WilmAI](wiki/entries/wilmai.md) — 芬兰学校系统 Wilma：MCP + CLI + 家校晨报 skill

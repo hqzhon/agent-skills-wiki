@@ -1,12 +1,12 @@
 {
   "timezone": "Asia/Shanghai",
-  "last_scan_at": "2026-12-09T19:51:00+08:00",
-  "last_since_id": "2130631490480263554",
+  "last_scan_at": "2026-12-10T07:52:00+08:00",
+  "last_since_id": "2130812774142115888",
   "machine_mirror": "/Users/apple/code/agent-skills-wiki",
   "queries": [
     "(\"SKILL.md\" OR \"agent skill\" OR \"agent skills\" OR \"claude skill\" OR \"cursor skill\") -is:retweet lang:en",
     "(\"SKILL.md\" OR \"agent skill\" OR 智能体技能 OR agent技能) -is:retweet lang:zh",
     "(\"awesome skills\" OR \"skills library\" OR \"reusable skill\") (agent OR cursor OR claude) -is:retweet"
   ],
-  "last_result": "Window after 2130540074265878538 (12-09 13:50, ~6h). EN 8p / ZH 4p / library 2p, all paged to end; 243 unique ids (all new). 4 accepted: nano-banana-parallax (google-gemini/demolab, 5,935★), anneal (Google, 1,819★), hire-your-mck (516★), game-anything (HKUDS, 3,943★). Skipped catalog repeats (icm-architect flood), OpenRouter token-loading commentary, listicles, Interoperable Context news, skill-security / paid scan, paid skill kits. Watch: xToSim (MathWorks), fengge-cad-su, ui-deslop, super-ux-ui-audit, SRGSSR/agent-skills, heizi-shuohua, collet-skills, hey-hi-hello, pr-device-verify, A Smart Bear skills."
+  "last_result": "Window after 2130631490480263554 (12-09 19:51, ~12h). EN 17p / ZH 5p / library 2p, all paged to end; 492 unique ids (all new). 6 accepted: easyeda-agent (1,472★), langcore-live2d-studio (317★, new 12-09), blender-procedural-animation-skill (141★), muse-ugc-skills (60★), code-animation-prompts (1,949★, custom free-share license), pyconformal (43★). Skipped catalog repeats (icm-architect, lieflat-gongwen, free-model-rotation, archify, expo/skills, android/skills, nano-banana-parallax, GenOffice, yomiyasu etc.), listicles / N-repo roundups, skill-security / poisoning commentary, paid Gumroad / funnel skills, CardPress reply-spam. Watch: xibbon/xo (Xogot official Godot CLI + skill, 11★, MIT), egebilge/scenic-footer (illustrated scenic footer/hero, 0★, MIT), ianlyoo/rulemolt (lessons that retire when fixed, 0★, MIT), bigocean221/gmsh-elmer-skill (4★, no LICENSE), qinghonglin/paperdoctor (11 review skills, 69★, last push 2026-07-04), sammollaei/law-firm-skills (2★)."
 }

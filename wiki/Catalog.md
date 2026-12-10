@@ -4,6 +4,12 @@ High-signal agent skills mined from X. Sorted by added date (newest first), then
 
 | Skill | Tags | Source | Added |
 | --- | --- | --- | --- |
+| [Blender Procedural Animation Skill（全程 Python 驱动 Blender 的 3D 短片制作技能组，10 个技能）](entries/blender-procedural-animation-skill.md) | blender, 3d, animation, film, directing, rigging, lookdev, quality-review, hermes, skill-pack | [@ainotesus](https://x.com/ainotesus/status/2130769314961646036) | 2026-12-10 |
+| [Code Animation Prompts（341 种代码动画风格提示词 + 196 张参考静帧，封装为 Agent Skill）](entries/code-animation-prompts.md) | animation, code-animation, html, style-library, prompts, video, chinese, skill | [@Sunshin404](https://x.com/Sunshin404/status/2130805339507560943) | 2026-12-10 |
+| [easyeda-agent（嘉立创 EDA 专业版：数据手册建库 / 原理图 / PCB 布局布线 / 检查导出）](entries/easyeda-agent.md) | eda, pcb, schematic, easyeda, jlc, electronics, hardware, cli, mcp, chinese, skill | [@hsianghui](https://x.com/hsianghui/status/2130682524406047087) | 2026-12-10 |
+| [LangCore Live2D Studio（一张角色设定图 → 47 层零 SDK 网页 Live2D 虚拟形象）](entries/langcore-live2d-studio.md) | live2d, avatar, vtuber, 2.5d, webgl2, nano-banana, face-tracking, physics, cloudflare, skill | [@Alacritic_Super](https://x.com/Alacritic_Super/status/2130659495949062631) | 2026-12-10 |
+| [Muse UGC Skills（用 Muse 做真人感 AI UGC 视频：脚本 → 定妆 → 分镜 → 生成 → 成片，7 步）](entries/muse-ugc-skills.md) | ugc, video, muse, nano-banana, script, storyboard, review, chinese, skill-pack | [@textboxoperator](https://x.com/textboxoperator/status/2130664882936648016) | 2026-12-10 |
+| [pyconformal Agent Skill（共形预测：按数据形态和保证选对方法，防止校准泄漏）](entries/pyconformal.md) | conformal-prediction, statistics, forecasting, uncertainty, time-series, python, science, skill | [@predict_addict](https://x.com/predict_addict/status/2130643650287710525) | 2026-12-10 |
 | [Anneal Agent Skills（Google：Rust 形式化验证的规格 / 证明 / 边界审计技能）](entries/anneal.md) | official, google, rust, lean4, formal-verification, specification, proof, audit, skill-pack | [@summer_ikiki_](https://x.com/summer_ikiki_/status/2130553825123787053) | 2026-12-09 |
 | [Game-Anything（港大 HKUDS：把想学的东西做成规则真实的浏览器游戏）](entries/game-anything.md) | games, education, learning, browser-game, harness, skill-pack, hkuds | [@01736518v](https://x.com/01736518v/status/2130572112066908329) | 2026-12-09 |
 | [hire-your-mck（前麦肯锡顾问：咨询风幻灯片 + 逐页来源工作簿）](entries/hire-your-mck.md) | slides, pptx, consulting, storyline, excel, sources, skill | [@_vmlops](https://x.com/_vmlops/status/2130603614351888812) | 2026-12-09 |

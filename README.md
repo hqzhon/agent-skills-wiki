@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-705-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-711-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（705 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（711 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -458,6 +458,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [velvet-cast](wiki/entries/velvet-cast.md) — 1 MB 无头 Rust 引擎，把录屏加成带弹簧变焦的 60 fps 演示片（rm-rf-enjoyer163/velvet-cast，2★，MIT；需 ffmpeg）
 - [Cook](wiki/entries/cook.md) — 对照参考图/视频长时间迭代 3D 世界、代码渲染短片或界面，直到过你设的门槛；最终渲染需批准（Leonxlnx/cook，1,034★，MIT；仓最近推送停在 2026-10-31。与 Taste Skill、earshot 同一作者）
 - [Muse Video Prompt Skill](wiki/entries/muse-video-prompt-skill.md) — Muse 内置视频的六段提示词、分段拼接和抽帧核对（441★，MIT；部分地区上游仍 403。与 LuoJiangYong 的策划技能不是同一条）
+- [Code Animation Prompts](wiki/entries/code-animation-prompts.md) — 341 种代码动画风格提示词 + 196 张参考静帧 + 检索脚本，封装为 Claude Code / Codex 技能（XiaoyeCodes/code-animation-prompts，1,949★，自定义免费分享约定，禁止付费转售）
+- [Muse UGC Skills](wiki/entries/muse-ugc-skills.md) — 用 Muse 做真人感 AI UGC 视频，7 步带教：台词脚本、定妆母图、分镜、首帧、生成审片、剪辑成片（Frio99/muse-ugc-skills，60★，MIT）
 - [make-the-film](wiki/entries/make-the-film.md) — 一两句话让编码 agent 自写渲染器、在同一时钟上配乐做成短片，不走视频生成模型（247★，Apache-2.0）
 - [hd-gif](wiki/entries/hd-gif.md) — 用 gifski 把录屏/片段做成适合发 X 的高清循环 GIF，自动压进 15 MB/5 MB（2★，MIT）
 - [mp4-to-html-video](wiki/entries/mp4-to-html-video.md) — 把参考动效视频反编译成可逐帧渲染、可改文案的 HTML/Canvas（1★；仓内未见 LICENSE）
@@ -520,6 +522,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [dream-loop](wiki/entries/dream-loop.md) — 先梦目标截图，再由 critic 对照实机画面迭代高保真 3D/游戏画面
 - [Open 3D Skills](wiki/entries/open-3d-skills.md) — three.js 场景 / 滚动影片 / 爆炸图 / 60fps 录制 8 件套
 - [Blender Agent Skills](wiki/entries/blender-skills.md) — 28 个 Blender 5.2+/5.3 全流程技能（建模到导出/质检，1,246★）
+- [LangCore Live2D Studio](wiki/entries/langcore-live2d-studio.md) — 一张角色设定图用 Nano Banana 3 拆成 47 层，做成零 SDK 的网页 Live2D 虚拟形象，本地 ARKit 52 面捕，6 阶段技能（Misakago/langcore-live2d-studio，317★，MIT；2026-12-09 新发布）
+- [Blender Procedural Animation Skill](wiki/entries/blender-procedural-animation-skill.md) — 全程 Python 后台驱动 Blender 的 3D 短片制作：主控 + 建模 / 绑定 / 表演 / 调度 / 灯光 / 审片 / 交付 10 个技能（remi-kailli/blender-procedural-animation-skill，141★，MIT）
 - [design:os 3D Blender](wiki/entries/design-os-3d-blender.md) — 本机 Blender 5.2 出机械件并做 3D 打印质检，MCP + 技能（jangtrinh/design-os-3d-blender，126★，PolyForm Shield 1.0.0，含非竞争条款）
 - [creator-generalist](wiki/entries/creator-generalist.md) — 2D/3D/小游戏社媒成片技能包：先提问和廉价预览再渲染（310★，MIT；与 Blender Agent Skills、Open 3D Skills 互补）
 - [image-to-sculpt](wiki/entries/image-to-sculpt.md) — 一张图 → 可对图度量的 Blender 雕刻技能
@@ -571,6 +575,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [SciVisAgentSkills](wiki/entries/scivis-agent-skills.md) — ParaView / napari / VMD / TTK 四个科学可视化技能，配套 SciVisAgentBench（KuangshiAi/SciVisAgentSkills，41★，MIT）
 - [非暴力沟通 Skill](wiki/entries/ayi-nonviolent-communication.md) — 把《非暴力沟通》做成「观察—感受—需要—请求」四要素引擎，按意图路由到话术改写 / 倾听 / 调解（ayi-ai/ayi-nonviolent-communication，198★，MIT）
 - [kicad-happy](wiki/entries/kicad-happy.md) — KiCad 原理图 / PCB 审查：电源树、EMC 预检、SPICE、选型与制板准备，11 个技能（aklofas/kicad-happy，1.9k★，MIT）
+- [pyconformal Agent Skill](wiki/entries/pyconformal.md) — 共形预测方法路由：按数据形态和覆盖要求选方法，护栏防止校准泄漏等破坏保证的错误（valeman/pyconformal，43★，MIT）
+- [easyeda-agent](wiki/entries/easyeda-agent.md) — 嘉立创 EDA 专业版的 AI 自动化：数据手册建库、原理图、PCB 布局布线、DRC 与制造导出，CLI / Agent Skill / stdio MCP（zhoushoujianwork/easyeda-agent，1,472★，MIT；密集板布线需外部 Freerouting）
 - [meta-analysis-skill](wiki/entries/meta-analysis-skill.md) — 系统综述与 Meta 分析：统计由 R 算红灯，七道人工签字闸门真阻断（15★）
 - [sci-writing-geors](wiki/entries/sci-writing-geors.md) — 地理 / 遥感 SCI 写作四件套：论文、综述 / Meta、审稿回复、个人风格档案（65★）
 - [HiLCoder](wiki/entries/hilcoder.md) — 电力电子拓扑生成并验证 FPGA 实时 HiL 求解器，ECCE 2026 论文配套（14★，非商业）

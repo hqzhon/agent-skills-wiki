@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-821-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-835-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（821 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（835 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -127,6 +127,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 > 以下为 Catalog 中近期高信号 / 官方包摘录。完整列表 → **[Catalog](wiki/Catalog.md)**
 
 ### 官方 / 厂商包
+- [Neo4j Agent Skills（Neo4j 官方）](wiki/entries/neo4j-agent-skills.md) — Cypher、查询调优、图建模、GraphRAG、GDS、各语言驱动与 Aura 等 33 个技能（neo4j/agent-skills，132★，MIT）
+- [TotalSegmentator Skill（官方）](wiki/entries/totalsegmentator-skill.md) — CT / MR 解剖与病灶分割、模态与期相判断、定量测量，配套 MCP（wasserth/TotalSegmentator，3,251★，Apache-2.0）
 - [Autodesk APS Skills（Autodesk 官方）](wiki/entries/autodesk-aps-skills.md) — AutoCAD / Civil 3D / Plant 3D 插件开发 acad-dotnet 等 APS 技能
 - [code-proof（Meta 开源）](wiki/entries/code-proof.md) — 用 Lean 4 在真实代码中找 Bug，并在 C 上证明其不存在（facebookresearch/code-proof，8★，Apache-2.0 附模型训练限制）
 - [ACE Music V1 Flash](wiki/entries/acemusic.md) — 本地生成最长 10 分钟的整首歌、翻唱与歌曲库管理，附 acemusic Agent Skill（ACE-Music/ACE-Music-V1-Flash，2,410★，代码 Apache-2.0）
@@ -253,6 +255,9 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [郑希观点库（zhengxi-views）](wiki/entries/zhengxi-views.md) — 可溯源检索易方达基金经理郑希的公开观点、方法与持仓，并可按该框架对比基金（1,778★；代码 MIT，仅供研究学习，非投资建议）
 
 ### 设计 / UI / 品味
+- [gridlines](wiki/entries/gridlines.md) — 沿界面画参考线，找出没对齐的元素并修 padding，附测量脚本与截图报告（pritamux/gridlines，288★，MIT）
+- [Accessibility Agents](wiki/entries/accessibility-agents.md) — WCAG 2.2 AA 无障碍审查技能集，带编辑门禁与扫描器（Community-Access/accessibility-agents，476★，MIT）
+- [anime-character-studio](wiki/entries/anime-character-studio.md) — 从角色原画或旋转视频，在 Blender 里做可编辑、可绑定的动漫风 3D 角色（32★，未声明许可证）
 - [blender-anything](wiki/entries/blender-anything.md) — 手机拍一段真实场景 → 在 Blender 里按真实尺寸重建，相机路径与光照对齐原片，并标注实测 / 估计 / 猜测（TiElixir/blender-anything，314★，MIT）
 - [God's Eye in Design](wiki/entries/gods-eye-in-design.md) — 按 revenue、rhythm、rigor 三轮审查、打分并改进已有界面，保留原有风格（carlosphyll/gods-eye-in-design，3★，MIT）
 - [Anyone3D](wiki/entries/anyone3d.md) — 一张人像照片 → GPT Image 表情设定图 → Blender 可编辑表情的 3D 头（CharlieDreemur/Anyone3D，213★，MIT）
@@ -342,6 +347,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [tufte-data-viz](wiki/entries/tufte-data-viz.md) — 22 条 Tufte + 屏幕规则，让 agent 出的图去掉网格线和图例、标题直接说结论（252★，MIT）
 
 ### 工程 / 交付 / Meta
+- [Skill Seekers](wiki/entries/skill-seekers.md) — 把文档站、GitHub 仓库和 PDF 整理成以 SKILL.md 为入口的可复用技能，自动检测多来源冲突（15,523★，MIT）
+- [text-to-cad](wiki/entries/text-to-cad.md) — AI 设计实体产品：CAD 零件与装配、工程图、FEA、3D 打印与 KiCad PCB，共 9 个技能（28,943★，MIT）
 - [muse-skill-fusion / 百炼](wiki/entries/muse-skill-fusion.md) — 技能与工具的合并升级门：隔离对照、机器门验证严格更好才替换，否则回滚（Jonnyhlkw/muse-skill-fusion，16★，MIT）
 - [Skill Vetting Kit](wiki/entries/skill-vetting-kit.md) — 安装第三方技能前的人工审查方法与清单，建议用 tarball 而非 git clone（dcgu2004/skill-vetting-kit，MIT）
 - [Prompt and Agent Engineering](wiki/entries/prompt-and-agent-engineering.md) — 免费多语种教材 + 16 个编码 agent 工程技能，test-audit 检查测试能否抓住缺陷（O2eg/prompt-and-agent-engineering，864★，Apache-2.0）
@@ -465,6 +472,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [repo-doctor](wiki/entries/repo-doctor.md) — 审计仓库并只修能证明的问题，跑项目自己的测试/构建复验，默认交分支 + PR（MIT）
 
 ### 营销 / 增长
+- [x-hook-architect](wiki/entries/x-hook-architect.md) — 诊断 X 草稿最合适的格式，并打磨开头一两行钩子，附 233 条钩子研究库（1★）
 - [YouTube Research Skills（TubeLab）](wiki/entries/youtube-research-skills.md) — 18 个 YouTube 选题、频道拆解、标题封面与变现研究技能，依赖 TubeLab MCP 数据（TubeLabHQ/youtube-research-skills，1,527★，MIT）
 - [Sophon](wiki/entries/sophon.md) — 给一个产品 URL，按定位、增长、商业化、体验、技术五维出逐条带证据的拆解报告（ai798-Lab/sophon，2★，MIT）
 - [Dark Social Attribution](wiki/entries/dark-social-attribution.md) — 用内容事件和流量时间序列还原 UTM 漏掉的社交流量、品牌搜索提升与转化滞后，标准库脚本（sarwarner/dark-social-attribution，172★，公有领域）
@@ -490,6 +498,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Jason Zhu GEO/SEO Skills](wiki/entries/jasonzhu-geo-seo-skills.md) — 知识图谱实体缺口、多引擎 AEO 月榜、GSC/GA4 AI 流量与图片剪枝等 10 套 MIT 配方（介绍帖点名 4 套；与 OpenAEO 互补）
 
 ### 视频 / 成片
+- [Viral Shorts Kit（Flowith）](wiki/entries/viral-shorts-kit.md) — 5 种不露脸 Shorts 格式的 agent 技能、提示词与渲染代码（11★）
+- [muse-video-replica](wiki/entries/muse-video-replica.md) — 先用 ffprobe / ffmpeg 量数、网格读构图，再把参考短视频拆成 Muse Video 复刻提示词包（9★，MIT）
 - [native-subtitle-quote-image](wiki/entries/native-subtitle-quote-image.md) — 视频 → 台词定位、精确取帧、拼成 3:4 字幕金句长图并逐张质检，原生字幕与脚本字幕两种模式分开（chengyi-ai/native-subtitle-quote-image，3,052★，MIT）
 - [Popost](wiki/entries/popost.md) — 贴一个社媒链接，沿用爆款视频或图文的风格、钩子和节奏换成自己的内容，产出可编辑工程（PopostAI/popost，3,007★）
 - [reav](wiki/entries/reav.md) — 带时间码证据拆解任意视频的 hook、节奏、剪辑、运镜与声音，并写出复刻配方（kunchenguid/reav，298★，MIT）
@@ -633,6 +643,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [h3-fight](wiki/entries/h3-fight.md) — MiniMax H3 打戏/运动提示词库 + 提交前检查（133★；工具 MIT，提示词库 CC BY-NC 4.0）
 
 ### 知识库 / 科学 / 其他高信号
+- [qgis-agent](wiki/entries/qgis-agent.md) — 用 PyQGIS 做 GIS 与遥感分析：先规划、用 QGIS 自带工具、逐项核对结果（50★，MIT）
 - [kicad-pcb-workflow](wiki/entries/kicad-pcb-workflow.md) — 用 agent + KiCad MCP 从规格做到 Gerber 的 8 个 PCB 技能，含验证门与 72 个真实踩坑（hminhphi/kicad-pcb-workflow，47★，MIT）
 - [神灯 · 东方心理学](wiki/entries/shendeng.md) — 结构化的东方心理学方法，用于情绪疏导、关系分析与用户 / 文案洞察（txga01Lwz/shendeng，221★，CC BY-NC 4.0）
 - [Co-op Anything](wiki/entries/coop-anything.md) — 让编码 agent 给单机游戏加联机 / 分屏合作，附 MCP server 与 27 个技能（cranebeaker/coop-anything，2,332★，MIT）

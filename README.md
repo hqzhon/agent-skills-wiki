@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-835-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-848-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（835 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（848 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -127,6 +127,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 > 以下为 Catalog 中近期高信号 / 官方包摘录。完整列表 → **[Catalog](wiki/Catalog.md)**
 
 ### 官方 / 厂商包
+- [ANSYS PyMAPDL pymapdl-cli](wiki/entries/pymapdl-cli.md) — ANSYS 官方有限元求解器 CLI 技能，支持 APDL 转 Python 与批量仿真编排（ansys/pymapdl）
 - [Neo4j Agent Skills（Neo4j 官方）](wiki/entries/neo4j-agent-skills.md) — Cypher、查询调优、图建模、GraphRAG、GDS、各语言驱动与 Aura 等 33 个技能（neo4j/agent-skills，132★，MIT）
 - [TotalSegmentator Skill（官方）](wiki/entries/totalsegmentator-skill.md) — CT / MR 解剖与病灶分割、模态与期相判断、定量测量，配套 MCP（wasserth/TotalSegmentator，3,251★，Apache-2.0）
 - [Autodesk APS Skills（Autodesk 官方）](wiki/entries/autodesk-aps-skills.md) — AutoCAD / Civil 3D / Plant 3D 插件开发 acad-dotnet 等 APS 技能
@@ -347,6 +348,9 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [tufte-data-viz](wiki/entries/tufte-data-viz.md) — 22 条 Tufte + 屏幕规则，让 agent 出的图去掉网格线和图例、标题直接说结论（252★，MIT）
 
 ### 工程 / 交付 / Meta
+- [FPGA-Agent](wiki/entries/fpga-agent.md) — 10 个 AMD Vivado/Vitis FPGA 工程技能（HLS/RTL 验证/约束/时序收敛）+ Agentic-DSE 多智能体搜索（Shinei-Nouzen-Arch/FPGA-Agent）
+- [Thulite OSS Agent Skills](wiki/entries/thulite-skills.md) — 6 个零依赖 Rust 安全与验证工具技能，覆盖 MCP 代理审计、权限漂移、常量时间与 GHA 追踪（thulite-ai/skills）
+- [xqcstack](wiki/entries/xqcstack.md) — 7 个多 Agent 并行编排、盲测 PK 与试玩评审技能（lucifertrj/xqcstack）
 - [Skill Seekers](wiki/entries/skill-seekers.md) — 把文档站、GitHub 仓库和 PDF 整理成以 SKILL.md 为入口的可复用技能，自动检测多来源冲突（15,523★，MIT）
 - [text-to-cad](wiki/entries/text-to-cad.md) — AI 设计实体产品：CAD 零件与装配、工程图、FEA、3D 打印与 KiCad PCB，共 9 个技能（28,943★，MIT）
 - [muse-skill-fusion / 百炼](wiki/entries/muse-skill-fusion.md) — 技能与工具的合并升级门：隔离对照、机器门验证严格更好才替换，否则回滚（Jonnyhlkw/muse-skill-fusion，16★，MIT）
@@ -472,6 +476,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [repo-doctor](wiki/entries/repo-doctor.md) — 审计仓库并只修能证明的问题，跑项目自己的测试/构建复验，默认交分支 + PR（MIT）
 
 ### 营销 / 增长
+- [Free Claude Code Skills for Ecom Ads](wiki/entries/free-claude-code-skills-ecom-ads.md) — 8 个 DTC 电商广告创意技能：竞品脚本改写、逐帧拆解、UGC 脚本与 Meta 周复盘（mikefutia/free-claude-code-skills）
+- [Cut the Slop](wiki/entries/cut-the-slop.md) — 50 条规则去 AI 腔写作与润色技能，保留事实与作者原声（csehammad/cut-the-slop）
 - [x-hook-architect](wiki/entries/x-hook-architect.md) — 诊断 X 草稿最合适的格式，并打磨开头一两行钩子，附 233 条钩子研究库（1★）
 - [YouTube Research Skills（TubeLab）](wiki/entries/youtube-research-skills.md) — 18 个 YouTube 选题、频道拆解、标题封面与变现研究技能，依赖 TubeLab MCP 数据（TubeLabHQ/youtube-research-skills，1,527★，MIT）
 - [Sophon](wiki/entries/sophon.md) — 给一个产品 URL，按定位、增长、商业化、体验、技术五维出逐条带证据的拆解报告（ai798-Lab/sophon，2★，MIT）
@@ -498,6 +504,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Jason Zhu GEO/SEO Skills](wiki/entries/jasonzhu-geo-seo-skills.md) — 知识图谱实体缺口、多引擎 AEO 月榜、GSC/GA4 AI 流量与图片剪枝等 10 套 MIT 配方（介绍帖点名 4 套；与 OpenAEO 互补）
 
 ### 视频 / 成片
+- [cartoon-shorts-kit](wiki/entries/cartoon-shorts-kit.md) — Three.js + Remotion 竖屏 2D 纸片×3D 绘景动画短片套件，带自动 PASS/FAIL 质检器（WinkLore/cartoon-shorts-kit，MIT）
+- [UE-VFX-Skill](wiki/entries/ue-vfx-skill.md) — UE5 Niagara 特效制作技能集：参考视频复刻、原画转动作规格与母材质参数索引（DaxingVFX/UE-VFX-Skill，MIT）
 - [Viral Shorts Kit（Flowith）](wiki/entries/viral-shorts-kit.md) — 5 种不露脸 Shorts 格式的 agent 技能、提示词与渲染代码（11★）
 - [muse-video-replica](wiki/entries/muse-video-replica.md) — 先用 ffprobe / ffmpeg 量数、网格读构图，再把参考短视频拆成 Muse Video 复刻提示词包（9★，MIT）
 - [native-subtitle-quote-image](wiki/entries/native-subtitle-quote-image.md) — 视频 → 台词定位、精确取帧、拼成 3:4 字幕金句长图并逐张质检，原生字幕与脚本字幕两种模式分开（chengyi-ai/native-subtitle-quote-image，3,052★，MIT）
@@ -643,6 +651,10 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [h3-fight](wiki/entries/h3-fight.md) — MiniMax H3 打戏/运动提示词库 + 提交前检查（133★；工具 MIT，提示词库 CC BY-NC 4.0）
 
 ### 知识库 / 科学 / 其他高信号
+- [Supervisor-Skills](wiki/entries/supervisor-skills.md) — HKUSTDial 博导科研经验技能集：Idea 评估、Intro 起草、证据门控论文写作与润色（HKUSTDial/Supervisor-Skills）
+- [Aero Agent Skills](wiki/entries/aero-agent-skills.md) — 航空航天工程知识层：3,200 个标准映射技能，覆盖 ECSS / DO-178C / NASA，支持 npx skills / MCP / JetBrains（ashfordeOU/aero-agent-skills，Apache-2.0）
+- [Stock Analysis Skill](wiki/entries/stock-analysis-skill.md) — 个股投研五步逆向验证技能：财务排雷、市值倒推、反证清单与关键因子红黄绿灯跟踪（tigersking520/stock-analysis-skill）
+- [WhatsApp Skill for Claude](wiki/entries/whatsapp-mac-skill.md) — 只读读取 Mac 本地 WhatsApp 会话数据的 Claude 技能，免扫码、免 API、单会话不落盘（kaitila/whatsapp-skill）
 - [qgis-agent](wiki/entries/qgis-agent.md) — 用 PyQGIS 做 GIS 与遥感分析：先规划、用 QGIS 自带工具、逐项核对结果（50★，MIT）
 - [kicad-pcb-workflow](wiki/entries/kicad-pcb-workflow.md) — 用 agent + KiCad MCP 从规格做到 Gerber 的 8 个 PCB 技能，含验证门与 72 个真实踩坑（hminhphi/kicad-pcb-workflow，47★，MIT）
 - [神灯 · 东方心理学](wiki/entries/shendeng.md) — 结构化的东方心理学方法，用于情绪疏导、关系分析与用户 / 文案洞察（txga01Lwz/shendeng，221★，CC BY-NC 4.0）

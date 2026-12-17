@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-808-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-821-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（808 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（821 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -253,6 +253,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [郑希观点库（zhengxi-views）](wiki/entries/zhengxi-views.md) — 可溯源检索易方达基金经理郑希的公开观点、方法与持仓，并可按该框架对比基金（1,778★；代码 MIT，仅供研究学习，非投资建议）
 
 ### 设计 / UI / 品味
+- [blender-anything](wiki/entries/blender-anything.md) — 手机拍一段真实场景 → 在 Blender 里按真实尺寸重建，相机路径与光照对齐原片，并标注实测 / 估计 / 猜测（TiElixir/blender-anything，314★，MIT）
+- [God's Eye in Design](wiki/entries/gods-eye-in-design.md) — 按 revenue、rhythm、rigor 三轮审查、打分并改进已有界面，保留原有风格（carlosphyll/gods-eye-in-design，3★，MIT）
 - [Anyone3D](wiki/entries/anyone3d.md) — 一张人像照片 → GPT Image 表情设定图 → Blender 可编辑表情的 3D 头（CharlieDreemur/Anyone3D，213★，MIT）
 - [be-creative](wiki/entries/be-creative.md) — 先发散出正交概念、禁用 AI 默认套路，再过可用性与移动端质检，避免「精致但无惊喜」（prayushkale/be-creative，0★，MIT）
 - [Sprite Style Transfer](wiki/entries/sprite-style-transfer.md) — 零训练把立绘迁移到现有游戏角色表画风，并拆出 Spine / Live2D 透明部件（hunmer/sprite-style-transfer，56★）
@@ -340,6 +342,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [tufte-data-viz](wiki/entries/tufte-data-viz.md) — 22 条 Tufte + 屏幕规则，让 agent 出的图去掉网格线和图例、标题直接说结论（252★，MIT）
 
 ### 工程 / 交付 / Meta
+- [muse-skill-fusion / 百炼](wiki/entries/muse-skill-fusion.md) — 技能与工具的合并升级门：隔离对照、机器门验证严格更好才替换，否则回滚（Jonnyhlkw/muse-skill-fusion，16★，MIT）
 - [Skill Vetting Kit](wiki/entries/skill-vetting-kit.md) — 安装第三方技能前的人工审查方法与清单，建议用 tarball 而非 git clone（dcgu2004/skill-vetting-kit，MIT）
 - [Prompt and Agent Engineering](wiki/entries/prompt-and-agent-engineering.md) — 免费多语种教材 + 16 个编码 agent 工程技能，test-audit 检查测试能否抓住缺陷（O2eg/prompt-and-agent-engineering，864★，Apache-2.0）
 - [cnp-review](wiki/entries/cnp-review.md) — 13 个只读审查技能：合并前找 bug / 安全漏洞 / 弱测试，每条给触发输入（MIT）
@@ -487,6 +490,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Jason Zhu GEO/SEO Skills](wiki/entries/jasonzhu-geo-seo-skills.md) — 知识图谱实体缺口、多引擎 AEO 月榜、GSC/GA4 AI 流量与图片剪枝等 10 套 MIT 配方（介绍帖点名 4 套；与 OpenAEO 互补）
 
 ### 视频 / 成片
+- [native-subtitle-quote-image](wiki/entries/native-subtitle-quote-image.md) — 视频 → 台词定位、精确取帧、拼成 3:4 字幕金句长图并逐张质检，原生字幕与脚本字幕两种模式分开（chengyi-ai/native-subtitle-quote-image，3,052★，MIT）
+- [Popost](wiki/entries/popost.md) — 贴一个社媒链接，沿用爆款视频或图文的风格、钩子和节奏换成自己的内容，产出可编辑工程（PopostAI/popost，3,007★）
 - [reav](wiki/entries/reav.md) — 带时间码证据拆解任意视频的 hook、节奏、剪辑、运镜与声音，并写出复刻配方（kunchenguid/reav，298★，MIT）
 - [motionforge](wiki/entries/motionforge.md) — 编码 agent 写稿、对齐配音、搭 2D/3D 场景并渲染自检的动态设计视频技能包（aykutucesai/motionforge，310★，MIT）
 - [banana3-25d-parallax](wiki/entries/banana3-25d-parallax.md) — 一张平面图 → Nano Banana 3 原生 RGBA 拆层 → 60fps 2.5D 视差短视频（maobao-ai/banana3-25d-parallax，约 1.2k★，MIT）
@@ -628,6 +633,8 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [h3-fight](wiki/entries/h3-fight.md) — MiniMax H3 打戏/运动提示词库 + 提交前检查（133★；工具 MIT，提示词库 CC BY-NC 4.0）
 
 ### 知识库 / 科学 / 其他高信号
+- [kicad-pcb-workflow](wiki/entries/kicad-pcb-workflow.md) — 用 agent + KiCad MCP 从规格做到 Gerber 的 8 个 PCB 技能，含验证门与 72 个真实踩坑（hminhphi/kicad-pcb-workflow，47★，MIT）
+- [神灯 · 东方心理学](wiki/entries/shendeng.md) — 结构化的东方心理学方法，用于情绪疏导、关系分析与用户 / 文案洞察（txga01Lwz/shendeng，221★，CC BY-NC 4.0）
 - [Co-op Anything](wiki/entries/coop-anything.md) — 让编码 agent 给单机游戏加联机 / 分屏合作，附 MCP server 与 27 个技能（cranebeaker/coop-anything，2,332★，MIT）
 - [Chubby Skills](wiki/entries/chubby-skills.md) — 14 个技能把抖音 / B站 / 小红书 / 公众号等内容采集进本地 Markdown 知识库，带来源可回查（chubbyguan/chubbyskills，1,385★，MIT）
 - [SWAT+ Builder](wiki/entries/swatplus-builder.md) — 一个 USGS 测站 ID → 搭建、运行并率定 SWAT+ 水文模型，附可声明结论的机器可读记录（AI-Hydro/swatplus-builder，5★，MIT）

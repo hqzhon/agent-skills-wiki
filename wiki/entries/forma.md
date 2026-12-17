@@ -23,3 +23,6 @@
 
 ## Why it made the cut
 第一方发布、互动很高，公开 MIT 仓库里有完整 `SKILL.md` 和 MCP/CLI。这是可加载的 3D 建模技能，不是只演示的引擎截图。
+
+## 更新记录
+- 2026-12-10 19:53 扫描：GitHub 上 `wrong-nebula/forma` 已重定向到 [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)（项目改名为 Sculta），许可证由 MIT 改为 **GPL-3.0**，仓库现 16,633★，最新 release v0.4.6（2026-12-07）。根目录 `SKILL.md` 的 name 为 `sculta`，声明式语言改称 `Sculta-Pipe`；MCP 为 `sculta-mcp` 或 `npx -y -p sculta-3d sculta-mcp`，CLI 为 `sculta` 或 `npx -y sculta-3d`。商用或闭源分发前先看 GPL-3.0 条款。本窗来源：[@Coralaaaaa](https://x.com/Coralaaaaa/status/2130960608518717710)（17:39）。

@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-717-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-808-2ea44f?style=flat-square" alt="Skills count"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
@@ -30,7 +30,7 @@
   <a href="#-submit-a-skill--推荐一个-skill"><b>➕ Submit a skill</b></a>
 </p>
 
-**[→ 打开完整目录 Catalog（717 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
+**[→ 打开完整目录 Catalog（808 条）](wiki/Catalog.md)** · **[最新扫描摘要](wiki/digests/)** · 每天 8:00 · 14:00 · 20:00（Asia/Shanghai）增量更新
 
 ---
 
@@ -127,6 +127,12 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 > 以下为 Catalog 中近期高信号 / 官方包摘录。完整列表 → **[Catalog](wiki/Catalog.md)**
 
 ### 官方 / 厂商包
+- [Autodesk APS Skills（Autodesk 官方）](wiki/entries/autodesk-aps-skills.md) — AutoCAD / Civil 3D / Plant 3D 插件开发 acad-dotnet 等 APS 技能
+- [code-proof（Meta 开源）](wiki/entries/code-proof.md) — 用 Lean 4 在真实代码中找 Bug，并在 C 上证明其不存在（facebookresearch/code-proof，8★，Apache-2.0 附模型训练限制）
+- [ACE Music V1 Flash](wiki/entries/acemusic.md) — 本地生成最长 10 分钟的整首歌、翻唱与歌曲库管理，附 acemusic Agent Skill（ACE-Music/ACE-Music-V1-Flash，2,410★，代码 Apache-2.0）
+- [Imaging Data Commons Skill（NCI 官方）](wiki/entries/imaging-data-commons-skill.md) — 检索、筛选并准备下载 NCI Imaging Data Commons 的公开癌症影像数据，附许可核查、引用与 DICOM 预览（ImagingDataCommons/imaging-data-commons-skill，46★，MIT）
+- [Unitree RobotSkills（宇树官方）](wiki/entries/unitree-robotskills.md) — 18 个机器人技能（画画、下棋、导航、家务整理等），SKILL.md + 工具，接 Claude Code / Codex（unitreerobotics/unitree_robotskills，202★，Apache-2.0；6 个 R1-D 家务技能真机验证未完成）
+- [MinerU Skill（OpenDataLab 官方）](wiki/entries/mineru-skill.md) — 让 agent 优先用 MinerU 读取 / OCR / 解析 PDF、扫描件和 Office 文档，带稳定页 / 块定位（opendatalab/MinerU，85,161★，许可证 GitHub 标 NOASSERTION）
 - [Matlantis Agent Skills（Matlantis 官方）](wiki/entries/matlantis-agent-skills.md) — 原子尺度材料模拟 16 个技能：结构搭建、优化、MD、NEB、吸附、物性分析与高通量流程，基于 PFP + ASE（matlantis/matlantis-agent-skills，22★，Apache-2.0；需 Matlantis 平台）
 - [Microsoft Research Vibe Kit（微软研究院官方）](wiki/entries/microsoft-research-vibe-kit.md) — Aurora 天气、MatterGen 按性质生成晶体、BioEmu / Dayhoff 蛋白质、Promptions 共 5 个科研技能（microsoft/vibe-kit，38★，MIT；仓最近推送停在 2026-05-20）
 - [FastAPI Skill（FastAPI 官方）](wiki/entries/fastapi-skill.md) — 随安装版本同步的 FastAPI 最佳实践技能（依赖注入、SSE、响应模型、OpenAPI 客户端），用 `uvx library-skills` 装（fastapi/fastapi 内 `fastapi/.agents/skills/fastapi/`，MIT）
@@ -136,6 +142,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [migrate-post-quantum（Factory 官方）](wiki/entries/migrate-post-quantum.md) — 只读盘点量子脆弱的公钥用法，再对代码/配置开 PR；合并、轮换密钥和改生产必须人工批准（Factory-AI/migrate-post-quantum，本窗可见 0★，MIT）
 - [Certora Post-Quantum Exposure Checker](wiki/entries/certora-pqc-exposure-checker.md) — 按 NSA PP-26-4956 盘点后量子暴露并写迁移优先级，不直接改代码（Certora/PostQuantumExposureChecker，7★，MIT；与 Factory 迁移技能互补）
 - [Revenue Cloud Skills Library（Salesforce Labs）](wiki/entries/salesforce-revenue-cloud-skills.md) — 32 个产品目录 / 定价 / 计费 / 报价技能；改 org 需 Revenue Cloud 许可，须克隆整仓（41★，Apache-2.0）
+- [Salesforce Skills and Plugins Library（Salesforce 官方）](wiki/entries/salesforce-skills.md) — Apex / Flow / SOQL / LWC / Agentforce 等开发技能与插件；仓库树 444 个 SKILL.md（顶层 skills/ 269 个），`npx skills add forcedotcom/sf-skills`（1,236★，Apache-2.0；与 Salesforce Labs 的 Revenue Cloud 专项不是同一仓）
 - [OpenAI Plugins（官方）](wiki/entries/openai-plugins.md) — Codex 当前官方插件/技能示例；`openai/skills` 已弃用（openai/plugins，8,515★；根目录未见 LICENSE。本窗来自盘点帖）
 - [MiniMax Skills（官方）](wiki/entries/minimax-skills.md) — 前端/全栈/移动端/Shader 与 MiniMax 多模态技能，项目标为 Beta（MiniMax-AI/skills，13,942★，MIT）
 - [Venice Skills（官方）](wiki/entries/venice-skills.md) — Venice API 分面技能，与 swagger 同步（veniceai/skills，9★，MIT；社区信号仍薄）
@@ -246,6 +253,20 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [郑希观点库（zhengxi-views）](wiki/entries/zhengxi-views.md) — 可溯源检索易方达基金经理郑希的公开观点、方法与持仓，并可按该框架对比基金（1,778★；代码 MIT，仅供研究学习，非投资建议）
 
 ### 设计 / UI / 品味
+- [Anyone3D](wiki/entries/anyone3d.md) — 一张人像照片 → GPT Image 表情设定图 → Blender 可编辑表情的 3D 头（CharlieDreemur/Anyone3D，213★，MIT）
+- [be-creative](wiki/entries/be-creative.md) — 先发散出正交概念、禁用 AI 默认套路，再过可用性与移动端质检，避免「精致但无惊喜」（prayushkale/be-creative，0★，MIT）
+- [Sprite Style Transfer](wiki/entries/sprite-style-transfer.md) — 零训练把立绘迁移到现有游戏角色表画风，并拆出 Spine / Live2D 透明部件（hunmer/sprite-style-transfer，56★）
+- [no-slop-ui](wiki/entries/no-slop-ui.md) — 前端设计与 UI 审查：检查仪表盘、表单、表格的响应式布局、层级和缺失状态，避开通用 AI 套路（LeoStehlik/no-slop-ui，191★，MIT）
+- [Deterministic Pixel Art](wiki/entries/deterministic-pixel-art.md) — 让 agent 画可编辑像素画，并只改指定像素、其余逐像素不变（Chenamel/deterministic-pixel-art，16★，MIT）
+- [claymation](wiki/entries/claymation.md) — 一句话生成定格黏土风 three.js 场景、循环、网页或小游戏，不用 3D 模型或图像 / 视频 AI（fournarin/claymation，37★，MIT）
+- [Kinetic2D Skill](wiki/entries/kinetic2d-skill.md) — 一张角色图 → 分层 PNG、rig.json 与 Cubism 兼容 PSD 的 Live2D 风格 2.5D 模型，带人工检查点（leozanee/kinetic2d-skill，8★，MIT）
+- [lieflat-less-ai-tone](wiki/entries/lieflat-less-ai-tone.md) — 中文成稿去 AI 味：脚本检测 + 语义判读出报告，用户确认后按白名单改写并复测（larashero3-dotcom/lieflat-less-ai-tone，10,711★，CC BY-NC 4.0，商用需授权）
+- [Design Hillclimb](wiki/entries/design-hillclimb.md) — 其他模型当评委盲评新旧截图，多数选新版才保留，否则回退（amElnagdy/design-hillclimb，49★，MIT）
+- [Live2D From Image](wiki/entries/live2d-from-image.md) — 一张角色插画 / PNG 部件 / PSD → 绑定好的 Live2D Cubism 5 模型与 VTube Studio 文件夹（shino369/live2d-from-image，86★，MIT）
+- [NB3 Pixel Character Craft](wiki/entries/nb3-pixel-character-craft.md) — Nano Banana 3 + CC0 灰模做 8 向 / 4 向像素角色精灵表（cayden970207/nb3-pixel-character-craft，341★）
+- [PPT Master](wiki/entries/ppt-master.md) — 主题 / PDF / DOCX → 原生可编辑 .pptx，含图片重建、美化、模板与旁白动画路线（hugohe3/ppt-master，84,384★，MIT）
+- [Icon Design](wiki/entries/icon-design.md) — 匹配现有图标体系补画 SVG 图标、审查不一致并交付（Jaksenc/icon-design，749★，MIT）
+- [App Store Screenshots](wiki/entries/app-store-screenshots.md) — 搭 Next.js 截图编辑器，真机框 + 多语言，按 App Store / Google Play 尺寸一键导出（ParthJadhav/app-store-screenshots，8,270★，MIT）
 - [Unrender](wiki/entries/unrender.md) — 照片写成 Blender Python 代码，Cycles 写实渲染并出新视角视频，分阶段渲染—对比—改代码（chingswy/unrender，107★，MIT）
 - [Lida 3D 角色制作流程](wiki/entries/lida-avatar-workflow.md) — AI 生成网格在 Blender 精修手 / 脸 / 头发 / 服装后导出 VRM，45 章图解 + 检查脚本（Lida-V/3DCharaMakeSkills-Lida，99★，署名许可）
 - [ibelick Skills](wiki/entries/ibelick-skills.md) — 14 个技能：从站点/图片抽出品味、清理 UI / 无障碍 / 元数据，并做设备框和产品片（ibelick/skills，1,716★，MIT；2026-11-30 建仓）
@@ -316,8 +337,22 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [hairline](wiki/entries/hairline.md) — 等距单线插画：按想法生成或从 SVG 领养，交出自包含 HTML（4,015★，MIT）
 - [Diorama（educlopez）](wiki/entries/educlopez-diorama.md) — 描述一个地方，得到一份离线 HTML 等距动画插画；SVG / Three.js 微缩 / 像素 / 硬抖动四套技能（41★，MIT；与 sloemo01/diorama 不是同一仓）
 - [LofiBot Design](wiki/entries/lofibot-design.md) — Q 版反应 GIF、像素头像和品牌横幅三件套（1★，MIT；示例角色图不可当商用素材）
+- [tufte-data-viz](wiki/entries/tufte-data-viz.md) — 22 条 Tufte + 屏幕规则，让 agent 出的图去掉网格线和图例、标题直接说结论（252★，MIT）
 
 ### 工程 / 交付 / Meta
+- [Skill Vetting Kit](wiki/entries/skill-vetting-kit.md) — 安装第三方技能前的人工审查方法与清单，建议用 tarball 而非 git clone（dcgu2004/skill-vetting-kit，MIT）
+- [Prompt and Agent Engineering](wiki/entries/prompt-and-agent-engineering.md) — 免费多语种教材 + 16 个编码 agent 工程技能，test-audit 检查测试能否抓住缺陷（O2eg/prompt-and-agent-engineering，864★，Apache-2.0）
+- [cnp-review](wiki/entries/cnp-review.md) — 13 个只读审查技能：合并前找 bug / 安全漏洞 / 弱测试，每条给触发输入（MIT）
+- [Web Quality Skills（Addy Osmani）](wiki/entries/web-quality-skills.md) — 6 个技能按 Lighthouse / Core Web Vitals 审计并优化性能、无障碍与 SEO（addyosmani/web-quality-skills，3,290★，MIT）
+- [pstack（Claude Code 等移植版）](wiki/entries/pstack-claude.md) — Plan、Delegate、Verify 工程技能栈，移植到 Claude Code、Codex 等环境（michael-denyer/pstack-claude，5,601★，MIT）
+- [Well Architected](wiki/entries/well-architected.md) — 企业 / 关键系统工程框架：137 个技能、确定性检查、护栏与 CLI（DrHazemAli/well-architected，92★，MIT）
+- [Core Agent Skills](wiki/entries/core-agent-skills.md) — 32 个精选、互不重叠的编码 agent 技能（adarsh0044321/core-agent-skills，19★，MIT）
+- [translated-ticket-check](wiki/entries/translated-ticket-check.md) — 外语客服工单先对照原文核对翻译和否定词，再起草回复（作者帖内贴出全文 SKILL.md，未见仓库）
+- [API Anything](wiki/entries/api-anything.md) — 从网站自身前端学一次读取方式，给没有 API 的网站提供 MCP / CLI 可调的 JSON 接口（goodnight000/api-anything，4,457★，MIT）
+- [code-cross-review](wiki/entries/code-cross-review.md) — 每轮 3 个全新子代理从固定 BASE 冷审全部 diff，有证据的单个缺陷即阻塞，直到 3/3 通过（作者回复贴出全文 SKILL.md，未见仓库）
+- [muse-skill-scout](wiki/entries/muse-skill-scout.md) — 在 X 上找口碑技能仓库，核对 GitHub 星数、更新和 SKILL.md 风险，只出排序清单不代装（HUANG-J-J/muse-skill-scout，28★，MIT）
+- [Embedded-programming（embed）](wiki/entries/embedded-programming.md) — STM32 固件：SPL/HAL × 裸机/FreeRTOS 四轨生成，附引脚分配表、接线表与 validator 静态检查（wdcjx/Embedded-programming，85★，MIT）
+- [PCB Skills](wiki/entries/pcb-skills.md) — 按布局、分地回流、走线、高速差分铁律审查 PCB 截图 / 工程，分级报告并可输出 DRC 规则（dennishuang85/pcb-skills，24★，MIT）
 - [AutoHarness](wiki/entries/autoharness.md) — Claude Code 插件：从真实会话自动蒸馏 SKILL.md，同场景合并、不用就归档，只动自己写的 skill（tigerless-labs/autoharness，约 1.05 万★，MIT）
 - [Muse 主动学习 Skill](wiki/entries/muse-active-learning.md) — Muse 卡住时先查记忆，没有再按需去官方文档 / GitHub 找方法，经用户确认后使用，满意才记录；同一方法用满 5 次且改进 2 次才提议升级成独立 skill（shuo4476-ship-it/muse-active-learning，304★，MIT）
 - [Inference Optimization Playbook](wiki/entries/inference-optimization-playbook.md) — 本地大 MoE 推理提速：情况卡定位 → 按标签查 148 条实测假设账本（1–4 张 3090，含负面结果）（alesha-pro/inference-optimization-playbook，163★，MIT）
@@ -424,8 +459,11 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [safe-anything](wiki/entries/safe-anything.md) — 扫描代码漏洞、密钥、CVE 依赖和不安全的 MCP/skill 配置（567★，MIT）
 - [quantum-safe](wiki/entries/quantum-safe.md) — 盘点后再把密钥交换/签名迁到混合 ML-KEM 与 ML-DSA，并做测试和 TLS 检查（DrCintas/quantum-safe，39★，MIT；与 Factory / Certora 的 PQC 技能互补，不是认证）
 - [Grim Prompter](wiki/entries/grim-prompter.md) — 对着仓库做可追溯威胁建模：36 套架构工作流 + 证据报告（538★，MIT）
+- [repo-doctor](wiki/entries/repo-doctor.md) — 审计仓库并只修能证明的问题，跑项目自己的测试/构建复验，默认交分支 + PR（MIT）
 
 ### 营销 / 增长
+- [YouTube Research Skills（TubeLab）](wiki/entries/youtube-research-skills.md) — 18 个 YouTube 选题、频道拆解、标题封面与变现研究技能，依赖 TubeLab MCP 数据（TubeLabHQ/youtube-research-skills，1,527★，MIT）
+- [Sophon](wiki/entries/sophon.md) — 给一个产品 URL，按定位、增长、商业化、体验、技术五维出逐条带证据的拆解报告（ai798-Lab/sophon，2★，MIT）
 - [Dark Social Attribution](wiki/entries/dark-social-attribution.md) — 用内容事件和流量时间序列还原 UTM 漏掉的社交流量、品牌搜索提升与转化滞后，标准库脚本（sarwarner/dark-social-attribution，172★，公有领域）
 - [x-agent-skill](wiki/entries/x-agent-skill.md) — 11 个技能起草 X 帖/评论/简介和周计划，发帖需你批准（Jakeschincariol/x-agent-skill，134★，MIT；仓最近推送停在 2026-09-29。与 X导师.skill、x-post-reader 互补）
 - [Restaurant AI Skills](wiki/entries/restaurant-ai-skills.md) — 菜单贡献、预订、评价回复、no-show 等 13 个餐厅技能，MIT 且不绑订阅（286★）
@@ -449,6 +487,23 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Jason Zhu GEO/SEO Skills](wiki/entries/jasonzhu-geo-seo-skills.md) — 知识图谱实体缺口、多引擎 AEO 月榜、GSC/GA4 AI 流量与图片剪枝等 10 套 MIT 配方（介绍帖点名 4 套；与 OpenAEO 互补）
 
 ### 视频 / 成片
+- [reav](wiki/entries/reav.md) — 带时间码证据拆解任意视频的 hook、节奏、剪辑、运镜与声音，并写出复刻配方（kunchenguid/reav，298★，MIT）
+- [motionforge](wiki/entries/motionforge.md) — 编码 agent 写稿、对齐配音、搭 2D/3D 场景并渲染自检的动态设计视频技能包（aykutucesai/motionforge，310★，MIT）
+- [banana3-25d-parallax](wiki/entries/banana3-25d-parallax.md) — 一张平面图 → Nano Banana 3 原生 RGBA 拆层 → 60fps 2.5D 视差短视频（maobao-ai/banana3-25d-parallax，约 1.2k★，MIT）
+- [motionmaxxing](wiki/entries/motionmaxxing.md) — 按专业动效标准导演、制作动态图形短片，并用脚本门禁自审渲染结果（Tejashmakwana/motionmaxxing，2,240★，Apache-2.0）
+- [Claude Animation Skills](wiki/entries/claude-animation-skills.md) — 16 个风格技能，一句描述在本机渲染竖屏动画（artemnovitckii/claude-animation-skills，2,756★，MIT）
+- [cinetic](wiki/entries/cinetic.md) — 让编码 agent 以导演方式用 Remotion 做发布片和动态设计（Leonxlnx/cinetic，1,874★，MIT）
+- [Pixel2Motion](wiki/entries/pixel2motion.md) — 位图 logo → 简洁 SVG → SVG logo 动画 → 交互式 HTML 演示（nolangz/pixel2motion，2,800★，MIT）
+- [Oil Motion](wiki/entries/oil-motion.md) — 跟随滚动、鼠标、拖动、触摸的网页交互动画（oil-oil/oil-motion，3,347★，MIT）
+- [C++ 3D Styles](wiki/entries/cpp-3d-styles.md) — 630 种 C++ 代码 3D 动画风格库 + Code to Video 技能（petergpt/cpp-3d-styles，1,671★，MIT）
+- [Math-To-Manim](wiki/entries/math-to-manim.md) — 论文 / 数学问题 → 经校验的 3D Manim 与 Blender 数学影片（HarleyCoops/Math-To-Manim，3,246★，MIT）
+- [motion-graphics-2d](wiki/entries/motion-graphics-2d.md) — 用代码做 2D 动态图形：logo 揭示、角色绑定、光轨、Discord 循环图（YSFVoid/motion-graphics-2d，0★，MIT）
+- [True Story Video](wiki/entries/true-story-video.md) — 一手史料 → 可核查的短纪录片，选题、脚本分镜、剪辑三阶段（EH-bitcoin/true-story-video，181★，MIT）
+- [MOV2RIG](wiki/entries/mov2rig.md) — 1–4 人视频动捕，动作重定向到机器人或自定义角色，导出 MP4 或离线 HTML（dextune/mov2rig，95★，MIT）
+- [CutWord 剪字](wiki/entries/cutword.md) — macOS 离线按文字剪口播：去静音、口头禅和重录废句，附 CLI 和 Agent Skill（wang-builds/cutword，13★，MIT）
+- [GPT Code Video Skills](wiki/entries/gpt-code-video-skills.md) — 参考视频逆向拆解反推提示词、纯代码动画，并在 662 个视频技能中选型（zhenbai123/GPT-code-video-skills，518★，MIT）
+- [金尘马 AI 视频剪辑](wiki/entries/jinchenma-ai-video-editing.md) — 中文口播原片按审定逐字稿本地粗剪，出纯字幕或暗黑科技风成片（jinchenma94/jinchenma-ai-video-editing，122★，MIT）
+- [banana3-3d-poster](wiki/entries/banana3-3d-poster.md) — 一张平面图经 Nano Banana 3 拆层 + HyperFrames 渲染成 60fps 3D 空间字动态海报（maobao-ai/banana3-3d-poster，180★，MIT）
 - [Explainer Video（kaomei）](wiki/entries/explainer-video.md) — 纯代码（Three.js / WebGL / Canvas）绘制讲解片与 3D 发布视频，100 个模板，本地渲染 1080p，零生成 API 成本（kaomei/explainer-video，122★，MIT；与同作者 Stickman Video Director 不是同一仓）
 - [CINEMA DNA](wiki/entries/cinema-dna.md) — 剧情 / 参考图 → 电影静帧、三联 / 九镜分镜和全中文视频提示词，附离线 HTML 工作台（dacnay816y62-hub/cinema-dna-21x9x3，1,658★，未附许可证）
 - [MyGo Render Skill](wiki/entries/mygo-render-skill.md) — 用 Go 程序 + MyGo render 插件在 GPU 上出视频 / 图片：7 模板 × 4 风格，先拼 contact sheet 检片（egoist/mygo-render-skill，9★，MIT）
@@ -551,7 +606,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Three.js Game Skills](wiki/entries/threejs-game-skills.md) — 10 个技能做可玩的 Three.js 浏览器游戏：导演路由 + 玩法 / AAA 画面与特效 / UI / 资源 / 验收（2,913★，MIT；本窗作者第一方更新）
 - [Three.js Skills（CloudAI-X）](wiki/entries/cloudai-threejs-skills.md) — 对准 three.js r186 / R3F 9.8 的分面知识技能（CloudAI-X/threejs-skills，4,721★，MIT；与 Awesome Graphics、Game Skills 不是同一仓）
 - [r3f-skills](wiki/entries/r3f-skills.md) — 9 个 React Three Fiber 技能，带 references（EnzeD/r3f-skills，138★；根目录未见 LICENSE）
-- [Forma](wiki/entries/forma.md) — 给 agent 用的轻量无头 3D 建模引擎，根目录有 SKILL.md，另提供 MCP/CLI（wrong-nebula/forma，628★，MIT；本窗介绍帖 2,370 赞 / 3,072 收藏）
+- [Forma → Sculta](wiki/entries/forma.md) — 给 agent 用的轻量无头 3D 建模引擎，根目录有 SKILL.md，另提供 MCP/CLI（原 wrong-nebula/forma 已改名 [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)，16,633★，许可改为 GPL-3.0）
 - [Hullyeah](wiki/entries/hullyeah.md) — 无头网格整理 / LOD / 凸包，可与 Forma 互补（wrong-nebula/hullyeah，9★，MIT OR Apache-2.0）
 - [Jolteon](wiki/entries/jolteon.md) — 同一作者的轻量无头 3D 渲染器，CLI + MCP + `SKILL.md`，GPL-3.0（wrong-nebula/jolteon，3★；本窗介绍帖 47 赞 / 31 收藏）
 - [world-taste](wiki/entries/world-taste.md) — 给 three.js / R3F / WebGPU 世界加艺术方向、真实参考图和浏览器验收（StarKnightt/world-taste，204★，MIT）
@@ -573,6 +628,15 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [h3-fight](wiki/entries/h3-fight.md) — MiniMax H3 打戏/运动提示词库 + 提交前检查（133★；工具 MIT，提示词库 CC BY-NC 4.0）
 
 ### 知识库 / 科学 / 其他高信号
+- [Co-op Anything](wiki/entries/coop-anything.md) — 让编码 agent 给单机游戏加联机 / 分屏合作，附 MCP server 与 27 个技能（cranebeaker/coop-anything，2,332★，MIT）
+- [Chubby Skills](wiki/entries/chubby-skills.md) — 14 个技能把抖音 / B站 / 小红书 / 公众号等内容采集进本地 Markdown 知识库，带来源可回查（chubbyguan/chubbyskills，1,385★，MIT）
+- [SWAT+ Builder](wiki/entries/swatplus-builder.md) — 一个 USGS 测站 ID → 搭建、运行并率定 SWAT+ 水文模型，附可声明结论的机器可读记录（AI-Hydro/swatplus-builder，5★，MIT）
+- [GeoAI Skills](wiki/entries/geoai-skills.md) — 18 个地理空间分析技能，规定前提、检查与证据，数据撑不起结论时会停下（muend/geoai-skills，72★，MIT）
+- [P-Accept](wiki/entries/p-accept.md) — 论文草稿与目标会议上一年度约 10 篇已录用论文匿名混排，逐维度比较以估计录用位置（mikutyan4/P-Accept，995★，MIT）
+- [Paper-replication](wiki/entries/paper-replication.md) — 让 Codex / Claude Code 按论文公式与方法重建计算实验，复现图表并保留可审查证据链（PredictiveScienceLab/paper-replication-paper，22★，Apache-2.0）
+- [Unsplat](wiki/entries/unsplat.md) — 3DGS 扫描在 Blender 中逐物体重建，配碰撞体与可改物理材质，导出 USD 供 Isaac Sim（bhqanhuit/unsplat，29★，MIT）
+- [Academic Writing Skills](wiki/entries/academic-writing-skills.md) — 证据锁定的学术写作与审稿，英 / 繁中 / 简中，.docx 保留修订痕迹（WenyuChiou/academic-writing-skills，666★，MIT）
+- [Quant Trading Math](wiki/entries/quant-trading-math.md) — 量化交易数学 10 层级 / 50 公式，禁止心算，Agent Skill + MCP（51bodila/quant-trading-math，3,775★，MIT）
 - [Mechanical Engineering Skills（CMU Barati Lab）](wiki/entries/mechanical-engineering-skills.md) — 33 个机械工程技能：文字 / 草图转 CAD、图纸与 GD&T 审查、CFD/FEA、晶格反求、3D 打印监控、零件选型；19 个来自实验室论文并附复现教程（BaratiLab/mechanical-engineering-skills，321★，MIT）
 - [FEMis](wiki/entries/femis-skill.md) — 有限元 / CAE 结果可信度把关：DIAGNOSTIC / VERIFIED 两状态 + 5 条硬规则（单位密度、平衡收敛、奇异点、GCI、人工判断边界），不驱动求解器（test1card/femis-skill，14★，Apache-2.0；介绍帖 76 收藏）
 - [Qiaomu 3D](wiki/entries/qiaomu-3d.md) — 一句话写成 Forma 参数化脚本，出水密模型、4 视图预览、STL / GLB / STEP 与可旋转 3D 网页，无需 Blender（joeseesun/qiaomu-3d，44★，GPL-3.0）
@@ -651,6 +715,7 @@ Most-starred skills in the wiki (GitHub stars as of 2026-11-28). 按 GitHub Star
 - [Zotero MCP](wiki/entries/zotero-mcp.md) — 用 `zotero-cli` 技能检索/阅读/批注自己的 Zotero 文献库，也可走 MCP 或官方插件（54yyyu/zotero-mcp，6,209★，MIT）
 - [Rebuttal-Skills](wiki/entries/rebuttal-skills.md) — 讨论期选补实验、写回复并和模拟审稿人彩排（79★，MIT；涨分记录为作者自述）
 - [screenwriting-skills](wiki/entries/screenwriting-skills.md) — 编剧/剧集/戏剧 27 个技能，中文技能正文、按提问语言作答（2,213★，MIT）
+- [OpenMapStack Skills](wiki/entries/openmapstack-skills.md) — 开放 GIS 栈上的可复现地理空间分析：project.yaml + pipeline.py + 交互地图（84★，MIT）
 
 ---
 

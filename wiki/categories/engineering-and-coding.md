@@ -3,10 +3,15 @@
 > Code review, TDD, refactoring, debugging, formal verification, databases, APIs, and language-specific toolchains.  
 > 代码审查、测试驱动开发、重构调试、形式化验证、数据库、API 与多语言工程工具链。
 
-**325 skills** in this category · [← All Categories](README.md) · [Full Catalog](../Catalog.md) · [Searchable Web Directory](https://hqzhon.github.io/agent-skills-wiki/)
+**330 skills** in this category · [← All Categories](README.md) · [Full Catalog](../Catalog.md) · [Searchable Web Directory](https://hqzhon.github.io/agent-skills-wiki/)
 
 | Skill | Summary | Upstream Repo | Added |
 | --- | --- | --- | --- |
+| [Reverse API Engineer](../entries/reverse-api-engineer.md) | 录制浏览器 HAR 流量自动逆向生成强类型 API 客户端的 Agent Skill | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 2026-12-26 |
+| [AI Engineering from Scratch](../entries/ai-engineering-from-scratch.md) | 542 节从零手写 AI 工程课程与互动私教 Agent Skill | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 2026-12-26 |
+| [Conceptual Smooth Rigging](../entries/conceptual-smooth-rigging.md) | 让 AI Agent 在 Blender 里自动绑骨、修穿模与多视角质检的 Skill | [gokayfem/conceptual-smooth-rigging](https://github.com/gokayfem/conceptual-smooth-rigging) | 2026-12-26 |
+| [Video Editing as Coding](../entries/video-editing-as-coding.md) | 把视频还原成 Blender 3D 场景代码再由 Agent 编辑重渲染的 Skill & MCP | [nagara214/video-editing-as-coding](https://github.com/nagara214/video-editing-as-coding) | 2026-12-26 |
+| [lowpoly-world-blender](../entries/lowpoly-world-blender.md) | Blender 低多边形 3D 资产建模、质检与 glTF 打包 Agent Skill | [daftAI2026/lowpoly-world-blender](https://github.com/daftAI2026/lowpoly-world-blender) | 2026-12-26 |
 | [svgdiagram](../entries/svgdiagram.md) | 1,073 套出版级 SVG 图表模板的本地确定性渲染 Skill / CLI / MCP | [tonyzedginidze/svgdiagram](https://github.com/tonyzedginidze/svgdiagram) | 2026-12-25 |
 | [Motion MCP](../entries/motion-mcp.md) | 感知现有代码库的 AI 原生跨端动画引擎与 Agent Skill | [itsoumya-d/motion-mcp](https://github.com/itsoumya-d/motion-mcp) | 2026-12-25 |
 | [skillvet](../entries/skillvet.md) | 零依赖 Agent Skill 供应链防火墙、防自删取证与安全安装门禁 | [wasabihu/skillvet](https://github.com/wasabihu/skillvet) | 2026-12-25 |

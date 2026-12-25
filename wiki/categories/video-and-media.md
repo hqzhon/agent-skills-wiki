@@ -3,10 +3,14 @@
 > Programmatic video, Remotion, Blender, 3D modeling, animation, audio, music, and game art.  
 > 代码出视频、Remotion、Blender、3D 建模、动效、音频配乐、游戏美术与短剧工作流。
 
-**327 skills** in this category · [← All Categories](README.md) · [Full Catalog](../Catalog.md) · [Searchable Web Directory](https://hqzhon.github.io/agent-skills-wiki/)
+**331 skills** in this category · [← All Categories](README.md) · [Full Catalog](../Catalog.md) · [Searchable Web Directory](https://hqzhon.github.io/agent-skills-wiki/)
 
 | Skill | Summary | Upstream Repo | Added |
 | --- | --- | --- | --- |
+| [film-sejarah](../entries/film-sejarah.md) | 让编程 Agent 全链路自动导演 1–10 分钟历史/传说短片的 Agent Skill | [setyamickala/film-sejarah](https://github.com/setyamickala/film-sejarah) | 2026-12-26 |
+| [Conceptual Smooth Rigging](../entries/conceptual-smooth-rigging.md) | 让 AI Agent 在 Blender 里自动绑骨、修穿模与多视角质检的 Skill | [gokayfem/conceptual-smooth-rigging](https://github.com/gokayfem/conceptual-smooth-rigging) | 2026-12-26 |
+| [Video Editing as Coding](../entries/video-editing-as-coding.md) | 把视频还原成 Blender 3D 场景代码再由 Agent 编辑重渲染的 Skill & MCP | [nagara214/video-editing-as-coding](https://github.com/nagara214/video-editing-as-coding) | 2026-12-26 |
+| [lowpoly-world-blender](../entries/lowpoly-world-blender.md) | Blender 低多边形 3D 资产建模、质检与 glTF 打包 Agent Skill | [daftAI2026/lowpoly-world-blender](https://github.com/daftAI2026/lowpoly-world-blender) | 2026-12-26 |
 | [video-prompting-skill](../entries/video-prompting-skill.md) | 面向主流视频模型的文生/图生视频提示词与角色一致表 Agent Skill | [Square-Zero-Labs/video-prompting-skill](https://github.com/Square-Zero-Labs/video-prompting-skill) | 2026-12-25 |
 | [Code2Image Master](../entries/code2image-master.md) | 101 种风格 × 61 种技法的代码绘艺 Agent Skill | [Correr-Zhou/code2image-master](https://github.com/Correr-Zhou/code2image-master) | 2026-12-25 |
 | [Blocky Animation Skill](../entries/blocky-animation-skill.md) | 菜单式选角配音、纯代码生成 30 秒方块 3D 短视频的 Claude Skill | [wtfdivyanshh/blocky-animation-skill](https://github.com/wtfdivyanshh/blocky-animation-skill) | 2026-12-25 |

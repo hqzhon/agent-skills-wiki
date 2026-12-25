@@ -3,10 +3,13 @@
 > Frontend taste, design systems, anti-slop UI review, accessibility, SVG diagrams, and slides.  
 > 前端设计品味、设计系统、去 AI 味 UI 审查、无障碍、SVG 图表与演示文稿排版。
 
-**200 skills** in this category · [← All Categories](README.md) · [Full Catalog](../Catalog.md) · [Searchable Web Directory](https://hqzhon.github.io/agent-skills-wiki/)
+**203 skills** in this category · [← All Categories](README.md) · [Full Catalog](../Catalog.md) · [Searchable Web Directory](https://hqzhon.github.io/agent-skills-wiki/)
 
 | Skill | Summary | Upstream Repo | Added |
 | --- | --- | --- | --- |
+| [TypeUI DESIGN.md Extractor](../entries/design-md-chrome.md) | 把任意网站设计规范一键抽取为 DESIGN.md / SKILL.md 的 Chrome 扩展 | [bergside/design-md-chrome](https://github.com/bergside/design-md-chrome) | 2026-12-26 |
+| [slide-maker](../entries/slides-maker.md) | 把论文、代码仓或文档直接转成可编辑原生 PPTX 的 Agent Skill | [addsumtech/slides_maker](https://github.com/addsumtech/slides_maker) | 2026-12-26 |
+| [MCK PPT Design Skill](../entries/mck-ppt-design-skill.md) | 麦肯锡咨询风、70 种版式与代码校验的原生 PPTX 设计 Skill | [likaku/Mck-ppt-design-skill](https://github.com/likaku/Mck-ppt-design-skill) | 2026-12-26 |
 | [svgdiagram](../entries/svgdiagram.md) | 1,073 套出版级 SVG 图表模板的本地确定性渲染 Skill / CLI / MCP | [tonyzedginidze/svgdiagram](https://github.com/tonyzedginidze/svgdiagram) | 2026-12-25 |
 | [Code2Image Master](../entries/code2image-master.md) | 101 种风格 × 61 种技法的代码绘艺 Agent Skill | [Correr-Zhou/code2image-master](https://github.com/Correr-Zhou/code2image-master) | 2026-12-25 |
 | [Motion MCP](../entries/motion-mcp.md) | 感知现有代码库的 AI 原生跨端动画引擎与 Agent Skill | [itsoumya-d/motion-mcp](https://github.com/itsoumya-d/motion-mcp) | 2026-12-25 |

@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-1009-2ea44f?style=flat-square" alt="Skills count"></a>
+  <a href="wiki/Catalog.md"><img src="https://img.shields.io/badge/skills-1018-2ea44f?style=flat-square" alt="Skills count"></a>
   <a href="https://hqzhon.github.io/agent-skills-wiki/"><img src="https://img.shields.io/badge/directory-Live%20Search-0969da?style=flat-square" alt="Live Searchable Directory"></a>
   <img src="https://img.shields.io/github/last-commit/hqzhon/agent-skills-wiki?label=updated&style=flat-square" alt="Last update">
   <img src="https://img.shields.io/badge/scans-3×%20daily-blue?style=flat-square" alt="Scanned 3x daily">
@@ -27,13 +27,13 @@
 <p align="center">
   <a href="https://hqzhon.github.io/agent-skills-wiki/"><b>🔍 Live Search Directory</b></a> ·
   <a href="#-browse-by-category"><b>🗂️ Categories</b></a> ·
-  <a href="wiki/Catalog.md"><b>📚 Full Catalog (1009)</b></a> ·
+  <a href="wiki/Catalog.md"><b>📚 Full Catalog (1018)</b></a> ·
   <a href="wiki/digests/"><b>🆕 Scan Digests</b></a> ·
   <a href="#-top-picks"><b>⭐ Top Picks</b></a> ·
   <a href="#-submit-a-skill"><b>➕ Submit a Skill</b></a>
 </p>
 
-> 🔍 **Start here:** Browse and instant-search all **1,009** skills in the **[Live Web Directory](https://hqzhon.github.io/agent-skills-wiki/)**, subscribe via **[Atom Feed](feed.xml)**, or consume the machine-readable **[`index.json`](index.json)**.  
+> 🔍 **Start here:** Browse and instant-search all **1,018** skills in the **[Live Web Directory](https://hqzhon.github.io/agent-skills-wiki/)**, subscribe via **[Atom Feed](feed.xml)**, or consume the machine-readable **[`index.json`](index.json)**.  
 > Updated 3× daily at 08:00 · 14:00 · 20:00 (Asia/Shanghai / UTC+8).
 
 ---
@@ -69,7 +69,7 @@ If this saves you time, a ⭐ **Star** helps others discover it.
 
 ## 🗂️ Browse by Category
 
-All **1,009** skills mapped into **11** normalized categories (full index: [`wiki/categories/README.md`](wiki/categories/README.md)):
+All **1,018** skills mapped into **11** normalized categories (full index: [`wiki/categories/README.md`](wiki/categories/README.md)):
 
 | Category | Skills | Focus |
 | --- | ---: | --- |
@@ -121,25 +121,25 @@ Standout community and first-party skill packs (click upstream repos for live st
 
 ## 🆕 Recently Added (Latest 15)
 
-Full newest-first index of all 1,009 skills: **[`wiki/Catalog.md`](wiki/Catalog.md)** · Per-scan logs: **[`wiki/digests/`](wiki/digests/)**.
+Full newest-first index of all 1,018 skills: **[`wiki/Catalog.md`](wiki/Catalog.md)** · Per-scan logs: **[`wiki/digests/`](wiki/digests/)**.
 
 | Skill | Summary | Upstream Repo | Added |
 | --- | --- | --- | --- |
+| [Reverse API Engineer](wiki/entries/reverse-api-engineer.md) | Capture browser HAR traffic and reverse-engineer typed API clients in 10 languages | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 2026-12-26 |
+| [AI Engineering from Scratch](wiki/entries/ai-engineering-from-scratch.md) | 542-lesson build-from-scratch AI engineering curriculum with an interactive tutor skill | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 2026-12-26 |
+| [TypeUI DESIGN.md Extractor](wiki/entries/design-md-chrome.md) | Chrome extension that extracts any site's styles into a DESIGN.md or SKILL.md blueprint | [bergside/design-md-chrome](https://github.com/bergside/design-md-chrome) | 2026-12-26 |
+| [slide-maker](wiki/entries/slides-maker.md) | Turn papers, repos, or docs into editable native .pptx decks with 30 templates & 4-design preview | [addsumtech/slides_maker](https://github.com/addsumtech/slides_maker) | 2026-12-26 |
+| [MCK PPT Design Skill](wiki/entries/mck-ppt-design-skill.md) | McKinsey-style consulting PPT design system skill with 70 layouts, code QA & CJK font support | [likaku/Mck-ppt-design-skill](https://github.com/likaku/Mck-ppt-design-skill) | 2026-12-26 |
+| [film-sejarah](wiki/entries/film-sejarah.md) | End-to-end Agent Skill to direct 1–10 min cinematic historical short films from fact-check to -14 LUFS MP4 | [setyamickala/film-sejarah](https://github.com/setyamickala/film-sejarah) | 2026-12-26 |
+| [Conceptual Smooth Rigging](wiki/entries/conceptual-smooth-rigging.md) | Blender character rigging, scene-contact constraints & multi-view deformation QA skill for AI agents | [gokayfem/conceptual-smooth-rigging](https://github.com/gokayfem/conceptual-smooth-rigging) | 2026-12-26 |
+| [Video Editing as Coding](wiki/entries/video-editing-as-coding.md) | Lift video into an executable Blender 3D scene program for coding agents to edit camera/physics before rendering | [nagara214/video-editing-as-coding](https://github.com/nagara214/video-editing-as-coding) | 2026-12-26 |
+| [lowpoly-world-blender](wiki/entries/lowpoly-world-blender.md) | Standalone Blender (bpy) & glTF 2.0 (.glb) low-poly 3D asset Build-Review-Audit-Package Agent Skill | [daftAI2026/lowpoly-world-blender](https://github.com/daftAI2026/lowpoly-world-blender) | 2026-12-26 |
 | [teach-me-everything](wiki/entries/teach-me-everything.md) | Turn any topic or notes into an offline interactive HTML textbook | [atharva557/teach-me-everything](https://github.com/atharva557/teach-me-everything) | 2026-12-25 |
 | [video-prompting-skill](wiki/entries/video-prompting-skill.md) | Model-specific prompting & character consistency sheets for video AI | [Square-Zero-Labs/video-prompting-skill](https://github.com/Square-Zero-Labs/video-prompting-skill) | 2026-12-25 |
 | [svgdiagram](wiki/entries/svgdiagram.md) | 1,073 publication-grade SVG diagram templates with local deterministic layout | [tonyzedginidze/svgdiagram](https://github.com/tonyzedginidze/svgdiagram) | 2026-12-25 |
 | [Code2Image Master](wiki/entries/code2image-master.md) | Code-driven artwork skill across 101 styles × 61 techniques | [Correr-Zhou/code2image-master](https://github.com/Correr-Zhou/code2image-master) | 2026-12-25 |
 | [Claude Code & Cursor Guardrails](wiki/entries/claude-code-guardrails-kit.md) | Permission matrix, branch-aware PreToolUse safety hooks & PR review skill | [wei1212wei/claude-code-guardrails-kit](https://github.com/wei1212wei/claude-code-guardrails-kit) | 2026-12-25 |
 | [Blocky Animation Skill](wiki/entries/blocky-animation-skill.md) | Menu-driven 30s vertical 3D blocky video generator in pure code | [wtfdivyanshh/blocky-animation-skill](https://github.com/wtfdivyanshh/blocky-animation-skill) | 2026-12-25 |
-| [Motion MCP](wiki/entries/motion-mcp.md) | Codebase-aware cross-platform animation engine & skill | [itsoumya-d/motion-mcp](https://github.com/itsoumya-d/motion-mcp) | 2026-12-25 |
-| [Muse Hub](wiki/entries/muse-hub.md) | Open-source assistant packs, 5,200+ skills & Space templates | [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub) | 2026-12-25 |
-| [skillvet](wiki/entries/skillvet.md) | Zero-dependency agent skill supply-chain firewall, forensics & install gate | [wasabihu/skillvet](https://github.com/wasabihu/skillvet) | 2026-12-25 |
-| [agentaudit](wiki/entries/agentaudit.md) | Pre-open static audit for repo auto-tasks, git hooks, MCP & agent permissions | [abdelrahmanwesamgad/agentaudit](https://github.com/abdelrahmanwesamgad/agentaudit) | 2026-12-25 |
-| [Nano Code2Video](wiki/entries/nano-code2video.md) | NVIDIA Research official: code-driven Blender scenes, camera & audio | [NVlabs/nanolize](https://github.com/NVlabs/nanolize) | 2026-12-25 |
-| [CCF Figure](wiki/entries/ccf-figure.md) | Scientific paper figures for top AI/CS venues (7 paper types × 11 layouts) | [Deepshare-Official/CCF-Figure](https://github.com/Deepshare-Official/CCF-Figure) | 2026-12-25 |
-| [Anchor Modeling Skill](wiki/entries/anchor-modeling-skill.md) | Temporal data modeling & DDL generation across databases | [roenbaeck/anchor-modeling-skill](https://github.com/roenbaeck/anchor-modeling-skill) | 2026-12-25 |
-| [no-slop-design](wiki/entries/no-slop-design.md) | Research-first tokens and honest self-scoring to avoid generic AI UIs | [agshinrajabov/no-slop-design](https://github.com/agshinrajabov/no-slop-design) | 2026-12-25 |
-| [Oil Video](wiki/entries/oil-video.md) | Motion-graphics video workflow for coding agents | [oil-oil/oil-video](https://github.com/oil-oil/oil-video) | 2026-12-25 |
 
 ---
 
@@ -179,7 +179,7 @@ Found or built a great skill? **[Open a "Submit a skill" issue](https://github.c
 
 ```
 docs/               # GitHub Pages live directory (index.html, index.json, feed.xml)
-index.json          # Machine-readable catalog of all 1,009 skills
+index.json          # Machine-readable catalog of all 1,018 skills
 feed.xml            # Atom feed of the latest 30 scan digests
 scripts/
   build_site.py     # Builds index.json, categories, feed.xml, docs/ + --check guard

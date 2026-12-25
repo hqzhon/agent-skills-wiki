@@ -3,10 +3,11 @@
 > Headless browsers, computer use, mobile ADB/iOS control, local OS maintenance, and messaging integrations.  
 > 浏览器自动化、桌面操控、Android/iOS 真机控制、本机运维清理与消息工具集成。
 
-**83 skills** in this category · [← All Categories](README.md) · [Full Catalog](../Catalog.md) · [Searchable Web Directory](https://hqzhon.github.io/agent-skills-wiki/)
+**84 skills** in this category · [← All Categories](README.md) · [Full Catalog](../Catalog.md) · [Searchable Web Directory](https://hqzhon.github.io/agent-skills-wiki/)
 
 | Skill | Summary | Upstream Repo | Added |
 | --- | --- | --- | --- |
+| [Reverse API Engineer](../entries/reverse-api-engineer.md) | 录制浏览器 HAR 流量自动逆向生成强类型 API 客户端的 Agent Skill | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 2026-12-26 |
 | [skyphone](../entries/skyphone.md) | 单二进制 Rust CLI + Agent Skill/MCP，实时语音/文本操控 Android 手机 | [qybaihe/skyphone](https://github.com/qybaihe/skyphone) | 2026-12-24 |
 | [unspin](../entries/unspin.md) | 用 Ruby Unfile + vsock 秒启 Alpine Linux 轻量虚拟机的 CLI 与内置 Agent Skill | [udzura/unspin](https://github.com/udzura/unspin) | 2026-12-24 |
 | [AgentPhone Skills](../entries/agentphone-skills.md) | 让 AI Agent 自助申请美加手机号、收发短信与语音通话的官方 Skill | [AgentPhone-AI/skills](https://github.com/AgentPhone-AI/skills) | 2026-12-23 |

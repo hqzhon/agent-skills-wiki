@@ -3,10 +3,11 @@
 > Equity research, financial modeling, quant forensics, A-share/US market data, pricing, and career/legal workflows.  
 > 财报与 DCF 建模、量化复盘、A 股/美股数据、SaaS 定价付费墙、法律与求职决策。
 
-**78 skills** in this category · [← All Categories](README.md) · [Full Catalog](../Catalog.md) · [Searchable Web Directory](https://hqzhon.github.io/agent-skills-wiki/)
+**79 skills** in this category · [← All Categories](README.md) · [Full Catalog](../Catalog.md) · [Searchable Web Directory](https://hqzhon.github.io/agent-skills-wiki/)
 
 | Skill | Summary | Upstream Repo | Added |
 | --- | --- | --- | --- |
+| [MCK PPT Design Skill](../entries/mck-ppt-design-skill.md) | 麦肯锡咨询风、70 种版式与代码校验的原生 PPTX 设计 Skill | [likaku/Mck-ppt-design-skill](https://github.com/likaku/Mck-ppt-design-skill) | 2026-12-26 |
 | [HireReady](../entries/hireready.md) | 求职全流程 Agent Skill：同岗对标体检、事实驱动改 Word 简历与人工确认投递 | [Charliecl-Lau/HireReady](https://github.com/Charliecl-Lau/HireReady) | 2026-12-25 |
 | [AI UGC Realism Skill](../entries/ai-ugc-realism-skill.md) | 手机实拍感 UGC 风格 AI 视频生成 Skill | [ESRHENG/ai-ugc-realism-skill](https://github.com/ESRHENG/ai-ugc-realism-skill) | 2026-12-25 |
 | [WebberZone Agent Skills](../entries/webberzone-agent-skills.md) | 法律研究、技术文档与 WordPress 性能审查 4 技能包 | [WebberZone/agent-skills](https://github.com/WebberZone/agent-skills) | 2026-12-25 |

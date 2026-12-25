@@ -3,10 +3,12 @@
 > Literature search, citation verification, LaTeX papers, bioinformatics, GIS, medical imaging, and engineering simulation.  
 > 文献检索、引用核查、LaTeX 论文写作、生物信息、医学影像、GIS 遥感与工程仿真。
 
-**160 skills** in this category · [← All Categories](README.md) · [Full Catalog](../Catalog.md) · [Searchable Web Directory](https://hqzhon.github.io/agent-skills-wiki/)
+**162 skills** in this category · [← All Categories](README.md) · [Full Catalog](../Catalog.md) · [Searchable Web Directory](https://hqzhon.github.io/agent-skills-wiki/)
 
 | Skill | Summary | Upstream Repo | Added |
 | --- | --- | --- | --- |
+| [AI Engineering from Scratch](../entries/ai-engineering-from-scratch.md) | 542 节从零手写 AI 工程课程与互动私教 Agent Skill | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 2026-12-26 |
+| [slide-maker](../entries/slides-maker.md) | 把论文、代码仓或文档直接转成可编辑原生 PPTX 的 Agent Skill | [addsumtech/slides_maker](https://github.com/addsumtech/slides_maker) | 2026-12-26 |
 | [teach-me-everything](../entries/teach-me-everything.md) | 把任意主题或笔记一键做成离线互动 HTML 教科书的 Agent Skill | [atharva557/teach-me-everything](https://github.com/atharva557/teach-me-everything) | 2026-12-25 |
 | [CCF Figure](../entries/ccf-figure.md) | AI/CS 顶会科研配图 Skill：7 类论文自动分型 × 11 种图示结构 | [Deepshare-Official/CCF-Figure](https://github.com/Deepshare-Official/CCF-Figure) | 2026-12-25 |
 | [Agentic Robot: dual-arm-control](../entries/agentic-robot.md) | 零训练策略、单 SKILL.md 闭环控制双臂机器人 | [Hu-xiao-max/agentic_robot](https://github.com/Hu-xiao-max/agentic_robot) | 2026-12-24 |

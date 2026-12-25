@@ -2,15 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://github.com/hqzhon/agent-skills-wiki/</id>
   <title>Agent Skills Wiki — Daily Scan Digests</title>
-  <subtitle>1009+ hand-picked agent skills (SKILL.md) mined from X 3x daily, each checked against its upstream GitHub repo.</subtitle>
+  <subtitle>1018+ hand-picked agent skills (SKILL.md) mined from X 3x daily, each checked against its upstream GitHub repo.</subtitle>
   <link href="https://hqzhon.github.io/agent-skills-wiki/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://hqzhon.github.io/agent-skills-wiki/" rel="alternate" type="text/html"/>
   <link href="https://github.com/hqzhon/agent-skills-wiki" rel="related" type="text/html"/>
-  <updated>2026-12-25T19:47:00+08:00</updated>
+  <updated>2026-12-26T07:52:00+08:00</updated>
   <author>
     <name>Jackie Zhong (@hqzhon)</name>
     <uri>https://github.com/hqzhon</uri>
   </author>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-26-0752.md</id>
+    <title>Scan Digest — 2026-12-26 07:52（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-26-0752.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-26T07:52:00+08:00</updated>
+    <summary type="text">1. **[Reverse API Engineer](../entries/reverse-api-engineer.md)** — 录制浏览器 HAR 流量自动逆向生成 Python/TS/Go 等 10 种语言的强类型 API 客户端（[kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)，11k★，MIT） · [@ArthurLiu0725](https://x.com/ArthurLiu0725/status/2136525909125464527)
+2. **[AI Engineering from Scratch](../entries/ai-engineering-from-scratch.md)** — 542 节、20 阶段从零手写 AI 工程课程，`npx skills add` 一行接入 Claude Code / Cursor / Codex 当互动私教（[rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)，84k★，MIT） · [@yaowenha](https://x.com/yaowenha/status/2136463657110269959)
+3. **[TypeUI DESIGN.md Extractor](../entries/design-md-chrome.md)** — 将任意参考网站的视觉样式一键抽取为 `DESIGN.md` / `SKILL.md` 蓝图的 Chrome 扩展（[bergside/design-md-chrome](https://github.com/bergside/design-md-chrome)，3.3k★，MIT） · [@lzwAR82](https://x.com/lzwAR82/status/2136466775390982333)
+4. **[slide-maker](../entries/slides-maker.md)** — 论文、代码仓或文档直出原生可编辑 `.pptx`，内置 30 套重制模板与 4 方案真实文案预览（[addsumtech/slides_maker](https://github.com/addsumtech/slides_maker)，768★，MIT） · [@zhouluobo](https://x.com/zhouluobo/status/2136463222412914834)
+5. **[MCK PPT Design Skill](../entries/mck-ppt-design-skill.md)** — 麦肯锡商业咨询风 PPT 设计系统，70 种版式、代码排版校验与 CJK 中文字体适配（[likaku/Mck-ppt-design-skill](https://github.com/likaku/Mck-ppt-design-skill)，382★，Apache-2.0） · [@zhouluobo](https://x.com/zhouluobo/status/2136463222412914834)
+6. **[film-sejarah](../entries/film-sejarah.md)** — 一句话驱动编程 Agent 全链路自动导演 1–10 分钟历史/传说短片（查史料、预算样片门禁、分镜、生视频、配音配乐与 -14 LUFS 混音直出 MP4，[setyamickala/film-sejarah](https://github.com/setyamickala/film-sejarah)，34★，MIT） · [@superfang119](https://x.com/superfang119/status/2136429360488059265)
+7. **[Conceptual Smooth Rigging](../entries/conceptual-smooth-rigging.md)** — Blender 角色绑骨、场景接触约束与多视角形变自动巡检修复 Agent Skill（[gokayfem/conceptual-smooth-rigging](https://github.com/gokayfem/conceptual-smooth-rigging)，23★） · [@wiwi_wangci](https://x.com/wiwi_wangci/status/2136596139403260131)
+8. **[Video Editing as Coding](../entries/video-editing-as-coding.md)** — `vecode` 把视频提升为可编辑 Blender 3D 场景代码，由多模态编程 Agent 改运镜/物体/物理后再交视频模型渲染，内置 `SKILL.md` 与 MCP（[nagara214/video-editing-as-coding](https://github.com/nagara214/video-editing-as-coding)，19★，Apache-2.0） · [@loAo319528](https://x.com/loAo319528/status/2136575461325197763)
+9. **[lowpoly-world-blender](../entries/lowpoly-world-blender.md)** — 提炼自 2,000+ 开源模型的 Blender 低多边形 `.glb` 资产 Build → Review → Audit → Package 独立 Agent Skill（[daftAI2026/lowpoly-world-blender](https://github.com/daftAI2026/lowpoly-world-blender)，MIT） · [@singkid9527](https://x.com/singkid9527/status/2136534339488026686)</summary>
+  </entry>
   <entry>
     <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-25-1947.md</id>
     <title>Scan Digest — 2026-12-25 19:47（Asia/Shanghai）</title>
@@ -476,17 +491,5 @@
     <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-10-1953.md" rel="alternate" type="text/html"/>
     <updated>2026-12-10T19:53:00+08:00</updated>
     <summary type="text">- [Salesforce Skills and Plugins Library](../entries/salesforce-skills.md) — Salesforce 官方技能与插件库：Apex、Flow、SOQL、LWC、Agentforce 等开发流程，仓库树 444 个 SKILL.md（顶层 skills/ 269 个）。介绍帖 [@shenge13993](https://x.com/shenge13993/status/2130985911446044953)（0 赞）；仓库 [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) 1,236★，Apache-2.0。与已收录的 Salesforce Labs Revenue Cloud 专项不是同一仓。</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-10-1350.md</id>
-    <title>2026-12-10 13:50 扫描摘要（Asia/Shanghai）</title>
-    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-10-1350.md" rel="alternate" type="text/html"/>
-    <updated>2026-12-10T13:50:00+08:00</updated>
-    <summary type="text">- [ReelCue](../entries/reelcue.md) — 参考视频配乐：按参考片的音乐风格给自己的片子写原创配乐、对点音效并保留对白，本地 Python + FFmpeg。介绍帖 [@samsom32450](https://x.com/samsom32450/status/2130895896267350224) 6 赞；仓库 198★，MIT（第三方采样另看授权），beta。
-- [givemotion](../entries/givemotion.md) — HTML + CSS + JS 写动效视频，虚拟时钟逐帧精确渲染；静态关键帧先当海报判断，再按 brief 逐拍审片出 MP4。介绍帖 [@samsom32450](https://x.com/samsom32450/status/2130900182116212905)；仓库 424★，MIT。
-- [Three.js Cinematic Skill](../entries/threejs-cinematic-skill.md) — 一张参考图 → 像电影镜头拍出来的实时 three.js 场景 / 预告片，附 12 镜头示例全源码与逐帧校验。介绍帖 [@fngly343149](https://x.com/fngly343149/status/2130902818471207310)；仓库 233★，MIT。
-- [Experience Engine Skill](../entries/experience-engine-skill.md) — 把《体验引擎 / Designing Games》整理成编码 agent 的游戏设计评审手册，10 份手册按问题路由。介绍帖 [@KOF97AI](https://x.com/KOF97AI/status/2130822944586858922) 2 赞；仓库 187★，MIT。
-- [Lightpanda Agent Skill](../entries/lightpanda-agent-skill.md) — 官方技能：让 agent 用轻量无头浏览器 Lightpanda 读网页、做自动化，讲清 MCP / CLI / CDP / WebDriver 与 PandaScript 怎么选。介绍帖 [@Dejavufs](https://x.com/Dejavufs/status/2130876901598408755)；技能仓 124★，Apache-2.0。
-- [Muse 主动学习 Skill](../entries/muse-active-learning.md) — 卡住先查记忆，再按需去官方文档 / GitHub 找方法，经用户确认后使用，满意才记录，达标才升级成独立 skill。介绍帖 [@zaihexx](https://x.com/zaihexx/status/2130890253032468528)（4 仓盘点）；仓库 304★，MIT。</summary>
   </entry>
 </feed>

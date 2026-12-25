@@ -1,5 +1,252 @@
 [
   {
+    "slug": "reverse-api-engineer",
+    "name": "Reverse API Engineer",
+    "summary": "录制浏览器 HAR 流量自动逆向生成强类型 API 客户端的 Agent Skill",
+    "category": "engineering-and-coding",
+    "categories": [
+      "engineering-and-coding",
+      "browser-and-automation"
+    ],
+    "tags": [
+      "api",
+      "reverse-engineering",
+      "har",
+      "scraping",
+      "playwright",
+      "chrome-mcp",
+      "cli",
+      "python",
+      "typescript",
+      "claude-code",
+      "codex",
+      "cursor"
+    ],
+    "upstream_repo": "kalil0321/reverse-api-engineer",
+    "source_url": "https://x.com/ArthurLiu0725/status/2136525909125464527",
+    "added_date": "2026-12-26",
+    "entry_path": "wiki/entries/reverse-api-engineer.md",
+    "github_url": "https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/entries/reverse-api-engineer.md"
+  },
+  {
+    "slug": "ai-engineering-from-scratch",
+    "name": "AI Engineering from Scratch",
+    "summary": "542 节从零手写 AI 工程课程与互动私教 Agent Skill",
+    "category": "engineering-and-coding",
+    "categories": [
+      "engineering-and-coding",
+      "research-and-science"
+    ],
+    "tags": [
+      "education",
+      "learning",
+      "ai-engineering",
+      "tutor",
+      "curriculum",
+      "python",
+      "typescript",
+      "rust",
+      "claude-code",
+      "codex",
+      "cursor",
+      "mit"
+    ],
+    "upstream_repo": "rohitg00/ai-engineering-from-scratch",
+    "source_url": "https://x.com/yaowenha/status/2136463657110269959",
+    "added_date": "2026-12-26",
+    "entry_path": "wiki/entries/ai-engineering-from-scratch.md",
+    "github_url": "https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/entries/ai-engineering-from-scratch.md"
+  },
+  {
+    "slug": "design-md-chrome",
+    "name": "TypeUI DESIGN.md Extractor",
+    "summary": "把任意网站设计规范一键抽取为 DESIGN.md / SKILL.md 的 Chrome 扩展",
+    "category": "design-and-ui",
+    "categories": [
+      "design-and-ui"
+    ],
+    "tags": [
+      "design",
+      "design-system",
+      "chrome-extension",
+      "design-md",
+      "ui",
+      "frontend",
+      "claude-code",
+      "codex",
+      "stitch",
+      "mit",
+      "skill"
+    ],
+    "upstream_repo": "bergside/design-md-chrome",
+    "source_url": "https://x.com/lzwAR82/status/2136466775390982333",
+    "added_date": "2026-12-26",
+    "entry_path": "wiki/entries/design-md-chrome.md",
+    "github_url": "https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/entries/design-md-chrome.md"
+  },
+  {
+    "slug": "slides-maker",
+    "name": "slide-maker",
+    "summary": "把论文、代码仓或文档直接转成可编辑原生 PPTX 的 Agent Skill",
+    "category": "design-and-ui",
+    "categories": [
+      "design-and-ui",
+      "research-and-science"
+    ],
+    "tags": [
+      "ppt",
+      "slides",
+      "pptx",
+      "presentation",
+      "templates",
+      "paper",
+      "claude-code",
+      "codex",
+      "mit",
+      "skill"
+    ],
+    "upstream_repo": "addsumtech/slides_maker",
+    "source_url": "https://x.com/zhouluobo/status/2136463222412914834",
+    "added_date": "2026-12-26",
+    "entry_path": "wiki/entries/slides-maker.md",
+    "github_url": "https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/entries/slides-maker.md"
+  },
+  {
+    "slug": "mck-ppt-design-skill",
+    "name": "MCK PPT Design Skill",
+    "summary": "麦肯锡咨询风、70 种版式与代码校验的原生 PPTX 设计 Skill",
+    "category": "design-and-ui",
+    "categories": [
+      "design-and-ui",
+      "finance-and-business"
+    ],
+    "tags": [
+      "ppt",
+      "slides",
+      "pptx",
+      "consulting",
+      "mckinsey",
+      "business",
+      "cjk",
+      "apache-2.0",
+      "skill"
+    ],
+    "upstream_repo": "likaku/Mck-ppt-design-skill",
+    "source_url": "https://x.com/zhouluobo/status/2136463222412914834",
+    "added_date": "2026-12-26",
+    "entry_path": "wiki/entries/mck-ppt-design-skill.md",
+    "github_url": "https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/entries/mck-ppt-design-skill.md"
+  },
+  {
+    "slug": "film-sejarah",
+    "name": "film-sejarah",
+    "summary": "让编程 Agent 全链路自动导演 1–10 分钟历史/传说短片的 Agent Skill",
+    "category": "video-and-media",
+    "categories": [
+      "video-and-media"
+    ],
+    "tags": [
+      "video",
+      "filmmaking",
+      "storytelling",
+      "tts",
+      "whisper",
+      "ffmpeg",
+      "audio",
+      "claude-code",
+      "codex",
+      "mit",
+      "skill"
+    ],
+    "upstream_repo": "setyamickala/film-sejarah",
+    "source_url": "https://x.com/superfang119/status/2136429360488059265",
+    "added_date": "2026-12-26",
+    "entry_path": "wiki/entries/film-sejarah.md",
+    "github_url": "https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/entries/film-sejarah.md"
+  },
+  {
+    "slug": "conceptual-smooth-rigging",
+    "name": "Conceptual Smooth Rigging",
+    "summary": "让 AI Agent 在 Blender 里自动绑骨、修穿模与多视角质检的 Skill",
+    "category": "video-and-media",
+    "categories": [
+      "video-and-media",
+      "engineering-and-coding"
+    ],
+    "tags": [
+      "blender",
+      "3d",
+      "rigging",
+      "animation",
+      "qa",
+      "character",
+      "claude-code",
+      "codex",
+      "skill"
+    ],
+    "upstream_repo": "gokayfem/conceptual-smooth-rigging",
+    "source_url": "https://x.com/wiwi_wangci/status/2136596139403260131",
+    "added_date": "2026-12-26",
+    "entry_path": "wiki/entries/conceptual-smooth-rigging.md",
+    "github_url": "https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/entries/conceptual-smooth-rigging.md"
+  },
+  {
+    "slug": "video-editing-as-coding",
+    "name": "Video Editing as Coding",
+    "summary": "把视频还原成 Blender 3D 场景代码再由 Agent 编辑重渲染的 Skill & MCP",
+    "category": "video-and-media",
+    "categories": [
+      "video-and-media",
+      "engineering-and-coding"
+    ],
+    "tags": [
+      "video",
+      "video-editing",
+      "blender",
+      "3d",
+      "mcp",
+      "multimodal",
+      "claude-code",
+      "codex",
+      "apache-2.0",
+      "skill"
+    ],
+    "upstream_repo": "nagara214/video-editing-as-coding",
+    "source_url": "https://x.com/loAo319528/status/2136575461325197763",
+    "added_date": "2026-12-26",
+    "entry_path": "wiki/entries/video-editing-as-coding.md",
+    "github_url": "https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/entries/video-editing-as-coding.md"
+  },
+  {
+    "slug": "lowpoly-world-blender",
+    "name": "lowpoly-world-blender",
+    "summary": "Blender 低多边形 3D 资产建模、质检与 glTF 打包 Agent Skill",
+    "category": "video-and-media",
+    "categories": [
+      "video-and-media",
+      "engineering-and-coding"
+    ],
+    "tags": [
+      "blender",
+      "3d",
+      "lowpoly",
+      "gltf",
+      "glb",
+      "game-assets",
+      "qa",
+      "claude-code",
+      "codex",
+      "cursor",
+      "mit",
+      "skill"
+    ],
+    "upstream_repo": "daftAI2026/lowpoly-world-blender",
+    "source_url": "https://x.com/singkid9527/status/2136534339488026686",
+    "added_date": "2026-12-26",
+    "entry_path": "wiki/entries/lowpoly-world-blender.md",
+    "github_url": "https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/entries/lowpoly-world-blender.md"
+  },
+  {
     "slug": "teach-me-everything",
     "name": "teach-me-everything",
     "summary": "把任意主题或笔记一键做成离线互动 HTML 教科书的 Agent Skill",

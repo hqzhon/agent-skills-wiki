@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agent Skills Wiki — 1009+ Hand-Picked AI Agent Skills</title>
+  <meta name="description" content="1009+ hand-picked, installable agent skills (SKILL.md) for Claude Code, Codex, Cursor &amp; Gemini CLI — each checked against its upstream GitHub repo.">
+  <link rel="alternate" type="application/atom+xml" title="Agent Skills Wiki Digests" href="./feed.xml">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f6f8fa;
+      --card: #ffffff;
+      --border: #d8dee4;
+      --text: #1f2328;
+      --muted: #59636e;
+      --accent: #0969da;
+      --accent-soft: #ddf4ff;
+      --sec-bg: #fff8c5;
+      --sec-border: #d4a72c;
+      --sec-text: #7d4e00;
+      --pill-bg: #eff2f5;
+      --pill-active: #1f2328;
+      --pill-active-text: #ffffff;
+      --shadow: 0 1px 2px rgba(31, 35, 40, 0.05);
+    }
+    [data-theme="dark"] {
+      --bg: #0d1117;
+      --surface: #161b22;
+      --card: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+      --accent-soft: #1f334d;
+      --sec-bg: #2b2111;
+      --sec-border: #9e6a03;
+      --sec-text: #f2cc60;
+      --pill-bg: #21262d;
+      --pill-active: #e6edf3;
+      --pill-active-text: #0d1117;
+      --shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans SC", Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 18px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: var(--surface);
+      padding: 20px 0 18px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .badge {
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 6px 11px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .btn:hover { border-color: var(--accent); text-decoration: none; }
+    .subtitle {
+      margin: 0 0 10px;
+      color: var(--muted);
+      font-size: 0.96rem;
+      max-width: 820px;
+    }
+    .trust-note {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.84rem;
+      padding: 6px 11px;
+      border-radius: 8px;
+      background: var(--sec-bg);
+      border: 1px solid var(--sec-border);
+      color: var(--sec-text);
+    }
+    .controls {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 0 12px;
+    }
+    .search-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .search-input {
+      flex: 1 1 280px;
+      padding: 10px 14px;
+      font-size: 0.96rem;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--card);
+      color: var(--text);
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+    select.sort-select {
+      padding: 10px 12px;
+      font-size: 0.9rem;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--card);
+      color: var(--text);
+      cursor: pointer;
+    }
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .pill {
+      border: 1px solid transparent;
+      background: var(--pill-bg);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font-size: 0.82rem;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .pill:hover { border-color: var(--accent); }
+    .pill.active {
+      background: var(--pill-active);
+      color: var(--pill-active-text);
+      font-weight: 600;
+    }
+    .pill.sec-highlight {
+      border-color: var(--sec-border);
+      background: var(--sec-bg);
+      color: var(--sec-text);
+    }
+    .pill.sec-highlight.active {
+      background: var(--sec-border);
+      color: #ffffff;
+    }
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 0 8px;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 14px;
+      padding-bottom: 24px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .card-title {
+      font-size: 1rem;
+      font-weight: 650;
+      color: var(--text);
+      word-break: break-word;
+    }
+    .card-date {
+      font-size: 0.76rem;
+      color: var(--muted);
+      white-space: nowrap;
+      padding-top: 2px;
+    }
+    .card-summary {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .card-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+    .tag {
+      font-size: 0.74rem;
+      padding: 1px 7px;
+      border-radius: 6px;
+      background: var(--pill-bg);
+      color: var(--muted);
+    }
+    .card-links {
+      margin-top: auto;
+      padding-top: 6px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.82rem;
+    }
+    .load-more-wrap {
+      text-align: center;
+      padding: 8px 0 36px;
+    }
+    .load-more {
+      padding: 10px 22px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+    }
+    .load-more:hover { border-color: var(--accent); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 20px 0 32px;
+      font-size: 0.84rem;
+      color: var(--muted);
+      text-align: center;
+    }
+    @media (max-width: 600px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="topbar">
+        <div class="brand">
+          <span>Agent Skills Wiki</span>
+          <span class="badge" id="totalBadge">1009 skills</span>
+        </div>
+        <div class="actions">
+          <a class="btn" href="https://github.com/hqzhon/agent-skills-wiki" target="_blank" rel="noopener">⭐ GitHub</a>
+          <a class="btn" href="./feed.xml" target="_blank" rel="noopener">📡 Atom Feed</a>
+          <a class="btn" href="./index.json" target="_blank" rel="noopener">{} JSON</a>
+          <button class="btn" id="langToggle" type="button">EN / 中文</button>
+          <button class="btn" id="themeToggle" type="button" aria-label="Toggle theme">🌓</button>
+        </div>
+      </div>
+      <p class="subtitle" id="subtitleText"></p>
+      <div class="trust-note" id="trustNote"></div>
+    </div>
+  </header>
+
+  <section class="controls">
+    <div class="wrap">
+      <div class="search-row">
+        <input id="searchInput" class="search-input" type="search" autocomplete="off">
+        <select id="sortSelect" class="sort-select" aria-label="Sort">
+          <option value="newest"></option>
+          <option value="az"></option>
+        </select>
+      </div>
+      <div class="pills" id="categoryPills"></div>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <div class="meta-bar">
+      <span id="resultCount">Loading…</span>
+      <span id="updatedInfo">Updated: 2026-12-25</span>
+    </div>
+    <div class="grid" id="skillGrid"></div>
+    <div class="load-more-wrap">
+      <button class="load-more" id="loadMoreBtn" type="button" hidden></button>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span id="footerText"></span> ·
+      <a href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/Catalog.md" target="_blank" rel="noopener">Catalog.md</a> ·
+      <a href="https://github.com/hqzhon/agent-skills-wiki/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">Submit a Skill</a> ·
+      <a href="https://github.com/hqzhon/agent-skills-wiki/blob/main/LICENSE" target="_blank" rel="noopener">CC BY 4.0</a>
+    </div>
+  </footer>
+
+  <script>
+    var CATEGORIES = [{"slug": "security-and-vetting", "en": "Security & Skill Vetting", "zh": "安全、审计与技能排雷", "icon": "🛡️"}, {"slug": "official-and-vendor", "en": "Official & Vendor Packs", "zh": "官方与厂商技能包", "icon": "🏢"}, {"slug": "video-and-media", "en": "Video, 3D & Creative Media", "zh": "视频、3D 与创意媒体", "icon": "🎬"}, {"slug": "design-and-ui", "en": "Design, UI & Visual Craft", "zh": "设计、UI 与视觉品味", "icon": "🎨"}, {"slug": "research-and-science", "en": "Research, Academic & Science", "zh": "科研、学术与科学计算", "icon": "🔬"}, {"slug": "finance-and-business", "en": "Finance, Investing & Business", "zh": "金融、投研与商业决策", "icon": "💹"}, {"slug": "marketing-and-growth", "en": "Marketing, SEO & Content Growth", "zh": "营销、SEO 与内容增长", "icon": "📣"}, {"slug": "browser-and-automation", "en": "Browser, Desktop & Device Automation", "zh": "浏览器、桌面与设备自动化", "icon": "🤖"}, {"slug": "agent-meta-and-workflows", "en": "Agent Meta, Memory & Skill Authoring", "zh": "Agent 元技能、记忆与多 Agent 编排", "icon": "🧠"}, {"slug": "writing-and-productivity", "en": "Writing, Docs & Personal Productivity", "zh": "写作、文档与个人效率", "icon": "✍️"}, {"slug": "engineering-and-coding", "en": "Engineering, Coding & DevOps", "zh": "工程、编程与 DevOps", "icon": "⚙️"}];
+    var LAST_DATE = "2026-12-25";
+    var I18N = {
+      zh: {
+        subtitle: "面向 Claude Code、Codex、Cursor、Gemini CLI 的人工精选 Agent Skills（SKILL.md）百科，每天 3 次从 X 挖掘增量更新，中英文创作者全覆盖。",
+        trust: "🛡️ 每条收录均核验上游 GitHub 仓库与原帖来源（非安全审计担保，安装第三方 Skill 前请先自查 SKILL.md 与脚本）。",
+        searchPlaceholder: "搜索技能名称、简介、标签、slug 或 GitHub 仓库…（如 blender / security / remotion / 小红书）",
+        sortNewest: "按收录时间（最新优先）",
+        sortAZ: "按名称（A → Z）",
+        allCat: "全部",
+        showing: function(n, total) { return "共匹配 " + n + " 条（总库 " + total + " 条）"; },
+        updated: function(d) { return "最近更新：" + d + " · 每天 8:00 / 14:00 / 20:00 (UTC+8)"; },
+        entryLink: "📄 条目详情",
+        repoLink: "📦 上游仓库",
+        postLink: "🔗 原帖",
+        loadMore: function(rem) { return "加载更多（剩余 " + rem + " 条）"; },
+        empty: "没有找到匹配的 Skill，试试换个关键词或切换分类。",
+        footer: "Agent Skills Wiki — 逐条核验上游仓库的开放技能目录",
+        langBtn: "English"
+      },
+      en: {
+        subtitle: "Hand-picked, installable agent skills (SKILL.md) for Claude Code, Codex, Cursor & Gemini CLI — mined from X 3× daily, covering both English and Chinese creators.",
+        trust: "🛡️ Each entry is checked against its upstream GitHub repo & source post (curated, not security-audited — always review SKILL.md and scripts before installing).",
+        searchPlaceholder: "Search by name, summary, tag, slug, or GitHub repo… (e.g. blender, security, remotion, mcp)",
+        sortNewest: "Newest first",
+        sortAZ: "Name (A → Z)",
+        allCat: "All",
+        showing: function(n, total) { return "Showing " + n + " of " + total + " skills"; },
+        updated: function(d) { return "Last updated: " + d + " · Scanned 3× daily (UTC+8)"; },
+        entryLink: "📄 Entry",
+        repoLink: "📦 Upstream Repo",
+        postLink: "🔗 Source Post",
+        loadMore: function(rem) { return "Load more (" + rem + " remaining)"; },
+        empty: "No matching skills found. Try another keyword or clear the category filter.",
+        footer: "Agent Skills Wiki — upstream-checked directory of installable agent skills",
+        langBtn: "中文"
+      }
+    };
+
+    var allSkills = [];
+    var filtered = [];
+    var activeCategory = "all";
+    var query = "";
+    var sortMode = "newest";
+    var shown = 60;
+    var PAGE_SIZE = 60;
+    var lang = localStorage.getItem("asw_lang") || ((navigator.language || "").toLowerCase().indexOf("zh") === 0 ? "zh" : "en");
+
+    function initTheme() {
+      var saved = localStorage.getItem("asw_theme");
+      var dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+    }
+    initTheme();
+
+    document.getElementById("themeToggle").addEventListener("click", function() {
+      var cur = document.documentElement.getAttribute("data-theme");
+      var next = cur === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      localStorage.setItem("asw_theme", next);
+    });
+
+    document.getElementById("langToggle").addEventListener("click", function() {
+      lang = lang === "zh" ? "en" : "zh";
+      localStorage.setItem("asw_lang", lang);
+      renderChrome();
+      renderPills();
+      renderGrid();
+    });
+
+    function esc(s) {
+      return String(s || "").replace(/[&<>"']/g, function(c) {
+        return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
+      });
+    }
+
+    function renderChrome() {
+      var t = I18N[lang];
+      document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+      document.getElementById("subtitleText").textContent = t.subtitle;
+      document.getElementById("trustNote").textContent = t.trust;
+      document.getElementById("searchInput").placeholder = t.searchPlaceholder;
+      document.getElementById("sortSelect").options[0].textContent = t.sortNewest;
+      document.getElementById("sortSelect").options[1].textContent = t.sortAZ;
+      document.getElementById("updatedInfo").textContent = t.updated(LAST_DATE);
+      document.getElementById("footerText").textContent = t.footer;
+      document.getElementById("langToggle").textContent = t.langBtn;
+    }
+
+    function countForCategory(slug) {
+      if (slug === "all") return allSkills.length;
+      return allSkills.filter(function(s) { return (s.categories || [s.category]).indexOf(slug) !== -1; }).length;
+    }
+
+    function renderPills() {
+      var t = I18N[lang];
+      var box = document.getElementById("categoryPills");
+      var items = [{ slug: "all", label: t.allCat + " (" + allSkills.length + ")", sec: false }];
+      for (var i = 0; i < CATEGORIES.length; i++) {
+        var c = CATEGORIES[i];
+        var cnt = countForCategory(c.slug);
+        items.push({
+          slug: c.slug,
+          label: c.icon + " " + (lang === "zh" ? c.zh : c.en) + " (" + cnt + ")",
+          sec: c.slug === "security-and-vetting"
+        });
+      }
+      box.innerHTML = items.map(function(it) {
+        var cls = ["pill", it.sec ? "sec-highlight" : "", activeCategory === it.slug ? "active" : ""].filter(Boolean).join(" ");
+        return '<button type="button" class="' + cls + '" data-cat="' + it.slug + '">' + esc(it.label) + '</button>';
+      }).join("");
+      box.querySelectorAll("button").forEach(function(btn) {
+        btn.addEventListener("click", function() {
+          activeCategory = btn.dataset.cat;
+          shown = PAGE_SIZE;
+          renderPills();
+          applyFilter();
+        });
+      });
+    }
+
+    function applyFilter() {
+      var q = query.trim().toLowerCase();
+      var tokens = q ? q.split(/\s+/).filter(Boolean) : [];
+      filtered = allSkills.filter(function(s) {
+        if (activeCategory !== "all" && (s.categories || [s.category]).indexOf(activeCategory) === -1) return false;
+        if (!tokens.length) return true;
+        var hay = s._hay;
+        return tokens.every(function(tk) { return hay.indexOf(tk) !== -1; });
+      });
+      if (sortMode === "az") {
+        filtered.sort(function(a, b) { return a.name.localeCompare(b.name, undefined, { sensitivity: "base" }); });
+      } else {
+        filtered.sort(function(a, b) { return b.added_date.localeCompare(a.added_date) || a.slug.localeCompare(b.slug); });
+      }
+      renderGrid();
+    }
+
+    function renderGrid() {
+      var t = I18N[lang];
+      document.getElementById("resultCount").textContent = t.showing(filtered.length, allSkills.length);
+      var grid = document.getElementById("skillGrid");
+      var btn = document.getElementById("loadMoreBtn");
+      if (!filtered.length) {
+        grid.innerHTML = '<p style="grid-column:1/-1;color:var(--muted);padding:24px 0;">' + esc(t.empty) + '</p>';
+        btn.hidden = true;
+        return;
+      }
+      var slice = filtered.slice(0, shown);
+      grid.innerHTML = slice.map(function(s) {
+        var tags = (s.tags || []).slice(0, 5).map(function(tg) { return '<span class="tag">' + esc(tg) + '</span>'; }).join("");
+        var repoHtml = s.upstream_repo
+          ? '<a href="https://github.com/' + esc(s.upstream_repo) + '" target="_blank" rel="noopener">' + esc(t.repoLink) + '</a>'
+          : "";
+        var postHtml = s.source_url
+          ? '<a href="' + esc(s.source_url) + '" target="_blank" rel="noopener">' + esc(t.postLink) + '</a>'
+          : "";
+        return '<article class="card">' +
+          '<div class="card-head">' +
+            '<a class="card-title" href="' + esc(s.github_url) + '" target="_blank" rel="noopener">' + esc(s.name) + '</a>' +
+            '<span class="card-date">' + esc(s.added_date) + '</span>' +
+          '</div>' +
+          '<p class="card-summary">' + esc(s.summary) + '</p>' +
+          '<div class="card-tags">' + tags + '</div>' +
+          '<div class="card-links">' +
+            '<a href="' + esc(s.github_url) + '" target="_blank" rel="noopener">' + esc(t.entryLink) + '</a>' +
+            repoHtml + postHtml +
+          '</div>' +
+        '</article>';
+      }).join("");
+
+      var rem = filtered.length - slice.length;
+      if (rem > 0) {
+        btn.hidden = false;
+        btn.textContent = t.loadMore(rem);
+      } else {
+        btn.hidden = true;
+      }
+    }
+
+    document.getElementById("searchInput").addEventListener("input", function(e) {
+      query = e.target.value;
+      shown = PAGE_SIZE;
+      applyFilter();
+    });
+    document.getElementById("sortSelect").addEventListener("change", function(e) {
+      sortMode = e.target.value;
+      shown = PAGE_SIZE;
+      applyFilter();
+    });
+    document.getElementById("loadMoreBtn").addEventListener("click", function() {
+      shown += PAGE_SIZE;
+      renderGrid();
+    });
+
+    renderChrome();
+    fetch("./index.json")
+      .then(function(r) { return r.json(); })
+      .then(function(data) {
+        allSkills = data.map(function(s) {
+          s._hay = (s.name + " " + s.summary + " " + s.slug + " " + (s.upstream_repo || "") + " " + (s.tags || []).join(" ")).toLowerCase();
+          return s;
+        });
+        document.getElementById("totalBadge").textContent = allSkills.length + " skills";
+        renderPills();
+        applyFilter();
+      })
+      .catch(function(err) {
+        document.getElementById("resultCount").textContent = "Failed to load index.json: " + err;
+      });
+  <\/script>
+</body>
+</html>

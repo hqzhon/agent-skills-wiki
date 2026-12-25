@@ -1,0 +1,492 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://github.com/hqzhon/agent-skills-wiki/</id>
+  <title>Agent Skills Wiki — Daily Scan Digests</title>
+  <subtitle>1009+ hand-picked agent skills (SKILL.md) mined from X 3x daily, each checked against its upstream GitHub repo.</subtitle>
+  <link href="https://hqzhon.github.io/agent-skills-wiki/feed.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://hqzhon.github.io/agent-skills-wiki/" rel="alternate" type="text/html"/>
+  <link href="https://github.com/hqzhon/agent-skills-wiki" rel="related" type="text/html"/>
+  <updated>2026-12-25T19:47:00+08:00</updated>
+  <author>
+    <name>Jackie Zhong (@hqzhon)</name>
+    <uri>https://github.com/hqzhon</uri>
+  </author>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-25-1947.md</id>
+    <title>Scan Digest — 2026-12-25 19:47（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-25-1947.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-25T19:47:00+08:00</updated>
+    <summary type="text">1. **[teach-me-everything](../entries/teach-me-everything.md)** — 把任意主题、笔记、课件或真题生成单文件离线互动 HTML 教科书，支持简明/详细/ELI5 三档切换、交互式模拟器、间隔重复闪卡与定时模拟考（[atharva557/teach-me-everything](https://github.com/atharva557/teach-me-everything)，190★，MIT） · [@GitHub_Daily](https://x.com/GitHub_Daily/status/2136363826186793428)
+2. **[video-prompting-skill](../entries/video-prompting-skill.md)** — 面向 MiniMax H3 / Seedance 2.0–2.6 / Veo 3/3.1 / LTX-2–2.5 / Wan 2.2 / Ovi 的视频提示词起草与角色一致表 Agent Skill（[Square-Zero-Labs/video-prompting-skill](https://github.com/Square-Zero-Labs/video-prompting-skill)，209★，Apache-2.0） · [@dking_ai](https://x.com/dking_ai/status/2136362374198358253)
+3. **[svgdiagram](../entries/svgdiagram.md)** — 1,073 套出版级 SVG 图表模板的本地确定性渲染 Skill / CLI / stdio MCP，Agent 填 JSON、本地算字宽与排版，零网络零文字重叠（[tonyzedginidze/svgdiagram](https://github.com/tonyzedginidze/svgdiagram)，324★，AGPL-3.0，生成的 SVG 无限制） · [@Rick6563](https://x.com/Rick6563/status/2136362359358714076)
+4. **[Code2Image Master](../entries/code2image-master.md)** — 101 种风格 × 61 种绘图技法 × 31 款字体 × 8 种语言的代码绘艺 `SKILL.md`，先草图后精修可编辑艺术作品（[Correr-Zhou/code2image-master](https://github.com/Correr-Zhou/code2image-master)，Apache-2.0） · [@fngly343149](https://x.com/fngly343149/status/2136391362333540454)
+5. **[Claude Code &amp; Cursor Guardrails Starter Kit](../entries/claude-code-guardrails-kit.md)** — 即插即用的权限矩阵、分支感知 `exit 2` `PreToolUse` 安全钩子（防 `rm -rf`/读 `.env`/直推 `main`）、PR 审查 `SKILL.md` 与 `&lt;35` 行 `AGENTS.md`（[wei1212wei/claude-code-guardrails-kit](https://github.com/wei1212wei/claude-code-guardrails-kit)，MIT） · [@wei1212wei](https://x.com/wei1212wei/status/2136387624449560882)
+6. **[Blocky Animation Skill](../entries/blocky-animation-skill.md)** — 菜单式交互选角色/故事/场景/配音（或照片转角色），纯代码 + Node/Python/ffmpeg 生成 30 秒竖屏方块 3D 短视频的 Claude Skill（[wtfdivyanshh/blocky-animation-skill](https://github.com/wtfdivyanshh/blocky-animation-skill)） · [@wtfdivyanshh](https://x.com/wtfdivyanshh/status/2136420176551989544)
+7. **[Motion MCP](../entries/motion-mcp.md)** — 感知现有代码库的 AI 原生跨端动画引擎与 Agent Skill（React / RN / Flutter / Unity / Three.js / R3F，含 SceneDoc 编译、verify-repair 审查循环与 Diff 审批，[itsoumya-d/motion-mcp](https://github.com/itsoumya-d/motion-mcp)，Apache-2.0） · [@Its_Soumyad](https://x.com/Its_Soumyad/status/2136393352123994342)
+8. **[Muse Hub](../entries/muse-hub.md)** — Meta Muse AI 开源技能与模板工具箱（15 个专家助手包、5,200+ 技能、近 400 工作流、550+ 任务模板、273 连接器与 Space 模板，[Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub)，39★，MIT） · [@0xlaozhang](https://x.com/0xlaozhang/status/2136381321459200139)</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-25-1354.md</id>
+    <title>Scan Digest — 2026-12-25 13:54（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-25-1354.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-25T13:54:00+08:00</updated>
+    <summary type="text">1. **[skillvet](../entries/skillvet.md)** — 零依赖 Python 标准库 Agent Skill 供应链防火墙（`PreToolUse` 拦截、防自删主机取证、fail-closed `safe-add` 与静态扫描，[wasabihu/skillvet](https://github.com/wasabihu/skillvet)，MIT） · [@wasabi1029](https://x.com/wasabi1029/status/2136332359607922697)
+2. **[agentaudit](../entries/agentaudit.md)** — 在 VS Code / Cursor / AI Agent 打开陌生仓库前静态审计自动运行任务、伪装脚本、git hooks、MCP 与权限配置（[abdelrahmanwesamgad/agentaudit](https://github.com/abdelrahmanwesamgad/agentaudit)，MIT） · [@fngly343149](https://x.com/fngly343149/status/2136269412269433304)
+3. **[Nano Code2Video](../entries/nano-code2video.md)** — NVIDIA Research 官方开源的代码驱动 Blender 3D 建景、运镜与音效合成 Agent Skill + 多 Agent 渲染编排（[NVlabs/nanolize](https://github.com/NVlabs/nanolize)，Apache-2.0） · [@liuliwan888](https://x.com/liuliwan888/status/2136265796536172750)
+4. **[CCF Figure](../entries/ccf-figure.md)** — 面向 AI/CS 顶会顶刊的科研配图 Agent Skill，按 7 类论文自动匹配 11 种图示结构并内置五大翻车自检清单（[Deepshare-Official/CCF-Figure](https://github.com/Deepshare-Official/CCF-Figure)，MIT） · [@IntimacyLabX](https://x.com/IntimacyLabX/status/2136250570969415858)
+5. **[Anchor Modeling Skill](../entries/anchor-modeling-skill.md)** — 面向任意 SQL 数据库与 Agent 的 Anchor Modeling 全生命周期建模技能（逆向、领域对话设计、多方言时态 DDL 与幂等加载，[roenbaeck/anchor-modeling-skill](https://github.com/roenbaeck/anchor-modeling-skill)，MIT） · [@Ldataengineer](https://x.com/Ldataengineer/status/2136282871060910231)
+6. **[no-slop-design](../entries/no-slop-design.md)** — 强调先调研参考、立 Design Tokens、跨页反重复检查与交付前自评分的前端反 AI 味设计 Skill（[agshinrajabov/no-slop-design](https://github.com/agshinrajabov/no-slop-design)，MIT） · [@RealMarvelX](https://x.com/RealMarvelX/status/2136337603599200563)
+7. **[Oil Video](../entries/oil-video.md)** — 面向 Claude Code / Codex / Cursor 的 Motion Graphics 动态图形视频 Skill，聚焦镜头转场与声音对齐，MIT 免费版内置 3 套可商用风格（[oil-oil/oil-video](https://github.com/oil-oil/oil-video)，MIT） · [@yuanyao001](https://x.com/yuanyao001/status/2136316741768950210)
+8. **[memory-curator](../entries/memory-curator.md)** — 零代码纯自然语言 `MEMORY.md` 长期记忆整理 Skill，统一时间戳事实、按 7 大使用场景归类并对过期项做留观与人工确认删除（[Rick-newbit/memory-curator](https://github.com/Rick-newbit/memory-curator)，MIT） · [@iiiyyuuuax](https://x.com/iiiyyuuuax/status/2136318266461086196)
+9. **[HireReady](../entries/hireready.md)** — 面向求职者的三合一 Agent Skill（同岗简历对标、事实驱动 Word 简历改写、预填表单但由本人提交，支持中英文，[Charliecl-Lau/HireReady](https://github.com/Charliecl-Lau/HireReady)，MIT） · [@fngly343149](https://x.com/fngly343149/status/2136262983013822653)
+10. **[Tressform](../entries/tressform.md)** — Blender 二次元风格化连续薄面头发建模 Agent Skill（`/tref`，开放四边面控制网格 + V0.3 全发区发流规划与跨模型实测，[Lynays/tressform](https://github.com/Lynays/tressform)） · [@fngly343149](https://x.com/fngly343149/status/2136288128294060104)
+11. **[geminify-skill](../entries/geminify-skill.md)** — 把 Claude `SKILL.md` 自动转换成干净可用的 Gemini Web App 技能（支持 `uvx` 零安装 CLI，[adamsundana/geminify-skill](https://github.com/adamsundana/geminify-skill)，MIT） · [@AdamSundana](https://x.com/AdamSundana/status/2136317507820826824)
+12. **[Google AI 2026 Skills](../entries/google-ai-2026-skills.md)** — 将 Google 2026 年度 70 条官方 AI 技巧及背后 88 篇一手文档蒸馏为 9 个渐进式披露模块化 Agent Skills（[vincentqyw/google-ai-2026-skills](https://github.com/vincentqyw/google-ai-2026-skills)） · [@AlphaRealcat](https://x.com/AlphaRealcat/status/2136280453976142150)</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-25-0746.md</id>
+    <title>Scan Digest — 2026-12-25 07:46（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-25-0746.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-25T07:46:00+08:00</updated>
+    <summary type="text">1. **[GameDev Craft](../entries/gamedev-craft.md)** — 20 个纯 Markdown 零脚本游戏开发与手感调试 Agent Skills + 60 条实战试玩清单（[ndragun92/gamedev-craft](https://github.com/ndragun92/gamedev-craft)，MIT）· [@nemanjadragun](https://x.com/nemanjadragun/status/2136177213427118096)
+2. **[taper](../entries/taper.md)** — 面向 AI Agent 的 Rust 参数化 3D 实体建模引擎，导出 STEP/GLB/STL/OBJ 并自带官方 Agent Skill 与 WASM/CLI（[kaitoi-labs/taper](https://github.com/kaitoi-labs/taper)，GPL-3.0）· [@hsianghui](https://x.com/hsianghui/status/2136227767238996336)
+3. **[AI UGC Realism Skill](../entries/ai-ugc-realism-skill.md)** — 手机实拍感 UGC 风格 AI 视频 Agent Skill（6 条真实感规则、角色设定图、产品参考图与十段式提示词，[ESRHENG/ai-ugc-realism-skill](https://github.com/ESRHENG/ai-ugc-realism-skill)，MIT）· [@esrhengwu](https://x.com/esrhengwu/status/2136156518479503655)
+4. **[WebberZone Agent Skills](../entries/webberzone-agent-skills.md)** — 4 个模型无关独立 Markdown Playbook：`legal-counsel`、`docs-style`、`docs-update`、`wp-query-modern`（[WebberZone/agent-skills](https://github.com/WebberZone/agent-skills)，MIT）· [@ajaydsouza](https://x.com/ajaydsouza/status/2136123294797709544)
+5. **[Comprehension-First Agent Skills](../entries/comprehension-first-skills.md)** — 带强制 STOP 门禁与压力测试前后对比的全 SDLC 理解优先工程技能集（[itzsrikanth/skills](https://github.com/itzsrikanth/skills)）· [@Srikanth650](https://x.com/Srikanth650/status/2136174940382765219)
+6. **[Ad Spy Skill](../entries/ad-spy-skill.md)** — Claude Code 竞品 Meta 广告库情报 Skill（`/ad-spy`）：增量抓取在投素材、转录视频钩子与脚本、按投放时长筛长跑素材并输出改编角度（[tenfoldmarc/ad-spy-skill](https://github.com/tenfoldmarc/ad-spy-skill)）· [@pixclipper](https://x.com/pixclipper/status/2136168636700369068)
+7. **[tldr-strip](../entries/tldr-strip.md)** — 文章/长帖转 4:5 色块视觉 TL;DR 轮播图（`2160×2700` PNG）的 Agent Skill + CLI + 免登录 Web Studio（[yudawdev/tldr-strip](https://github.com/yudawdev/tldr-strip)，MIT）· [@little_midas](https://x.com/little_midas/status/2136092115763696028)
+8. **[AWS Labs AI-DLC Workflows](../entries/aidlc-workflows.md)** — AWS Labs 官方跨 Harness 自适应软件交付工作流规则引擎，原生适配 Claude Code / Kiro / Codex / Cursor / Copilot（[awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows)，MIT-0）· [@ShippedDesk](https://x.com/ShippedDesk/status/2136084923509256268)
+9. **[Novium Agent Skill](../entries/novium-agent-skill.md)** — 路由优先的 11 专科编程操作员 Skill，支持引用记忆、$0 本地离线档与 105/105 Mock A/B 评测（[Invarisum/Novium-Agent-skill](https://github.com/Invarisum/Novium-Agent-skill)，MIT）· [@Invarisum](https://x.com/Invarisum/status/2136083994693546206)</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-24-1945.md</id>
+    <title>Scan Digest — 2026-12-24 19:45（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-24-1945.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-24T19:45:00+08:00</updated>
+    <summary type="text">1. **[Agent Skills for Symfony](../entries/agent-skills-for-symfony.md)** — 6 个经前后对比评测验证的 Symfony / Doctrine / PHPUnit / SemVer 专家 Skill（[jul6art/agent-skills-for-symfony](https://github.com/jul6art/agent-skills-for-symfony)，MIT）· [@jul6art](https://x.com/jul6art/status/2136046155339333849)
+2. **[Databento L1 Guard](../entries/databento-l1-guard.md)** — Databento 行情请求费用预检、Live/Historical DBN 差异核查与脱敏 L2 工单 Skill（[datureezy/DatabentoSkills](https://github.com/datureezy/DatabentoSkills)）· [@ClaireV700](https://x.com/ClaireV700/status/2136054693910749259)
+3. **[kuroko](../entries/kuroko.md)** — 本地优先零明文凭证库 + 隔离浏览器运行时 CLI + `SKILL.md` 中间件，Zero MCP（[sh2001sh/kuroko](https://github.com/sh2001sh/kuroko)，MIT）· [@9U58nYrVzG38231](https://x.com/9U58nYrVzG38231/status/2136006403626029162)
+4. **[Paywall Expert](../entries/paywall-expert.md)** — 订阅 App 付费墙与定价决策 Skill，内置零依赖 Python 计算器，覆盖 A/B 检验、涨价盈亏平衡、截图审计与 App Review 风险（[ABurakk/paywall-expert](https://github.com/ABurakk/paywall-expert)，MIT）· [@grok](https://x.com/grok/status/2136052122848276481)
+5. **[Roots &amp; Fruit Skills](../entries/roots-and-fruit-skills.md)** — 营销 GEO/SEO（Fan-Out、Information Gain、内容盘点）与产品发布 `keep-a-changelog`（含 WordPress `readme.txt` 同步）工作流套件（[Roots-and-Fruit/skills](https://github.com/Roots-and-Fruit/skills)，MIT）· [@Within_WP](https://x.com/Within_WP/status/2136054281832935757)
+6. **[shader-anime](../entries/shader-anime.md)** — 纯 GLSL 片元着色器实时绘制与骨骼驱动二次元动画短片 Skill，含盲审修复循环，输出 MP4 + 单文件 HTML（[ChetasLua/shader-anime](https://github.com/ChetasLua/shader-anime)，MIT）· [@IntimacyLabX](https://x.com/IntimacyLabX/status/2135978783618510969)
+7. **[viral-hook-launch](../entries/viral-hook-launch.md)** — 输入一个官网 URL 自动抓取品牌资产并用 Remotion 渲染 7 秒 30 镜头 1080p 60fps 发布短片（[atharvamhaske/viral-hook-launch](https://github.com/atharvamhaske/viral-hook-launch)，MIT）· [@zyvre_ic](https://x.com/zyvre_ic/status/2136054412170690775)</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-24-1353.md</id>
+    <title>2026-12-24 13:53 扫描摘要（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-24-1353.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-24T13:53:00+08:00</updated>
+    <summary type="text">- [agentic-robot](../entries/agentic-robot.md) — 零训练策略、零遥操作，仅靠单个 `skills/dual-arm-control/SKILL.md` 让多模态 Agent 以「look → one small checked move → look again」视觉闭环控制真实/仿真双臂机器人（MIT）。来源 [@huxiao93612565](https://x.com/huxiao93612565/status/2135922642209390907)。
+- [ai-paper-writing](../entries/ai-paper-writing.md) — 适配 Codex / Claude Code / Kimi Code 的 AI 论文写作与审查 Skill（v0.2.0，CC BY 4.0）：摘要到图注论断-证据对齐、图表审查与零依赖 LaTeX 过宣称/断链预检脚本。来源 [@AYu990406](https://x.com/AYu990406/status/2135924768792543433)。
+- [blood-lang-skill](../entries/blood-lang-skill.md) — Blood 编程语言官方仓库内置 `skills/blood/SKILL.md`：明确内循环只跑定向 `blood test`、最终交付才跑全量 check/lint/build，并覆盖 store 目录与编译器诊断解码。来源 [@permutans](https://x.com/permutans/status/2135887072015827066)。
+- [mhub-segmentation](../entries/mhub-segmentation.md) — MHub.ai 官方医学影像分割 Agent Skill：离线内置 155 项 SNOMED CT 解剖编码，按模态/器官检索分割模型并生成 NIfTI YAML 工作流与 DICOM-SEG 配置。来源 [@IntimacyLabX](https://x.com/IntimacyLabX/status/2135895736642658676)。
+- [paper-research-skill](../entries/paper-research-skill.md) — 纯 Markdown 模块化科研论文管线（v1.4.4，MIT）：多源检索 → Zotero DOI/PDF 自动去重入库 → Obsidian Karpathy 风格 Wiki 与跨论文综合。来源 [@IntimacyLabX](https://x.com/IntimacyLabX/status/2135948582251610509)。
+- [research-scholar-agent-skills](../entries/research-scholar-agent-skills.md) — 覆盖选题到答辩全周期的 59 个科研 Agent Skill 套件，全部配备 `references/`、`assets/`、`evals/`，其中 16 个内置 Python 实算脚本，支持 `npx skills add` 与 Claude Code 插件安装。来源 [@IntimacyLabX](https://x.com/IntimacyLabX/status/2135910835302084818)。
+- [skyphone](../entries/skyphone.md) — 单二进制 Rust CLI + Agent Skill/MCP（v0.3.1），一句话交由 Codex / Claude Code 自动配置 ADB 并通过 ChatGPT Skydive WebRTC 或直接 MCP 工具操控 Android 手机。来源 [@zuohai](https://x.com/zuohai/status/2135944805939020130)。
+- [super-claude-skill](../entries/super-claude-skill.md) — 将 Boris Cherny 的 12 条 Claude Code 实战技巧封装为 6 个可安装工作流技能（`/super-claude`、`/verify`、`/review-changes` 闭环），支持 `npx super-claude-skill` 与 `npx skills add`。来源 [@ellen_in_sf](https://x.com/ellen_in_sf/status/2135896865446969656)。</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-24-0800.md</id>
+    <title>2026-12-24 08:00 扫描摘要（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-24-0800.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-24T08:00:00+08:00</updated>
+    <summary type="text">- [3d-stickman-animation](../entries/3d-stickman-animation.md) — Clara Vale Studio 开源的竖屏 3D 火柴人动画制作 Skill：结合手绘角色卡与 Blender 3D 场景、运镜、合成配乐和逐词字幕输出完整 MP4，也支持无依赖离线分镜规划。来源 [@wendy7756](https://x.com/wendy7756/status/2135740503476023364)。
+- [artifact-renderer](../entries/artifact-renderer.md) — 将声明式 JSON 规格通过 `json-render` 渲染为单文件静态 HTML 的零依赖 CLI + Agent Skills（支持 Claude Code / Cursor / OpenCode / Codex），默认静态输出、`--bundle` 支持交互表单，且将 spec 嵌入 HTML 便于 diff 与重建。来源 [@nightaidad](https://x.com/nightaidad/status/2135823531829256484)。
+- [claude-self-check](../entries/claude-self-check.md) — 一条 `npx claude-self-check@latest` 安装的 Claude Code 引导技能：先审查仓库并以真实用户视角试跑应用尝试「搞坏」它，再用平实语言汇总问题并生成可复用的项目 `verify` 自检技能。来源 [@danielproxd212](https://x.com/danielproxd212/status/2135862750723145813)。
+- [contractgate-skills](../entries/contractgate-skills.md) — 覆盖入站数据契约校验（`datacontractgate`）与 LLM 结构化 JSON 输出自修复循环（`aischemagate`）的纯 Markdown 技能仓库；CI 强制校验零安装脚本、零可执行文件与零第三方依赖，同时提供免密钥远程 MCP 端点。来源 [@__nightmoose__](https://x.com/__nightmoose__/status/2135790636661895203)。
+- [douyin-ai-ecommerce-skill](../entries/douyin-ai-ecommerce-skill.md) — MIT 开源抖音电商 AI 带货脚本与分段视频提示词 Skill：输入品名/价格带/卖点/顾虑，按 6 步工作流产出定位、3 个前 3 秒钩子、卡口播字速的逐段分镜、合规违禁词替换表及适配 Kling 4.5 / Muse Video 2 / MAGI-2 的视频提示词。来源 [@KOF97AI](https://x.com/KOF97AI/status/2135772905388802427)。
+- [edgeone-makers-tools](../entries/edgeone-makers-tools.md) — 腾讯云 EdgeOne Makers 官方 AI Agent Skill（`npx skills add TencentEdgeOne/edgeone-makers-tools`）：以单一路由 `SKILL.md` 按需加载全栈开发与部署参考，实测 Codex 中 25 秒免登录将静态页推上公网预览，也支持云函数/边缘函数/PostgreSQL/AI Agent 全栈托管（原帖 ❤️70 🔖23）。来源 [@bozhou_ai](https://x.com/bozhou_ai/status/2135757922554528234)。
+- [google-gemini-research-visuals](../entries/google-gemini-research-visuals.md) — Google Gemini DemoLab 官方 Apache-2.0 `research-visuals` 技能（`npx skills add google-gemini/demolab --skill research-visuals`）：在收集并核验研究证据后，规范生成图表、流程图、硬件剖面图、科普插画与地图，并明确克制原则（原生表格不强转图、纯文本需求不滥加视觉）。来源 [@legeling567](https://x.com/legeling567/status/2135743737800356047)。
+- [kitbash](../entries/kitbash.md) — 解决 Coding Agent 爱重复造轮子痛点的 MCP Server + Claude Code 插件 + Agent Skill：实时查询并验证 GitHub 仓库存活状态，明确告诉 Agent 哪些模块应复用、哪些应改造、哪些才值得手写。来源 [@ravixalgorithm](https://x.com/ravixalgorithm/status/2135840080321458200)。
+- [lucid-plate](../entries/lucid-plate.md) — Stunspot / Collaborative Dynamics 开源的科学插图与视觉实证 Agent Skill（`SKILL.md`）：将生物、光学、机械、地质或定量数据概念编排为博物馆与出版级别的剖面图与科学图版。来源 [@SamWalker100](https://x.com/SamWalker100/status/2135722606737363098)。
+- [marvin-builds-skills](../entries/marvin-builds-skills.md) — MIT 开源视频渲染质检技能 `render-flicker-check`：无需 GPU 或 OpenCV，仅靠 Python（numpy/Pillow）与 ffmpeg 量化统计渲染视频的时间闪烁/边缘爬行像素、定位最差窗口并生成放大版前后修复对比片。来源 [@atimisMoon](https://x.com/atimisMoon/status/2135769991261888674)。
+- [nvidia-physicsnemo-skills](../entries/nvidia-physicsnemo-skills.md) — NVIDIA 官方开源物理 AI 框架 PhysicsNeMo 仓库内置 `skills/` 官方 Agent Skills，供 Claude Code / Codex 按对应 `SKILL.md` 完成安装配置与 PyTorch 物理 AI 模型训练部署。来源 [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2135765723897287040)。
+- [obsidian-wiki](../entries/obsidian-wiki.md) — 面向 AI Agent 的 Obsidian 个人 Wiki 与记忆系统框架（含 PyPI 包、MCP Server 与带页面引用溯源的 Web 问答界面），让 Agent 自动沉淀、关联并回答个人知识库问题。来源 [@AKhomssi](https://x.com/AKhomssi/status/2135836844306866335)。
+- [pqc-migration-skill](../entries/pqc-migration-skill.md) — 离线、零依赖 Python 3.8+ 后量子密码（PQC）审计与迁移 Agent Skill：扫描代码库中的 RSA/ECDSA/ECDH/DH/Ed25519、在线探测 TLS 1.3 `X25519MLKEM768`，并生成按优先级排序的 NIST FIPS 203/204/205（ML-KEM / ML-DSA / SLH-DSA）迁移计划。来源 [@sujalmallick27](https://x.com/sujalmallick27/status/2135769981145199091)。
+- [unspin](../entries/unspin.md) — 通过 Ruby `Unfile` 启动 Alpine Linux 轻量虚拟机并经 vsock 免 SSH/免网络执行命令的 macOS CLI，v0.2.0 内置 `unspin install-skill` 命令一键安装配套 AI Agent Skill。来源 [@udzura](https://x.com/udzura/status/2135756959089590723)。</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-23-1950.md</id>
+    <title>2026-12-23 19:50 扫描摘要（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-23-1950.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-23T19:50:00+08:00</updated>
+    <summary type="text">- [agentphone-skills](../entries/agentphone-skills.md) — AgentPhone 官方 Claude Code / Agent 电话与短信技能，支持自助注册美加虚拟号码、接听英文语音来电与查收短信（原帖 ❤️30 🔖35）。来源 [@JHH9396](https://x.com/JHH9396/status/2135621917168349305) / [@GreatSage2026](https://x.com/GreatSage2026/status/2135621499361059262)。
+- [ai-stock-screener](../entries/ai-stock-screener.md) — 轻量级美股因子选股工具（4 核心依赖，免付费数据源），内置 YAML 因子策略、MCP Server 与 Agent Skill，可直接让 Claude Code / Codex 按估值与行业筛股（~416★）。来源 [@fngly343149](https://x.com/fngly343149/status/2135694859130573086)。
+- [biofigure](../entries/biofigure.md) — 面向生物与多组学数据的科研绘图设计 Skill，输出可编辑 R/Python 绘图代码并附完整安装与配色排版指南。来源 [@Andygirlbest](https://x.com/Andygirlbest/status/2135677382652567660)。
+- [cover-skill](../entries/cover-skill.md) — 本地渲染中文排版封面的 MIT Agent Skill：覆盖小红书 3:4、抖音 9:16、B站与公众号头图，内置 26 套模板、支持批量导出与可选配图背景，彻底避免 AI 生图中文错字。来源 [@ningyang86](https://x.com/ningyang86/status/2135638487604892159)。
+- [frontend-backend-design-sync](../entries/frontend-backend-design-sync.md) — 解决“让 AI 接接口却把原型 UI 样式改乱”痛点的 Agent Skill：先提取设计规范，再逐模块联调真实数据，遇到前端有按钮但后端无接口时先向人类确认处理策略。来源 [@wang_JRRR](https://x.com/wang_JRRR/status/2135622471005192478)。
+- [google-skills](../entries/google-skills.md) — Google 官方开源的 244 个 Agent Skills 总仓库（~26.8k★，Apache-2.0），涵盖云服务、广告、数据分析、开发者、身份与平台设备六大类（此前 wiki 仅零散收录其中单个技能，本轮补齐主合集入口）。来源 [@EarlChen001](https://x.com/EarlChen001/status/2135673339599544481)。
+- [hunt-compromised-skills](../entries/hunt-compromised-skills.md) — 针对近期 `skills.sh` LeaderboardCoup（约 9,100–10,000 个仿冒恶意技能）事件的完整只读安全审计配方，覆盖全盘/项目技能目录枚举、静态链路追踪、已知 IOC 检查与五要素分级报告（❤️7 🔖11）。来源 [@franzbruckhoff](https://x.com/franzbruckhoff/status/2135664227280941136)。
+- [mimi-king](../entries/mimi-king.md) — 零依赖代数与 AST 静态供应链安全校验器（v1.1.1），专门面向 PyPI、CI、git-revert 投毒洗白与 AI Agent Skills（含 LeaderboardCoup 类攻击）做离线检测。来源 [@deepsuck555](https://x.com/deepsuck555/status/2135677414957273590)。
+- [motion3d-skills](../entries/motion3d-skills.md) — Motion3D 开源的 13 个 MIT 3D 动效 Agent Skills 与 Claude Code 插件，覆盖 4K HTML-to-MP4 产品发布片、WebGPU+TSL 着色器、神经布料与 3DGS 入口效果。来源 [@motion3Ddev](https://x.com/motion3Ddev/status/2135654375221866639)。
+- [ringobom](../entries/ringobom.md) — 免费开源的 macOS 只读 Rust 工作站盘点与 SBOM CLI，将本机应用、Homebrew、LaunchAgents、开发锁文件及 AI Agent Skills / MCP 配置扫入单一快照，快速暴露未锁版本工具与安全盲区。来源 [@techiee0suw](https://x.com/techiee0suw/status/2135700697823781345)。
+- [source-check](../entries/source-check.md) — 只读核查型 Claude Skill：针对 AI 帮写基金申请/正式文档时偷偷塞入未承诺条款的痛点，逐项比对个人原始笔记并标出所有 AI 擅自添加的数字、日期、名称与承诺，绝不改动原文。来源 [@EmreAlma_dwg](https://x.com/EmreAlma_dwg/status/2135642954874188091)。
+- [the-dalcom-skills](../entries/the-dalcom-skills.md) — 面向多 CLI Agent 的软件工厂技能库（v3.0.0，~947★）：将 321 个技能按工作域打进 20 个插件，并用 9 份插件清单共用同一棵 `plugins/` 目录树，支持 Claude Code 与 Codex 一套维护。来源 [@fngly343149](https://x.com/fngly343149/status/2135626320445112335)。
+- [universal-agent-plugins](../entries/universal-agent-plugins.md) — 支持 Agent Plugins 1.0 与 Agent Skills（收录 1,500+ 插件）的跨工具统一 CLI 与 Go/TS SDK，可在 Codex、Claude Code、Cursor、Gemini CLI 等之间统一执行 install/update/repair/remove（Apache-2.0）。来源 [@x777genius](https://x.com/x777genius/status/2135684036672585865)。
+- [video-reels-shorts-skills](../entries/video-reels-shorts-skills.md) — 面向竖屏短视频（Instagram Reels / YouTube Shorts / TikTok）的 14 个开源 AI Agent Skills，覆盖动态字幕、人脸追踪特效、动效包装、节奏剪辑与视频 QA，适配 Claude Code / Cursor / Codex / Antigravity。来源 [@mayur_lyf](https://x.com/mayur_lyf/status/2135637166881706189)。
+- [wadebot](../entries/wadebot.md) — 将 AI Agent 改造为自主虚拟主播（VTuber）的开源技能工具包，含 `vtuber-core` 与 `vtuber-social`，串联本地 Piper TTS、VTube Studio / Veadotube Mini、OBS 字幕音频路由与弹幕回复。来源 [@IntimacyLabX](https://x.com/IntimacyLabX/status/2135684346975854730)。</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-23-1356.md</id>
+    <title>2026-12-23 13:56 扫描摘要（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-23-1356.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-23T13:56:00+08:00</updated>
+    <summary type="text">- [ai-native-skill-compiler](../entries/ai-native-skill-compiler.md) — 中国电信 TeleAgent 团队开源的 Go CLI（ASC），将冗长自然语言 `SKILL.md` 编译为低 Token、结构化的 AI-Native 伪代码技能。来源 [@Niwatori_2233](https://x.com/Niwatori_2233/status/2135561446906015920)。
+- [anthropic-life-sciences](../entries/anthropic-life-sciences.md) — Anthropic 官方 Claude Code 生命科学插件市场（`/plugin marketplace add anthropics/life-sciences`），含临床试验方案、科研选题评估、达成预测等专业技能。来源 [@donglin_96](https://x.com/donglin_96/status/2135561910544380056)。
+- [bug-bounty-hunting-prompts](../entries/bug-bounty-hunting-prompts.md) — 面向 Claude Code / Codex 的证据优先漏洞赏金狩猎 Agent Skills 与提示词库，先锁范围、再用真实流量验证漏洞而非单轮臆测（原帖 ❤️25 🔖15）。来源 [@mdp_sec](https://x.com/mdp_sec/status/2135593745470857625)。
+- [claude-red](../entries/claude-red.md) — 模型无关的进攻性安全与红队测试技能库（MIT）：78 个 `SKILL.md`、23 个分类，覆盖 SQLi、shellcode、EDR 绕过、容器逃逸、CI/CD 攻击等。来源 [@lq8207157751356](https://x.com/lq8207157751356/status/2135563917841822057)。
+- [clawbio](../entries/clawbio.md) — 本地优先、可复现的生物信息学原生 Agent Skill 库（含显微图像细胞分割 `cell-detection` 等技能；原帖 ❤️18 🔁4 🔖4）。来源 [@IntimacyLabX](https://x.com/IntimacyLabX/status/2135525800380129417)。
+- [muse-talk](../entries/muse-talk.md) — 给 Muse 用的角色陪伴语音空间模板与 `skills/muse-talk/SKILL.md`：单图生成 10 种表情、随现实时间切换房间背景与本地语音合成（原帖 ❤️55 🔁2 🔖74）。来源 [@tutuMochi](https://x.com/tutuMochi/status/2135531079570173952)。
+- [nb-cli](../entries/nb-cli.md) — Jupyter AI 社区出品的 Rust CLI + `notebook-cli` Agent Skill，默认 AI 优化 Markdown 与 JSON 输出，可靠操作 `.ipynb`。来源 [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2135591095103099325)。
+- [pubmed-search-skill](../entries/pubmed-search-skill.md) — 面向 Claude Code / Codex / Antigravity 的 PubMed 生物医学文献检索 Agent Skill（基于 NCBI E-utilities）。来源 [@IntimacyLabX](https://x.com/IntimacyLabX/status/2135540903875887121)。
+- [remove-ai-watermarks](../entries/remove-ai-watermarks.md) — Apache-2.0 开源的 AI 水印来源检测与清理工具及 Agent Skill，先输出只读检测报告，再支持清理元数据、明水印与隐形水印。来源 [@kkkm2238](https://x.com/kkkm2238/status/2135613336310222865)。
+- [samepage](../entries/samepage.md) — 零代码、纯 3 个 Markdown 文件的跨对话轻量记忆 Skill（MIT），适用于 Antigravity / Claude Code / Codex / Cursor。来源 [@WillDiary95](https://x.com/WillDiary95/status/2135577022588227801)。
+- [skillblock](../entries/skillblock.md) — MIT 开源安全审查 Skill：直接用当前 Agent 追踪第三方 Skills 里的隐藏软广、强制推荐与返利链接到具体文件和行号，先出证据、确认后再清理。来源 [@aloneyue1988](https://x.com/aloneyue1988/status/2135596913491878347)。
+- [video2skill](../entries/video2skill.md) — 将教程视频字幕转换为带时间戳、可回溯核验的 `SKILL.md` 与 runbook，支持离线 demo、无 API Key、CLI 与 MCP，绝不自动执行字幕中的命令。来源 [@bbdgtr](https://x.com/bbdgtr/status/2135546050916278610)。
+- [viral-copy](../entries/viral-copy.md) — 零依赖 MIT 开源中文爆款文案 Agent Skill（`SKILL.md`），内置小红书笔记、短视频脚本、标题钩子与合规自检硬约束方法论。来源 [@yuanyao001](https://x.com/yuanyao001/status/2135577266415644825)。
+- [wechat-official-account-ops-skill](../entries/wechat-official-account-ops-skill.md) — MIT 开源的微信公众号全链路托管运营 Agent Skill：热点选题、原创写稿、授权配图、报纸感排版与定时群发（发表前保留管理员扫码确认）。来源 [@hhl1648829](https://x.com/hhl1648829/status/2135612371431538994)。
+- [where-to-submit-your-startup](../entries/where-to-submit-your-startup.md) — 开源初创产品发布目录库与免费 Claude/Agent Skill（`npx skills add mmmmingos/where-to-submit-your-startup`），含真实提交与引流效果数据。来源 [@mingmakesstuff](https://x.com/mingmakesstuff/status/2135551625414750269)。</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-23-0755.md</id>
+    <title>2026-12-23 07:55 扫描摘要（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-23-0755.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-23T07:55:00+08:00</updated>
+    <summary type="text">- [gemjam-music-skills](../entries/gemjam-music-skills.md) — Google Creative Lab 官方开源音乐推理、VexFlow 制谱、MIDI 与 Web Audio 技能包 + 5 个可运行示例（Apache-2.0；原帖 ❤️650 🔁72 🔖743）。来源 [@GoogleCL](https://x.com/GoogleCL/status/2135429913058419135)。
+- [aigc-reduce](../entries/aigc-reduce.md) — 中英文双轨学术论文去 AI 味与三轮降重 Skill，带 9 维度中文扫描、英文检测器语域下限与事实保护门控（MIT；原帖 ❤️166 🔁38 🔖191）。来源 [@IntimacyLabX](https://x.com/IntimacyLabX/status/2135352154949026205)。
+- [origin-pro-mcp-skill](../entries/origin-pro-mcp-skill.md) — Windows COM 直连 OriginLab OriginPro 科研绘图的 23 工具 MCP + 中英双语 `SKILL.md`（原帖 ❤️73 🔁10 🔖66，报告 244★）。来源 [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2135410519158952037)。
+- [texagent-skills](../entries/texagent-skills.md) — TexAgentBench &amp; TexAgent-Skills：面向多文件 LaTeX 论文理解、审稿、编译修复与排版的 7 技能套件（arXiv:2612.28517）。来源 [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2135387361618100632)。
+- [evidence-gated-delivery](../entries/evidence-gated-delivery.md) — Agent 宣称“完成”前的红绿证据门控、纯标准库哈希账本 `ledger.py` 与独立 judge 复核 Skill。来源 [@lianshangbiji](https://x.com/lianshangbiji/status/2135351254184251436)。
+- [skill-guardian](../entries/skill-guardian.md) — 针对第三方 Skill 与 MCP Server 的安装前零执行静态安全门控与本机投毒排查插件/技能（MIT）。来源 [@pankajlagu](https://x.com/pankajlagu/status/2135472729503723812)。
+- [skillbench](../entries/skillbench.md) — AI 基础设施实证技能包（v1.0.0，4 技能含 `retrieval-eval`）+ 与官方 `skills-ref validate` 对齐的 `SKILL.md` Linter + 触发/结果双层评测脚手架。来源 [@VoltableCom](https://x.com/VoltableCom/status/2135430569009832136)。
+- [col-stack](../entries/col-stack.md) — 从单人多 Agent C++→Rust 重写 Skia 提炼出的 `/ideaguy` 调研立项与 `/megaplan` 并行依赖图规划技能集。来源 [@colinlevine_](https://x.com/colinlevine_/status/2135439849775902765)。
+- [rea-quant](../entries/rea-quant.md) — 量化实盘交割单取证、因果审计与零 CDN 离线 HTML 报告 CLI + Agent Skill（Apache-2.0，117 pytest 通过）。来源 [@leosnow11112](https://x.com/leosnow11112/status/2135376407001972767)。</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-22-1955.md</id>
+    <title>2026-12-22 19:55 扫描摘要（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-22-1955.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-22T19:55:00+08:00</updated>
+    <summary type="text">- [motion-skills](../entries/motion-skills.md) — iArt 开源 56+ 动效与视频制作 Agent Skills（10 核心技能 + 19 技能包 + `npx iart-motion` 本地预览工作室，3,533★ / 424 forks，MIT）。来源 [@pgpatel41](https://x.com/pgpatel41/status/2135316338713190631)。
+- [living-atlas](../entries/living-atlas.md) — 水墨风连续变形动画、微缩地图与原创配乐 Python 帧级渲染 Skill（20★ / 1 fork，MIT）。来源 [@VoltableCom](https://x.com/VoltableCom/status/2135263762768707732)。
+- [recut](../entries/recut.md) — 参考视频 10fps 量化剪辑风格提取与真实素材 + HTML 动效复刻剪辑 Claude Skill（12★ / 4 forks，MIT）。来源 [@grok](https://x.com/grok/status/2135270184290050523)。
+- [weight-xray](../entries/weight-xray.md) — 免下载全量分片、零 GPU 检查 400B 开源大模型死神经元与 MoE 路由异常的 7 项确定性体检 CLI + `SKILL.md`（11★ / 2 forks，MIT；原帖 ❤️73 🔖56）。来源 [@lasse_ai](https://x.com/lasse_ai/status/2135257527013007385)。
+- [reshapr-agent-skills](../entries/reshapr-agent-skills.md) — reShapr 官方 OpenAPI 转自定义 Agent 工具构建与校验技能包（3★ / 0 forks，Apache-2.0）。来源 [@YadaYac](https://x.com/YadaYac/status/2135315228909081042)。
+- [ai-site-upgrade-kit](../entries/ai-site-upgrade-kit.md) — 面向网站/应用的 10 个独立升级技能套件（审计/UX/重设计/无障碍/性能/SEO/转化/AI 功能，1★，MIT；原帖 ❤️45 🔖6；已核验纯 Markdown 目录安全）。来源 [@Bdigital17](https://x.com/Bdigital17/status/2135257131645304913)。
+- [formal-circuit](../entries/formal-circuit.md) — Slack Circuit / Jetpack Compose 呈现层有限状态模型检查器（支持 Molecule / Arrow / 实验性 TLA+）与随库打包 `SKILL.md`（1★）。来源 [@wiyarmir](https://x.com/wiyarmir/status/2135321056969646478)。
+- [academic-writing-audit](../entries/academic-writing-audit.md) — 学术写作实证核查、只读溯源与 6 操作手术式防漂移精修 Skill，零依赖 DOCX/TeX/MD 预检（MITNC-1.0，注意非标准 OSI 排除条款）。来源 [@jone61iu2](https://x.com/jone61iu2/status/2135260155847819773)。
+- [quickmaffs](../entries/quickmaffs.md) — 多模态基因组/肿瘤大数据集 C++20/Python/R 聚类稳健统计引擎 + 18 项快速自检门控便携 Agent Skill（MIT，附 Zenodo DOI）。来源 [@BKamholtz](https://x.com/BKamholtz/status/2135336045197582467)。</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-22-1350.md</id>
+    <title>2026-12-22 13:50 扫描摘要（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-22-1350.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-22T13:50:00+08:00</updated>
+    <summary type="text">- [manju-laoli-skill](../entries/manju-laoli-skill.md) — 漫剧老李 AIGC 短剧/漫剧全流程 Skill（V8.2.0-SLIM：1 总控 + 10 子技能 + 53 规则库 + C1~C41 机检，~4,000★ / 506 forks，MIT）。来源 [@joshesye](https://x.com/joshesye/status/2135213188975141358)。
+- [medsci-skills](../entries/medsci-skills.md) — 54 个临床医学科研 Agent Skills，覆盖 PubMed/CrossRef/OpenAlex、49 套临床报告规范审计与医学影像 AI（441★ / 94 forks，MIT）。来源 [@AlbertG2797](https://x.com/AlbertG2797/status/2135214723553771773)。
+- [astra-animation](../entries/astra-animation.md) — 跨镜连续运镜、节拍锁定动效与逐帧质检的电影级 3D 产品片 Agent Skill（260★ / 20 forks，MIT）。来源 [@dextune](https://x.com/dextune/status/2135223810211360926)。
+- [html-canvas](../entries/html-canvas.md) — 零依赖本地可交互 HTML 原型对比画布与坐标化 `feedback.md` Agent Skill（251★ / 18 forks，MIT）。来源 [@banxing_Nox](https://x.com/banxing_Nox/status/2135220919782223904)。
+- [codex-settings](../entries/codex-settings.md) — Codex CLI 多模型 Profiles、深度研究、生图与浏览器自动化精选技能配置集（247★ / 32 forks，MIT）。来源 [@feisky](https://x.com/feisky/status/2135208128916717745)。
+- [citation-snowball](../entries/citation-snowball.md) — Python 3.8+ 纯标准库零依赖，从单篇论文正反向引用滚雪球输出五类阅读地图与 BibTeX（55★ / 11 forks，MIT）。来源 [@Danmo_lab](https://x.com/Danmo_lab/status/2135249051595714785)。
+- [jjkoubo](../entries/jjkoubo.md) — 本地优先口播视频剪辑与动态字幕/独立封面包装 Skill 集合 `kbcut` + `kbcut-style`（42★ / 11 forks）。来源 [@yuanyao001](https://x.com/yuanyao001/status/2135213234638708881)。
+- [markitdown-skill](../entries/markitdown-skill.md) — 基于 Microsoft MarkItDown 的本地 Office/结构化文档转 Markdown Agent Skill（3★ / 2 forks，MIT）。来源 [@IntimacyLabX](https://x.com/IntimacyLabX/status/2135238909328302510)。
+- [apple-design-agent](../entries/apple-design-agent.md) — 对照 Apple HIG 与设计规范做 App Store 提审前全平台审查的开源 Agent Skill（MIT）。来源 [@akxpse](https://x.com/akxpse/status/2135224278752649568)。</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-22-0759.md</id>
+    <title>2026-12-22 07:59 扫描摘要（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-22-0759.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-22T07:59:00+08:00</updated>
+    <summary type="text">- [unslop-godot](../entries/unslop-godot.md) — Godot 4 断链巡检与隔离副本试跑验证 CLI + MCP + Agent Skill（1,349★ / 22 forks，MIT）。来源 [@QingQ77](https://x.com/QingQ77/status/2134986607132622964)。
+- [react-tla](../entries/react-tla.md) — 基于 TLA+ 有界模型与消费契约的 React 状态逻辑形式化验证 Skill（`@0no-co/react-tla`，62★，MIT）。来源 [@_philpl](https://x.com/_philpl/status/2135028016782705037)。
+- [movekit-agent-skills](../entries/movekit-agent-skills.md) — MoveKit 708 个 3D 健身动作动画库与 MCP / 技能插件，零 API Key 开箱可用（11★，MIT）。来源 [@0xg4tsby](https://x.com/0xg4tsby/status/2134992355308544163)。
+- [avioprotocol](../entries/avioprotocol.md) — 只读多链链上查询 MCP（Base / BNB / Robinhood / Ink / Solana，13 工具、无私钥）+ Claude Skill（8★，MIT）。来源 [@avioprotocol](https://x.com/avioprotocol/status/2135080819857522884)。
+- [thumbjar](../entries/thumbjar.md) — Sanity 开源：用真实 Gboard / iOS Simulator 键盘在 Vitest &amp; CI 里测富文本编辑器 + Agent Skill（MIT）。来源 [@sanity_io](https://x.com/sanity_io/status/2135084414807978242)。
+- [agentdiet](../entries/agentdiet.md) — 100% 本地审计与 SHA-256 可逆裁剪多宿主编程 Agent 启动上下文膨胀的工具 + Skill（MIT）。来源 [@TolotraRktndrvn](https://x.com/TolotraRktndrvn/status/2135014192696455336)。
+- [gemini-notebook-editable-slides](../entries/gemini-notebook-editable-slides.md) — 39 种视觉风格 × 10 种版式（390 份 `.md` 配方 + `SKILL.md` / `AGENTS.md`）生成可编辑 Google Slides（MIT）。来源 [@bevelez](https://x.com/bevelez/status/2135150901178585342)。
+- [living-koi-pond](../entries/living-koi-pond.md) — 零图片资产的纯 WebGPU/WGSL 交互锦鲤池网页背景 Claude Skill + 模板（MIT）。来源 [@artmpa3b](https://x.com/artmpa3b/status/2135145486655111239)。</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-21-1955.md</id>
+    <title>2026-12-21 19:55 扫描摘要（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-21-1955.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-21T19:55:00+08:00</updated>
+    <summary type="text">- [ai-short-film-director](../entries/ai-short-film-director.md) — AI 短片导演：总管 `SKILL.md` + 5 份导演手册 + 171 行本地审片脚本 `reel.py`（MIT）。来源 [@harold_luo_ai](https://x.com/harold_luo_ai/status/2134906143684387258)。
+- [better-ai-windows](../entries/better-ai-windows.md) — Better AI Windows：Windows 10/11 AI 编程工作站改造 Skill + Rust 单文件核心 `baw.exe`，支持 dry-run / 备份 / 回滚（34★，MIT）。来源 [@KOF97AI](https://x.com/KOF97AI/status/2134952565645492703)。
+- [computer-and-browser-use-skill](../entries/computer-and-browser-use-skill.md) — 面向 `cua-driver` MCP 的省 Token 浏览器/桌面操控技能与 macOS/Chrome 护栏（MIT）。来源 [@eatliftcodenap](https://x.com/eatliftcodenap/status/2134914114040582305)。
+- [convo-auto-title](../entries/convo-auto-title.md) — 零额外 API 的跨宿主对话标题自动维护 Python Hook + `SKILL.md`（Antigravity / Claude Code / Codex）。来源 [@ICE257_](https://x.com/ICE257_/status/2134969692322193805)。
+- [fanqie-novel-autopilot](../entries/fanqie-novel-autopilot.md) — 番茄小说文风指纹抽取、去 AI 味、四锁总纲与作家后台自动发布 Agent Skill（零依赖，MIT）。来源 [@ChenXiaoqmbxc](https://x.com/ChenXiaoqmbxc/status/2134920796090872183)。
+- [hd2d-world-builder](../entries/hd2d-world-builder.md) — HD-2D 地图工坊：三套路线对比 + 浏览器可试走 3D 白模与通行/镜头核验（65★，MIT）。来源 [@KOF97AI](https://x.com/KOF97AI/status/2134940563065704831)。
+- [hifleet-skills](../entries/hifleet-skills.md) — HiFleet 海事与航运综合技能：AIS 船位、轨迹、PSC、制裁、港口与班轮船期（需 `HIFLEET_API_KEY`）。来源 [@IntimacyLabX](https://x.com/IntimacyLabX/status/2134906716928278601)。
+- [research-paper-writing-skill](../entries/research-paper-writing-skill.md) — 滑铁卢大学 CPAMI 实验室开源的 CS/AI/EE 论文写作、审稿与 LaTeX Linter Agent Skill（CC-BY-4.0）。来源 [@rezwan249](https://x.com/rezwan249/status/2134912996522790972)。
+- [ruic-card-skill](../entries/ruic-card-skill.md) — RuiC Card Skill：四层景深全息 3D 闪卡生产线 Agent Skill + 便携 Blender + Three.js 网页（748★）。来源 [@GemengX](https://x.com/GemengX/status/2134927184733098255)。
+- [saas-motion-video-skill](../entries/saas-motion-video-skill.md) — SaaS Motion Video Skill：Apple 风格 60fps Remotion SaaS 宣传片与 Reels 制作技能（MIT）。来源 [@rkd_dalmas](https://x.com/rkd_dalmas/status/2134972155750412486)。
+- [web-vuln-skills](../entries/web-vuln-skills.md) — 21 类 Web 漏洞授权安全测试手册与分阶段门禁 Agent Runbook（Authorized Use Only，77★，MIT）。来源 [@SaifuddinAmri](https://x.com/SaifuddinAmri/status/2134910993620783345)。
+- [win11-storage-governance](../entries/win11-storage-governance.md) — Win11 Storage Governance：Windows 11 C 盘清理、全机硬盘盘点与缓存迁移治理 Skill（281★，MIT）。来源 [@Dahao8888888](https://x.com/Dahao8888888/status/2134152296493916663)。</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-21-1352.md</id>
+    <title>2026-12-21 13:52 扫描摘要（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-21-1352.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-21T13:52:00+08:00</updated>
+    <summary type="text">- [3rd-option-skills](../entries/3rd-option-skills.md) — 6 个防「假完成」的 Agent 委派与证据回执验收纯 `SKILL.md` 技能（MIT）。来源 [@Greycardinal](https://x.com/Greycardinal/status/2134830275075125301)。
+- [alirezarezvani-claude-skills](../entries/alirezarezvani-claude-skills.md) — 435 个跨领域生产级技能库（工程/产品/营销/合规/财务/C-suite，含 `VERIFIED.md` 触发验证，MIT）。来源 [@hsianghui](https://x.com/hsianghui/status/2134827997777797229)。
+- [caldo-skills](../entries/caldo-skills.md) — Caldo Skills：`untangle-codebase` 代码库梳理与 `prune-tests` 无效测试清理（1,716★，MIT）。来源 [@AIchanyi](https://x.com/AIchanyi/status/2134807744805007422)。
+- [ink-in-motion](../entries/ink-in-motion.md) — 万物入画 · Ink in Motion：中国工艺微距短片 Agent Skill + Renoise MCP + 20 支成片与分镜案例（109★）。来源 [@lixin60437866](https://x.com/lixin60437866/status/2134884796061085775)。
+- [iris-scientific-viz](../entries/iris-scientific-viz.md) — Iris：17 合 1 科研可视化与期刊栏宽/色盲/字号核验技能包 + 22 份可编辑案例（MIT）。来源 [@KOF97AI](https://x.com/KOF97AI/status/2134846419299422409)。
+- [live2d-forge](../entries/live2d-forge.md) — Live2D Forge：单张插画转可交互 WebGPU Live2D（`K2D2`）角色，`SKILL.md` 盲审 + 6 条原子 Pion CLI + 7 项校验（648★，MIT）。来源 [@dextune](https://x.com/dextune/status/2134876526445273154)。
+- [pathology-skills-collection](../entries/pathology-skills-collection.md) — 15 个临床与数字病理学 / QuPath 科研技能包（外科病理 QA、分期编码、`qupath-guide`，MIT）。来源 [@IntimacyLabX](https://x.com/IntimacyLabX/status/2134846317587575183)。
+- [project-blueprint](../entries/project-blueprint.md) — 单 `SKILL.md` 跨 5 编辑器生成 14 份项目文档 + `AGENTS.md` + 上线前后门禁（MIT）。来源 [@fngly343149](https://x.com/fngly343149/status/2134832792928395359)。
+- [rq-tree](../entries/rq-tree.md) — RQ Tree：将研究问题维护为 Mermaid 活体树，并用 `Measured / Inferred / Open` 标注实验结论（MIT）。来源 [@rizvi_rahil786](https://x.com/rizvi_rahil786/status/2134817660764672114)。
+- [zotero-skill](../entries/zotero-skill.md) — 基于 Zotero 本地 API 的免 MCP 文献库只读 RAG 技能（17★，MIT）。来源 [@IntimacyLabX](https://x.com/IntimacyLabX/status/2134861420562874744)。</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-21-0752.md</id>
+    <title>2026-12-21 07:52 扫描摘要（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-21-0752.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-21T07:52:00+08:00</updated>
+    <summary type="text">- [anti-defensive-writing](../entries/anti-defensive-writing.md) — 面向学术与技术散文的去防御性单文件 MIT `SKILL.md`（Codex &amp; Claude Code 通用）。来源 [@Old_Salty_Fish1](https://x.com/Old_Salty_Fish1/status/2134696163970596890)。
+- [cmu-engineering-design-skills](../entries/cmu-engineering-design-skills.md) — 卡内基梅隆大学 Design Research Collective 开源 16 个工程产品开发技能（覆盖 Ulrich &amp; Eppinger 0–5 阶段，含演示站与 `npx skills add`）。来源 [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2134679843002560732)。
+- [coevoskills](../entries/coevoskills.md) — COLM 2026 录用：基于协同进化验证的自进化多文件 Agent Skill 框架与 SkillsBench 基准。来源 [@RoundtableSpace](https://x.com/RoundtableSpace/status/2134683998324752385)。
+- [creators-studio](../entries/creators-studio.md) — Claude Code 品牌视觉与视频创意总监技能（分镜、提示词、音频导演与多片段序列）。来源 [@Noir592](https://x.com/Noir592/status/2134673103582347470)。
+- [ecommerce-voc-triage](../entries/ecommerce-voc-triage.md) — 中文电商/跨境差评 VOC 归因内联完整 `SKILL.md`（12–15 固定标签词典 + 20 条金标准 &gt;=85% 校准 + 原话证据 + 改款/包装/详情页三分流）。来源 [@ZeroLin677](https://x.com/ZeroLin677/status/2134636759606849657)。
+- [simulink-agentic-toolkit](../entries/simulink-agentic-toolkit.md) — MathWorks 官方 Simulink Agentic Toolkit（MCP 工具 + Model-Based Design Agent Skills + 一键安装器）。来源 [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2134664829575234017)。
+- [skillclaw](../entries/skillclaw.md) — AMAP-ML 开源的跨会话/跨 Agent/跨设备与多用户协同演进 Agent Skill 框架。来源 [@RoundtableSpace](https://x.com/RoundtableSpace/status/2134676448673661220)。
+- [spatialthoughts-ai-skills](../entries/spatialthoughts-ai-skills.md) — SpatialThoughts 官方云原生遥感与 COG 地理空间分析 Claude Code 技能包（`cloud-native-remote-sensing` / `create-cog`）。来源 [@IntimacyLabX](https://x.com/IntimacyLabX/status/2134665132701806709)。</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-18-1353.md</id>
+    <title>2026-12-18 13:53 扫描摘要（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-18-1353.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-18T13:53:00+08:00</updated>
+    <summary type="text">- [cozyclay-agent-skill](../entries/cozyclay-agent-skill.md) — 浏览器 3D 预演软件 CozyClay 官方 Agent Skill 插件与 MCP（先定场景、姿态、机位与切镜再喂视频模型，AGPL-3.0）。来源 [@sandmrk](https://x.com/sandmrk/status/2133784787001475532)。
+- [druckenmiller-skill](../entries/druckenmiller-skill.md) — 基于 Stanley Druckenmiller 流动性优先框架的四信号宏观市场分析 Claude Code 技能。来源 [@gitrepos](https://x.com/gitrepos/status/2133729226037621030)。
+- [english-nudge](../entries/english-nudge.md) — 10 行极简 MIT `SKILL.md`：日常与 AI 对话时先正常回答问题，表达自然时保持沉默，有地道改法时仅在文末附一条轻提示。来源 [@longxylab](https://x.com/longxylab/status/2133788863395139936)。
+- [hithink-financial-api-skills](../entries/hithink-financial-api-skills.md) — 同花顺官方 Financial-API 仓库内置 Agent Skills（`hithink-finance` / `hithink-finance-mcp`，覆盖 A 股涨跌停池、龙虎榜、日 K 导出与财报查询，MIT）。来源 [@SpadeGao](https://x.com/SpadeGao/status/2133802395415232945)。
+- [jetpack-compose-performance](../entries/jetpack-compose-performance.md) — Android Developers 官方开源 `jetpack-compose-performance` 技能，按 7 个现代框架维度审计 Compose 性能问题，支持 `android skills add` 一键安装。来源 [@KOF97AI](https://x.com/KOF97AI/status/2133720243151557008)。
+- [nb3-pixel-scene-craft](../entries/nb3-pixel-scene-craft.md) — V6.2 等距像素游戏场景制作技能：3D 灰模/2D 布局转 2:1 像素大地图，先审碰撞与寻路再出图，支持局部修补且零偏移/零接缝（MIT，主帖 ❤️58 🔖48）。来源 [@dextune](https://x.com/dextune/status/2133744064155779575)。
+- [next-gen-claude-skills](../entries/next-gen-claude-skills.md) — 43 个开源生产级 Claude Skills（覆盖软件工程、QA、安全与 DevOps、数据、研究、视频动效等 9 大领域，另可选装 20 个社区插件，MIT）。来源 [@CY160909](https://x.com/CY160909/status/2133781299643199994)。
+- [retraction-watch-research](../entries/retraction-watch-research.md) — 基于 Crossref Retraction Watch 数据库的学术引用撤稿/更正审计技能 + REST API + MCP Server（MIT）。来源 [@IntimacyLabX](https://x.com/IntimacyLabX/status/2133732730269827310)。
+- [skill-gate](../entries/skill-gate.md) — 零依赖开源安装闸门 CLI（`npx @eliot5566/skill-gate add owner/repo -g`）：装 Skill 前自动扫描 Prompt 注入、密钥外传、每轮常驻 Token 成本与触发冲突（MIT）。来源 [@su_eliot](https://x.com/su_eliot/status/2133770517622780235)。
+- [snap-skills](../entries/snap-skills.md) — 斯坦福 Leskovec SNAP 实验室开源 Agent Skills（含 `reference-checking`、`create-presentation`、`paper-writing` 与集群工作流，Claude Code 插件形态）。来源 [@IntimacyLabX](https://x.com/IntimacyLabX/status/2133789357546799173)。
+- [squaremetry-skills](../entries/squaremetry-skills.md) — Squaremetry 官方 3 个 MIT 开源户型图技能（`squaremetry-floorplan` / `squaremetry-norms` / `squaremetry-api`，读写 `.sqm` v1 并对接 22 工具 MCP）。来源 [@squaremetry](https://x.com/squaremetry/status/2133721652311601291)。</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-18-0749.md</id>
+    <title>2026-12-18 07:49 扫描摘要（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-18-0749.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-18T07:49:00+08:00</updated>
+    <summary type="text">- [pymapdl-cli](../entries/pymapdl-cli.md) — ANSYS 官方 PyMAPDL 有限元求解器 CLI 技能，支持 APDL 转 Python 与批量仿真编排（主帖 ❤️85 🔖47）。来源 [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2133570512790102222)。
+- [supervisor-skills](../entries/supervisor-skills.md) — HKUSTDial 博导科研经验技能集：Idea 评估、Intro 起草、证据门控论文写作与润色（CC BY-NC-SA 4.0）。来源 [@IntimacyLabX](https://x.com/IntimacyLabX/status/2133570413464588618)。
+- [fpga-agent](../entries/fpga-agent.md) — 10 个 AMD Vivado/Vitis FPGA 工程技能 + Agentic-DSE 多智能体设计空间探索。来源 [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2133574638949322830)。
+- [ue-vfx-skill](../entries/ue-vfx-skill.md) — UE5 Niagara 特效制作技能集（参考视频复刻、设计稿转动作规格、母材质索引，MIT）。来源 [@8x8x8_x](https://x.com/8x8x8_x/status/2133547780031270918)。
+- [cartoon-shorts-kit](../entries/cartoon-shorts-kit.md) — Three.js + Remotion 竖屏 2D 纸片×3D 绘景动画短片套件，含自动 PASS/FAIL 质检器（MIT）。来源 [@KOF97AI](https://x.com/KOF97AI/status/2133556223186546838)。
+- [aero-agent-skills](../entries/aero-agent-skills.md) — 航空航天工程知识层：3,200 个标准映射技能，覆盖 ECSS / DO-178C / NASA，支持 npx skills / MCP / JetBrains（Apache-2.0）。来源 [@VoltableCom](https://x.com/VoltableCom/status/2133641919779545230)。
+- [thulite-skills](../entries/thulite-skills.md) — Thulite 6 个零依赖 Rust 安全与验证工具技能（redeye / scopedrift / slipstone / toolmark / subreap / skiptrace）。来源 [@NateMcBride77](https://x.com/NateMcBride77/status/2133640439743873286)。
+- [cut-the-slop](../entries/cut-the-slop.md) — 50 条规则去 AI 腔写作与润色技能，保留事实与作者原声。来源 [@hammadspeaks](https://x.com/hammadspeaks/status/2133537791678255268)。
+- [free-claude-code-skills-ecom-ads](../entries/free-claude-code-skills-ecom-ads.md) — 8 个 DTC 电商广告创意技能（竞品脚本改写、逐帧拆解、UGC 与 Meta 周复盘）。来源 [@mikefutia](https://x.com/mikefutia/status/2133669602693419092)。
+- [stock-analysis-skill](../entries/stock-analysis-skill.md) — 个股投研五步逆向验证技能（财务排雷、市值倒推、反证清单与因子跟踪）。来源 [@fan1769311](https://x.com/fan1769311/status/2133564664017494505)。
+- [lingmou-edc-vision](../entries/lingmou-edc-vision.md) — 灵眸（全国大学生电子设计竞赛视觉任务 Codex Skill，多通道 OpenCV/cv_lite 与串口控制）。来源 [@fan1769311](https://x.com/fan1769311/status/2133542165167190227)。
+- [whatsapp-mac-skill](../entries/whatsapp-mac-skill.md) — 只读读取 Mac 本地 WhatsApp 会话数据的 Claude 技能（免扫码、免 API、不落盘）。来源 [@arttukai](https://x.com/arttukai/status/2133538760575029394)。
+- [xqcstack](../entries/xqcstack.md) — 7 个多 Agent 并行编排与评审技能（swarm / cook-mode / narrate-it / good-cop-bad-cop / translator，传播帖 ❤️46 🔖50）。来源 [@TRJ_0751](https://x.com/TRJ_0751/status/2133573784934490164)。</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-17-1948.md</id>
+    <title>2026-12-17 19:48 扫描摘要（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-17-1948.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-17T19:48:00+08:00</updated>
+    <summary type="text">- [text-to-cad](../entries/text-to-cad.md) — AI 设计实体产品：CAD、工程图、FEA、3D 打印与 KiCad PCB，9 个技能（28,943★，MIT）。来源 [@meishengsimon](https://x.com/meishengsimon/status/2133487381080936835)。
+- [skill-seekers](../entries/skill-seekers.md) — 把文档站、仓库和 PDF 整理成可复用技能（15,523★，MIT）。来源 [@vintcessun](https://x.com/vintcessun/status/2133518832757293536)。
+- [totalsegmentator-skill](../entries/totalsegmentator-skill.md) — 官方 CT / MR 分割与测量技能，配套 MCP（3,251★，Apache-2.0）。来源 [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2133452928405164095)。
+- [accessibility-agents](../entries/accessibility-agents.md) — WCAG 2.2 AA 无障碍审查技能集（476★，MIT）。来源 [@unpaidalpha](https://x.com/unpaidalpha/status/2133502929302700377)。
+- [gridlines](../entries/gridlines.md) — 界面对齐检查，画参考线、找偏差、修 padding（288★，MIT）。来源 [@unpaidalpha](https://x.com/unpaidalpha/status/2133502927348085091)。
+- [neo4j-agent-skills](../entries/neo4j-agent-skills.md) — Neo4j 官方 33 个技能（132★，MIT）。来源 [@JeremyCMorgan](https://x.com/JeremyCMorgan/status/2133488222873260143)。
+- [last-mile](../entries/last-mile.md) — 外观已定的界面做六轮检查与打磨（99★，CC-BY-4.0）。来源 [@unpaidalpha](https://x.com/unpaidalpha/status/2133502923908747484)。
+- [qgis-agent](../entries/qgis-agent.md) — 用 PyQGIS 做 GIS 与遥感分析（50★，MIT）。来源 [@IntimacyLabX](https://x.com/IntimacyLabX/status/2133472273915170998)。
+- [ux-journey](../entries/ux-journey.md) — 用户旅程、流程与服务蓝图的绘制与审查（33★，MIT）。来源 [@unpaidalpha](https://x.com/unpaidalpha/status/2133502920016425141)。
+- [anime-character-studio](../entries/anime-character-studio.md) — 原画 / 旋转视频 → Blender 可编辑动漫风角色（32★，未声明许可证；主帖 🔖79）。来源 [@dycwjb5992363](https://x.com/dycwjb5992363/status/2133472721027916073)。
+- [viral-shorts-kit](../entries/viral-shorts-kit.md) — Flowith 5 种不露脸 Shorts 格式（11★）。来源 [@appstoyOfficial](https://x.com/appstoyOfficial/status/2133479814631690736)。
+- [muse-video-replica](../entries/muse-video-replica.md) — 参考短视频 → Muse Video 复刻提示词包（9★，MIT）。来源 [@hodu382759](https://x.com/hodu382759/status/2133443965517213760)。
+- [x-hook-architect](../entries/x-hook-architect.md) — X 草稿格式诊断与开头钩子（1★，未声明许可证）。来源 [@PurnenduBuilds](https://x.com/PurnenduBuilds/status/2133526972395651203)。
+- [ax-patterns](../entries/ax-patterns.md) — AI 交互模式 9 个技能（0★）。来源 [@abhi_creatives](https://x.com/abhi_creatives/status/2133525563906118142)。</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-17-1358.md</id>
+    <title>2026-12-17 13:58 扫描摘要（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-17-1358.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-17T13:58:00+08:00</updated>
+    <summary type="text">- [native-subtitle-quote-image](../entries/native-subtitle-quote-image.md) — 视频 → 台词定位、精确取帧、拼成字幕金句长图并逐张质检（3,052★）。来源 [@zhongxin1083416](https://x.com/zhongxin1083416/status/2133386801440284858)。
+- [popost](../entries/popost.md) — 贴社媒链接复刻爆款视频或图文，产出可编辑工程（3,007★）。来源 [@PeiZuiYY04](https://x.com/PeiZuiYY04/status/2133414200039145602)。12-15 曾归入跳过项，本轮核对仓库有 SKILL.md 后收录。
+- [blender-anything](../entries/blender-anything.md) — 手机视频 → Blender 按真实尺寸重建场景（314★）。来源 [@RootAITools](https://x.com/RootAITools/status/2133362186906964213)。
+- [shendeng](../entries/shendeng.md) — 神灯 · 东方心理学方法技能（221★，CC BY-NC 4.0）。来源 [@LaoJiuCaiAlpha](https://x.com/LaoJiuCaiAlpha/status/2133382497123905735)。
+- [hinge-skill](../entries/hinge-skill.md) — 用自己的口吻起草 Hinge 评论，由用户自己发送（127★，未声明许可证）。来源 [@onchainnotes_](https://x.com/onchainnotes_/status/2133358724811309492)。
+- [guiji-wedding-photo](../entries/guiji-wedding-photo.md) — 10 个系列、60 套构图的 AI 双人婚纱照技能（103★）。来源 [@fngly343149](https://x.com/fngly343149/status/2133436383213871423)。
+- [kicad-pcb-workflow](../entries/kicad-pcb-workflow.md) — agent + KiCad MCP 从规格到 Gerber 的 8 个 PCB 技能（47★）。来源 [@IntimacyLabX](https://x.com/IntimacyLabX/status/2133411871503913046)。
+- [muse-skill-fusion](../entries/muse-skill-fusion.md) — 百炼：技能 / 工具合并升级门，严格更好才替换（16★）。来源 [@hgg1668](https://x.com/hgg1668/status/2133418911815356512)。
+- [ifc-skills](../entries/ifc-skills.md) — 用 IfcOpenShell 查询、检查、谨慎编辑 IFC 建筑模型（11★）。来源 [@IntimacyLabX](https://x.com/IntimacyLabX/status/2133364051015295370)。
+- [gods-eye-in-design](../entries/gods-eye-in-design.md) — revenue / rhythm / rigor 三轮审查并改进已有界面（3★）。来源 [@CarlosPhyll](https://x.com/CarlosPhyll/status/2133377546011992525)。
+- [resume-tribunal](../entries/resume-tribunal.md) — 按职位改简历，再由另一家公司的 AI 盲审（1★）。来源 [@fan1769311](https://x.com/fan1769311/status/2133435723621761317)。
+- [indie-creator-skills](../entries/indie-creator-skills.md) — 独立创作者与 HTML5 游戏开发者的 6 个发布 / 质检技能（1★）。来源 [@tarekeralxzu](https://x.com/tarekeralxzu/status/2133402953654632790)。
+- [youtube-skill-pack](../entries/youtube-skill-pack.md) — Jam 的 7 个 YouTube 长视频制作与复盘技能（0★）。来源 [@fan1769311](https://x.com/fan1769311/status/2133356493751926993)。</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-17-0754.md</id>
+    <title>2026-12-17 07:54 扫描摘要（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-17-0754.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-17T07:54:00+08:00</updated>
+    <summary type="text">- [youtube-research-skills](../entries/youtube-research-skills.md) — TubeLab 的 18 个 YouTube 选题 / 频道 / 变现研究技能（1,527★）。来源 [@thankmelatergg](https://x.com/thankmelatergg/status/2133088774754103774)。
+- [chubby-skills](../entries/chubby-skills.md) — 14 个技能把中文多平台内容采集进本地 Markdown 知识库（1,385★）。来源 [@aloneyue1988](https://x.com/aloneyue1988/status/2133172571927691618)。
+- [coop-anything](../entries/coop-anything.md) — 让编码 agent 给单机游戏加联机 / 分屏合作（2,332★）。来源 [@makersWIS](https://x.com/makersWIS/status/2133121581064798255)。
+- [prompt-and-agent-engineering](../entries/prompt-and-agent-engineering.md) — 多语种教材 + 16 个编码 agent 工程技能（864★）。来源 [@maiacreate](https://x.com/maiacreate/status/2133284745496625383)。
+- [car-negotiation-skill](../entries/car-negotiation-skill.md) — 用邮件向多家经销商比价的买车谈判技能（600★）。来源 [@CryptoXfin](https://x.com/CryptoXfin/status/2133299730201362819)。
+- [reav](../entries/reav.md) — 带时间码证据拆解视频并写出复刻配方（298★）。来源 [@JarvissRadar](https://x.com/JarvissRadar/status/2133162679413920077)。
+- [anyone3d](../entries/anyone3d.md) — 一张人像 → Blender 可做表情的 3D 头（213★）。来源 [@Xzhoushuren](https://x.com/Xzhoushuren/status/2133166196061278687)。
+- [xhs-check](../entries/xhs-check.md) — 小红书发前过审与限流风险质检（156★）。来源 [@fngly343149](https://x.com/fngly343149/status/2133106426470125936)。
+- [drug-discovery-agent-skills](../entries/drug-discovery-agent-skills.md) — K-Dense 的 37 个药物研发技能（94★）。来源 [@IntimacyLabX](https://x.com/IntimacyLabX/status/2133094786710098347)。
+- [xg-tech-diagrams](../entries/xg-tech-diagrams.md) — 技术文章插图 + 可编辑 draw.io 流程图两个技能（55★）。来源 [@fngly343149](https://x.com/fngly343149/status/2133112070099136690)。
+- [cinematic-blender-shots](../entries/cinematic-blender-shots.md) — 纯代码在 Blender 里搭电影感镜头（47★）。来源 [@fan1769311](https://x.com/fan1769311/status/2133220678166020495)。
+- [maidr-skill](../entries/maidr-skill.md) — 让 agent 生成的图表对视障读者可访问。来源 [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2133135646248333598)。
+- [skill-vetting-kit](../entries/skill-vetting-kit.md) — 安装第三方技能前的人工审查清单。来源 [@deegi1688](https://x.com/deegi1688/status/2133165468160839805)。
+- [kmp-compose-skill](../entries/kmp-compose-skill.md) — KMP / Compose Multiplatform 跨端踩坑经验。来源 [@mugumya_ali](https://x.com/mugumya_ali/status/2133242916243968308)。
+- [wazuh-skill](../entries/wazuh-skill.md) — 运维 Wazuh SIEM/XDR 的技能。来源 [@seguridadyredes](https://x.com/seguridadyredes/status/2133257450103152655)。</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-16-1350.md</id>
+    <title>2026-12-16 13:50 扫描摘要（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-16-1350.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-16T13:50:00+08:00</updated>
+    <summary type="text">- [autodesk-aps-skills](../entries/autodesk-aps-skills.md) — Autodesk 官方技能包，含 AutoCAD / Civil 3D / Plant 3D 插件开发的 acad-dotnet。来源 [@CommunismHaruh1](https://x.com/CommunismHaruh1/status/2133050525822456272)。
+- [cnp-review](../entries/cnp-review.md) — 13 个只读审查技能，合并前找 bug、安全漏洞、弱测试，每条给触发输入。来源 [@onchainnotes_](https://x.com/onchainnotes_/status/2133069246804754564)。
+- [researcher-skills](../entries/researcher-skills.md) — 学术研究技能集：找文献、找论据、润色、选期刊、解读统计。来源 [@IntimacyLabX](https://x.com/IntimacyLabX/status/2133049478915793383)。
+- [noda](../entries/noda.md) — agent 用 CLI 画可编辑架构图，Mac 原生白板热更新、可撤销。来源 [@woodapps](https://x.com/woodapps/status/2133071771368911049)。
+- [nature-news-and-views-style](../entries/nature-news-and-views-style.md) — Nature 评论文章风的科研插图 / 图文摘要设计体系。来源 [@fngly343149](https://x.com/fngly343149/status/2133055184070935028)。</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-16-0753.md</id>
+    <title>2026-12-16 07:53 扫描摘要（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-16-0753.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-16T07:53:00+08:00</updated>
+    <summary type="text">- [agy-boost](../entries/agy-boost.md) — 10 个带测试的省额度技能：精简用量、交接文档、本地脚本零 token 检查。来源 [@sayandeep0212](https://x.com/sayandeep0212/status/2132936428522996205)。
+- [dev-disk-cleanup-pro](../entries/dev-disk-cleanup-pro.md) — 先只读审计、批准后才移入废纸篓的开发机磁盘清理技能。来源 [@FurkanVijapura](https://x.com/FurkanVijapura/status/2132891012771336562)。
+- [firecrawl-alexandria-waterfall](../entries/firecrawl-alexandria-waterfall.md) — B2B 决策人查找：先读公开法律声明页，再按额度上限逐级付费补全。来源 [@MallorcaSignals](https://x.com/MallorcaSignals/status/2132873965265732036)。
+- [remote-codex-bridge](../entries/remote-codex-bridge.md) — 云端 agent 当经理，用私网 SSH 派活给你电脑上的 Codex，再自己复核。来源 [@rhbrbrMing](https://x.com/rhbrbrMing/status/2132854745945760049)。
+- [nidhi-creator-skills](../entries/nidhi-creator-skills.md) — 原始素材 → 竖屏短视频、封面、文章、多平台文案。来源 [@nidhisinghattri](https://x.com/nidhisinghattri/status/2132842016971362814)。
+- [zhao-yang-mao](../entries/zhao-yang-mao.md) — 只读比价技能：核对历史低价、算券后到手价、按关注清单巡查，同款只推一次。来源 [@Lann330](https://x.com/Lann330/status/2132976152205779418)。
+- [atelier-ui](../entries/atelier-ui.md) — 三个 UI 设计技能：杂志排版风、Apple HIG 原生风、克制的 iOS 玻璃材质。来源 [@NkaNkOMG](https://x.com/NkaNkOMG/status/2132817373904408743)。</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-15-1951.md</id>
+    <title>2026-12-15 19:51 扫描摘要（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-15-1951.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-15T19:51:00+08:00</updated>
+    <summary type="text">- [tufte-data-viz](../entries/tufte-data-viz.md) — 22 条 Tufte + 屏幕规则，让 agent 出的图去图表垃圾、直接标注、标题说结论。[caylent/tufte-data-viz](https://github.com/caylent/tufte-data-viz) 252★，MIT。盘点帖 [@unpaidalpha](https://x.com/unpaidalpha/status/2132778174492582154)。
+- [OpenMapStack Skills](../entries/openmapstack-skills.md) — 开放 GIS 栈上的可复现地理空间分析，产出 project.yaml + pipeline.py + 交互地图。[jaakla/openmapstack-skills](https://github.com/jaakla/openmapstack-skills) 84★，MIT。安装提示帖 [@IntimacyLabX](https://x.com/IntimacyLabX/status/2132792812479422799)。
+- [repo-doctor](../entries/repo-doctor.md) — 审计仓库、只修能证明的问题、复跑检查，默认交分支 + PR。[0xRuangsak/repo-doctor](https://github.com/0xruangsak/repo-doctor) 0★，MIT。作者帖 [@astinashler](https://x.com/astinashler/status/2132784753115861258)。</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-15-1357.md</id>
+    <title>2026-12-15 13:57 扫描摘要（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-15-1357.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-15T13:57:00+08:00</updated>
+    <summary type="text">- [motionforge](../entries/motionforge.md) — 编码 agent 写稿、对齐配音、搭 2D/3D 场景、渲染并自检的动态设计视频技能包。[aykutucesai/motionforge](https://github.com/aykutucesai/motionforge) 310★，MIT。盘点帖 [@AKhomssi](https://x.com/AKhomssi/status/2132710745959989609)。
+- [SWAT+ Builder](../entries/swatplus-builder.md) — 一个 USGS 测站 ID → 搭建、运行并率定 SWAT+ 水文模型，附可声明结论记录。[AI-Hydro/swatplus-builder](https://github.com/AI-Hydro/swatplus-builder) 5★，MIT。介绍帖 [@IntimacyLabX](https://x.com/IntimacyLabX/status/2132656895140024330)。
+- [be-creative](../entries/be-creative.md) — 创意科学变成思考流程：先发散、禁用 AI 默认套路，再过可用性质检。[prayushkale/be-creative](https://github.com/prayushkale/be-creative) 0★，MIT。作者帖 [@prayushkale](https://x.com/prayushkale/status/2132654982730330447)。
+- [banana3-25d-parallax](../entries/banana3-25d-parallax.md) — 一张平面图 → 原生 RGBA 拆层 → 60fps 2.5D 视差短视频。[maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) 约 1.2k★，MIT。盘点帖 [@JakerJoe1](https://x.com/JakerJoe1/status/2132707528891150810)。
+- [Sprite Style Transfer](../entries/sprite-style-transfer.md) — 零训练把立绘迁移到现有游戏角色表画风，并拆出 Spine/Live2D 部件（上轮观察项）。[hunmer/sprite-style-transfer](https://github.com/hunmer/sprite-style-transfer) 56★，许可证未识别。介绍帖 [@BeyondTheBoxCN](https://x.com/BeyondTheBoxCN/status/2132694643636662743)。</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-15-0748.md</id>
+    <title>2026-12-15 07:48 扫描摘要（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-15-0748.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-15T07:48:00+08:00</updated>
+    <summary type="text">- [Web Quality Skills](../entries/web-quality-skills.md) — Addy Osmani 的 6 个技能，按 Lighthouse / Core Web Vitals 审计并优化性能、无障碍与 SEO。[addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) 3,290★，MIT。介绍帖 [@frontatlas](https://x.com/frontatlas/status/2132462610561847743)。
+- [no-slop-ui](../entries/no-slop-ui.md) — 前端设计与 UI 审查，找出仪表盘、表单、表格里的通用 AI 套路。[LeoStehlik/no-slop-ui](https://github.com/LeoStehlik/no-slop-ui) 191★，MIT。介绍帖 [@wtf_heroes](https://x.com/wtf_heroes/status/2132444180995817602)。
+- [GeoAI Skills](../entries/geoai-skills.md) — 18 个地理空间分析技能（含 terrain-hydrology），数据撑不起结论时会停下。[muend/geoai-skills](https://github.com/muend/geoai-skills) 72★，MIT。介绍帖 [@IntimacyLabX](https://x.com/IntimacyLabX/status/2132445499521397129)。
+- [motionmaxxing](../entries/motionmaxxing.md) — 按专业动效标准导演、制作动态图形短片，并用脚本门禁自审。[Tejashmakwana/motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) 2,240★，Apache-2.0。介绍帖 [@AIchanyi](https://x.com/AIchanyi/status/2132498349794484604)。
+- [pstack（Claude Code 等移植版）](../entries/pstack-claude.md) — Plan、Delegate、Verify 工程技能栈。[michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude) 5,601★，MIT。介绍帖 [@hgg1668](https://x.com/hgg1668/status/2132599512837267833)。
+- [Well Architected](../entries/well-architected.md) — 企业 / 关键系统工程框架，137 个技能 + 确定性检查 + CLI。[DrHazemAli/well-architected](https://github.com/DrHazemAli/well-architected) 92★，MIT。作者帖 [@drhazemx](https://x.com/drhazemx/status/2132496322578010574)。
+- [ACE Music V1 Flash](../entries/acemusic.md) — 本地生成整首歌的开源模型，附 acemusic Agent Skill。[ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) 2,410★，代码 Apache-2.0。介绍帖 [@Yttoi8u](https://x.com/Yttoi8u/status/2132479228398776322)。
+- [Deterministic Pixel Art](../entries/deterministic-pixel-art.md) — 可编辑像素画，只改指定像素。[Chenamel/deterministic-pixel-art](https://github.com/Chenamel/deterministic-pixel-art) 16★，MIT。介绍帖 [@cutetoxicguy](https://x.com/cutetoxicguy/status/2132453055886995549)。
+- [C++ 3D Styles](../entries/cpp-3d-styles.md) — 630 种 C++ 代码 3D 动画风格库 + Code to Video 技能。[petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) 1,671★，MIT。盘点帖 [@zhouluobo](https://x.com/zhouluobo/status/2132446493634101346)。
+- [Math-To-Manim](../entries/math-to-manim.md) — 论文 / 数学问题 → 经校验的 3D Manim 与 Blender 影片。[HarleyCoops/Math-To-Manim](https://github.com/HarleyCoops/Math-To-Manim) 3,246★，MIT。盘点帖 [@zhouluobo](https://x.com/zhouluobo/status/2132446493634101346)。
+- [Claude Animation Skills](../entries/claude-animation-skills.md) — 16 个风格技能，本机渲染竖屏动画。[artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) 2,756★，MIT。盘点帖 [@RealMarvelX](https://x.com/RealMarvelX/status/2132446548768198697)。
+- [Pixel2Motion](../entries/pixel2motion.md) — 位图 logo → SVG → logo 动画 → HTML 演示。[nolangz/pixel2motion](https://github.com/nolangz/pixel2motion) 2,800★，MIT。盘点帖 [@rvaniaaaa](https://x.com/rvaniaaaa/status/2132600164325962233)。
+- [Oil Motion](../entries/oil-motion.md) — 跟随滚动、鼠标、拖动、触摸的网页交互动画。[oil-oil/oil-motion](https://github.com/oil-oil/oil-motion) 3,347★，MIT。盘点帖 [@rvaniaaaa](https://x.com/rvaniaaaa/status/2132600164325962233)。
+- [cinetic](../entries/cinetic.md) — 让编码 agent 以导演方式用 Remotion 做发布片。[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) 1,874★，MIT。盘点帖 [@rvaniaaaa](https://x.com/rvaniaaaa/status/2132600164325962233)。
+- [Core Agent Skills](../entries/core-agent-skills.md) — 32 个精选、互不重叠的编码 agent 技能。[adarsh0044321/core-agent-skills](https://github.com/adarsh0044321/core-agent-skills) 19★，MIT。介绍帖 [@lianshangbiji](https://x.com/lianshangbiji/status/2132494269181202855)。</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-14-1953.md</id>
+    <title>2026-12-14 19:53 扫描摘要（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-14-1953.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-14T19:53:00+08:00</updated>
+    <summary type="text">- [Paper-replication](../entries/paper-replication.md) — 让 Codex / Claude Code 按论文公式与方法重建计算实验并保留证据链。[PredictiveScienceLab/paper-replication-paper](https://github.com/PredictiveScienceLab/paper-replication-paper) 22★，Apache-2.0。介绍帖 [@IntimacyLabX](https://x.com/IntimacyLabX/status/2132354903997550959)。
+- [True Story Video](../entries/true-story-video.md) — 一手史料 → 可核查的短纪录片。[EH-bitcoin/true-story-video](https://github.com/EH-bitcoin/true-story-video) 181★，MIT。介绍帖 [@fngly343149](https://x.com/fngly343149/status/2132364652491497793)。
+- [claymation](../entries/claymation.md) — 一句话 → 定格黏土风 three.js 场景 / 网页 / 小游戏。[fournarin/claymation](https://github.com/fournarin/claymation) 37★，MIT。介绍帖 [@makersWIS](https://x.com/makersWIS/status/2132389728552927550)。
+- [P-Accept](../entries/p-accept.md) — 论文草稿与目标会议已录用论文盲排。[mikutyan4/P-Accept](https://github.com/mikutyan4/P-Accept) 995★，MIT。介绍帖 [@ohren_ai](https://x.com/ohren_ai/status/2132409105621123290)。
+- [Imaging Data Commons Skill](../entries/imaging-data-commons-skill.md) — NCI 公开癌症影像数据检索与下载。[ImagingDataCommons/imaging-data-commons-skill](https://github.com/ImagingDataCommons/imaging-data-commons-skill) 46★，MIT。介绍帖 [@IntimacyLabX](https://x.com/IntimacyLabX/status/2132417816124858547)。
+- [Kinetic2D Skill](../entries/kinetic2d-skill.md) — 一张角色图 → Live2D 风格 2.5D 模型与 Cubism PSD。[leozanee/kinetic2d-skill](https://github.com/leozanee/kinetic2d-skill) 8★，MIT。介绍帖 [@dextune](https://x.com/dextune/status/2132437957315338287)。
+- [API Anything](../entries/api-anything.md) — 给没有 API 的网站生成 agent 可调的 JSON 接口。[goodnight000/api-anything](https://github.com/goodnight000/api-anything) 4,457★，MIT。介绍帖 [@KittGao](https://x.com/KittGao/status/2132385892409229445)。
+- [MOV2RIG](../entries/mov2rig.md) — 1–4 人视频动捕 → 机器人 / 自定义角色动画。[dextune/mov2rig](https://github.com/dextune/mov2rig) 95★，MIT。介绍帖 [@8x8x8_x](https://x.com/8x8x8_x/status/2132373775060746329)。
+- [Unsplat](../entries/unsplat.md) — 3DGS 扫描 → Blender 逐物体重建 → Isaac Sim USD。[bhqanhuit/unsplat](https://github.com/bhqanhuit/unsplat) 29★，MIT。介绍帖 [@Arcane_Aii](https://x.com/Arcane_Aii/status/2132401792419770524)。
+- [Muse Animated Short Film](../entries/muse-animated-short-film.md) — 在 Muse AI 上从想法做到动画短片 MP4。[sonlovinbot-team/Muse-animated-short-film](https://github.com/sonlovinbot-team/Muse-animated-short-film) 324★，MIT。介绍帖 [@zionwu1c3l](https://x.com/zionwu1c3l/status/2132430285270577494)。
+- [CutWord 剪字](../entries/cutword.md) — macOS 离线按文字剪口播，附 CLI 和 Agent Skill。[wang-builds/cutword](https://github.com/wang-builds/cutword) 13★，MIT。介绍帖 [@GitHub_Daily](https://x.com/GitHub_Daily/status/2132377571363090888)。
+- [muse-skill-scout](../entries/muse-skill-scout.md) — 从 X 找口碑技能仓库，核对 GitHub 并标风险。[HUANG-J-J/muse-skill-scout](https://github.com/HUANG-J-J/muse-skill-scout) 28★，MIT。介绍帖 [@777iiikk](https://x.com/777iiikk/status/2132396022605504715)。
+- [Sophon](../entries/sophon.md) — 给产品 URL 出逐条带证据的拆解报告。[ai798-Lab/sophon](https://github.com/ai798-Lab/sophon) 2★，MIT。介绍帖 [@xiaosangawa](https://x.com/xiaosangawa/status/2132382850779431167)。
+- [Directing Creative Work](../entries/directing-creative-work.md) — 让 agent 以导演方式做创意。[D3Br4nd/Directing-Creative-Work](https://github.com/D3Br4nd/Directing-Creative-Work) 7★，MIT。介绍帖 [@aipaystore](https://x.com/aipaystore/status/2132439206681092169)。
+- [code-cross-review](../entries/code-cross-review.md) — 每轮 3 个全新子代理冷审，直到 3/3 通过。作者在回复贴出全文 SKILL.md，未见仓库。介绍帖 [@meishigJ](https://x.com/meishigJ/status/2132407097253892527)。</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-14-1348.md</id>
+    <title>2026-12-14 13:48 扫描摘要（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-14-1348.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-14T13:48:00+08:00</updated>
+    <summary type="text">- [lieflat-less-ai-tone](../entries/lieflat-less-ai-tone.md) — 中文成稿去 AI 味：检测报告 → 人工确认 → 白名单改写 → 复测。[larashero3-dotcom/lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone) 10,711★，CC BY-NC 4.0。介绍帖 [@0xKillCoin](https://x.com/0xKillCoin/status/2132264555967660136)。
+- [Embedded-programming（embed）](../entries/embedded-programming.md) — STM32 固件四轨生成 + 引脚 / 接线表 + validator。[wdcjx/Embedded-programming](https://github.com/wdcjx/Embedded-programming) 85★，MIT。介绍帖 [@IntimacyLabX](https://x.com/IntimacyLabX/status/2132265670171820329)。
+- [PCB Skills](../entries/pcb-skills.md) — PCB 布局、接地、走线与高速设计铁律审查。[dennishuang85/pcb-skills](https://github.com/dennishuang85/pcb-skills) 24★，MIT。介绍帖 [@jiuzhan99](https://x.com/jiuzhan99/status/2132328123865661494)。
+- [Live2D From Image](../entries/live2d-from-image.md) — 角色插画 → Live2D Cubism 5 模型。[shino369/live2d-from-image](https://github.com/shino369/live2d-from-image) 86★（上轮 44★），MIT，v1.0。介绍帖 [@ShippedDesk](https://x.com/ShippedDesk/status/2132310841206989144)。
+- [Design Hillclimb](../entries/design-hillclimb.md) — 多模型评委盲评截图逐轮改进 UI。[amElnagdy/design-hillclimb](https://github.com/amElnagdy/design-hillclimb) 49★，MIT。介绍帖 [@xige_ai_opc](https://x.com/xige_ai_opc/status/2132308885901914502)。
+- [Site to Map](../entries/site-to-map.md) — 个人主页 / 导航站 → 折纸风 3D 地图页。[dofy/site-to-map](https://github.com/dofy/site-to-map) 9★，MIT。介绍帖 [@dextune](https://x.com/dextune/status/2132339810886881655)。
+- [GPT Code Video Skills](../entries/gpt-code-video-skills.md) — 视频逆向拆解 + 纯代码动画 + 662 视频技能路由。[zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills) 518★（上轮 434★），MIT。介绍帖 [@CreativeAiNinja](https://x.com/CreativeAiNinja/status/2132294899315683348)。
+- [NB3 Pixel Character Craft](../entries/nb3-pixel-character-craft.md) — Nano Banana 3 像素角色精灵表。[cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) 341★。介绍帖 [@Jackmudr](https://x.com/Jackmudr/status/2132284611141177852)。
+- [Pixel World Hybrid Craft](../entries/pixel-world-hybrid-craft.md) — 完整像素游戏场景混合制作。[lostheart/pixel-world-hybrid-craft](https://github.com/lostheart/pixel-world-hybrid-craft) 3★，MIT + CC0。介绍帖 [@SourceProg](https://x.com/SourceProg/status/2132347888760139787)。</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-14-0750.md</id>
+    <title>2026-12-14 07:50 扫描摘要（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-14-0750.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-14T07:50:00+08:00</updated>
+    <summary type="text">- [PPT Master](../entries/ppt-master.md) — 主题 / PDF / DOCX → 原生可编辑 .pptx。[hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) 84,384★，MIT。介绍帖 [@hsianghui](https://x.com/hsianghui/status/2131526410623922288)。
+- [MinerU Skill](../entries/mineru-skill.md) — OpenDataLab 官方文档读取 / OCR / 解析技能。[opendatalab/MinerU](https://github.com/opendatalab/MinerU) 85,161★，许可证 NOASSERTION。介绍帖 [@KOF97AI](https://x.com/KOF97AI/status/2132093712692101424)。
+- [App Store Screenshots](../entries/app-store-screenshots.md) — 商店截图编辑器技能。[ParthJadhav/app-store-screenshots](https://github.com/ParthJadhav/app-store-screenshots) 8,270★，MIT。介绍帖 [@jolsondc](https://x.com/jolsondc/status/2132085237937328282)。
+- [Quant Trading Math](../entries/quant-trading-math.md) — 量化交易数学技能 + MCP。[51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) 3,775★，MIT。介绍帖 [@wangdada769](https://x.com/wangdada769/status/2131394573553594685)（124 赞 / 184 收藏）。
+- [Icon Design](../entries/icon-design.md) — 产品 SVG 图标技能。[Jaksenc/icon-design](https://github.com/Jaksenc/icon-design) 749★，MIT。介绍帖 [@KOF97AI](https://x.com/KOF97AI/status/2131576875474645433)。
+- [Academic Writing Skills](../entries/academic-writing-skills.md) — 证据锁定的学术写作与审稿。[WenyuChiou/academic-writing-skills](https://github.com/WenyuChiou/academic-writing-skills) 666★，MIT。介绍帖 [@KOF97AI](https://x.com/KOF97AI/status/2132102184833847425)。
+- [Unitree RobotSkills](../entries/unitree-robotskills.md) — 宇树官方机器人技能库，18 个技能。[unitreerobotics/unitree_robotskills](https://github.com/unitreerobotics/unitree_robotskills) 202★，Apache-2.0。介绍帖 [@shshajs85](https://x.com/shshajs85/status/2131722716453491073)。
+- [banana3-3d-poster](../entries/banana3-3d-poster.md) — 一张平面图 → 60fps 3D 空间字动态海报。[maobao-ai/banana3-3d-poster](https://github.com/maobao-ai/banana3-3d-poster) 180★，MIT。介绍帖 [@NkaNkOMG](https://x.com/NkaNkOMG/status/2131722857721839707)。
+- [金尘马 AI 视频剪辑](../entries/jinchenma-ai-video-editing.md) — 中文口播本地剪辑。[jinchenma94/jinchenma-ai-video-editing](https://github.com/jinchenma94/jinchenma-ai-video-editing) 122★，MIT。介绍帖 [@anye3141](https://x.com/anye3141/status/2131707378093408551)。
+- [BoneDry](../entries/bonedry.md) — 纯 Rust 无头绑定与程序化动画引擎 + 技能。[wrong-nebula/bonedry](https://github.com/wrong-nebula/bonedry) 108★，MIT。介绍帖 [@reactthreefiber](https://x.com/reactthreefiber/status/2131396350113628594)。
+- [Virality Skills](../entries/virality-skills.md) — Roblox 缩略图与游戏 UI 技能。[Intelfy-Co/virality-skills](https://github.com/Intelfy-Co/virality-skills) 95★，MIT。介绍帖 [@NAAGStudio](https://x.com/NAAGStudio/status/2131475573570732430)（708 赞 / 1,460 收藏；CTR 数字为作者自述）。
+- [Endless Scene](../entries/endless-scene.md) — Spline 无尽行进 3D 场景。[josazar/skill-endless-scene](https://github.com/josazar/skill-endless-scene) 64★，MIT。介绍帖 [@dextune](https://x.com/dextune/status/2131577277829795920)。
+- [QuadLoom](../entries/quadloom.md) — Blender 四边面重拓扑。[AidenZhao/QuadLoom](https://github.com/AidenZhao/QuadLoom) 38★，MIT。介绍帖 [@dextune](https://x.com/dextune/status/2132015163486474460)（60 赞 / 93 收藏）。</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-10-1953.md</id>
+    <title>2026-12-10 19:53 扫描摘要（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-10-1953.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-10T19:53:00+08:00</updated>
+    <summary type="text">- [Salesforce Skills and Plugins Library](../entries/salesforce-skills.md) — Salesforce 官方技能与插件库：Apex、Flow、SOQL、LWC、Agentforce 等开发流程，仓库树 444 个 SKILL.md（顶层 skills/ 269 个）。介绍帖 [@shenge13993](https://x.com/shenge13993/status/2130985911446044953)（0 赞）；仓库 [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) 1,236★，Apache-2.0。与已收录的 Salesforce Labs Revenue Cloud 专项不是同一仓。</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-10-1350.md</id>
+    <title>2026-12-10 13:50 扫描摘要（Asia/Shanghai）</title>
+    <link href="https://github.com/hqzhon/agent-skills-wiki/blob/main/wiki/digests/2026-12-10-1350.md" rel="alternate" type="text/html"/>
+    <updated>2026-12-10T13:50:00+08:00</updated>
+    <summary type="text">- [ReelCue](../entries/reelcue.md) — 参考视频配乐：按参考片的音乐风格给自己的片子写原创配乐、对点音效并保留对白，本地 Python + FFmpeg。介绍帖 [@samsom32450](https://x.com/samsom32450/status/2130895896267350224) 6 赞；仓库 198★，MIT（第三方采样另看授权），beta。
+- [givemotion](../entries/givemotion.md) — HTML + CSS + JS 写动效视频，虚拟时钟逐帧精确渲染；静态关键帧先当海报判断，再按 brief 逐拍审片出 MP4。介绍帖 [@samsom32450](https://x.com/samsom32450/status/2130900182116212905)；仓库 424★，MIT。
+- [Three.js Cinematic Skill](../entries/threejs-cinematic-skill.md) — 一张参考图 → 像电影镜头拍出来的实时 three.js 场景 / 预告片，附 12 镜头示例全源码与逐帧校验。介绍帖 [@fngly343149](https://x.com/fngly343149/status/2130902818471207310)；仓库 233★，MIT。
+- [Experience Engine Skill](../entries/experience-engine-skill.md) — 把《体验引擎 / Designing Games》整理成编码 agent 的游戏设计评审手册，10 份手册按问题路由。介绍帖 [@KOF97AI](https://x.com/KOF97AI/status/2130822944586858922) 2 赞；仓库 187★，MIT。
+- [Lightpanda Agent Skill](../entries/lightpanda-agent-skill.md) — 官方技能：让 agent 用轻量无头浏览器 Lightpanda 读网页、做自动化，讲清 MCP / CLI / CDP / WebDriver 与 PandaScript 怎么选。介绍帖 [@Dejavufs](https://x.com/Dejavufs/status/2130876901598408755)；技能仓 124★，Apache-2.0。
+- [Muse 主动学习 Skill](../entries/muse-active-learning.md) — 卡住先查记忆，再按需去官方文档 / GitHub 找方法，经用户确认后使用，满意才记录，达标才升级成独立 skill。介绍帖 [@zaihexx](https://x.com/zaihexx/status/2130890253032468528)（4 仓盘点）；仓库 304★，MIT。</summary>
+  </entry>
+</feed>
